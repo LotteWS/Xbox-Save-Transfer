@@ -1,0 +1,3090 @@
+{
+  "本批次文件": [
+    "Batch files",
+    "Dateien im Satz"
+  ],
+  "自动存档": [
+    "Autosave",
+    "Automatischer Spielstand"
+  ],
+  "手动存档 {0}": [
+    "Manual save {0}",
+    "Manueller Spielstand {0}"
+  ],
+  "本次读取 {0} 款游戏。": [
+    "This scan returned {0} games.",
+    "Dieser Abruf ergab {0} Spiele."
+  ],
+  "操作已返回，但无法刷新本地状态。请勿重复提交。": [
+    "The operation returned, but the local view could not be refreshed. Do not submit it again.",
+    "Der Vorgang hat geantwortet, aber die Ansicht konnte nicht aktualisiert werden. Nicht erneut senden."
+  ],
+  "无法加载本地状态。": [
+    "Unable to load the local view.",
+    "Lokale Ansicht konnte nicht geladen werden."
+  ],
+  "刷新状态": [
+    "Refresh status",
+    "Status aktualisieren"
+  ],
+  "界面操作": [
+    "Interface action",
+    "Bedienung"
+  ],
+  "界面操作未完成。": [
+    "The interface could not complete this action.",
+    "Die Aktion konnte nicht abgeschlossen werden."
+  ],
+  "放弃更改并退出": [
+    "Discard and exit",
+    "Verwerfen und beenden"
+  ],
+  "旧版备份的文件、清单或校验值不一致。": [
+    "The files, manifest or checksums in the original backup do not match.",
+    "Die Dateien, das Manifest oder die Prüfsummen der älteren Sicherung stimmen nicht überein."
+  ],
+  "尚未打开": [
+    "Not opened yet",
+    "Noch nicht geöffnet"
+  ],
+  "今天": [
+    "Today",
+    "Heute"
+  ],
+  " 天前": [
+    " days ago",
+    " Tage her"
+  ],
+  " 个月前": [
+    " months ago",
+    " Monate her"
+  ],
+  " 年前": [
+    " years ago",
+    " Jahre her"
+  ],
+  "还原": [
+    "Restore",
+    "Wiederherstellen"
+  ],
+  "最大化": [
+    "Maximize",
+    "Maximieren"
+  ],
+  "展开": [
+    "Expand",
+    "Erweitern"
+  ],
+  "收起": [
+    "Collapse",
+    "Reduzieren"
+  ],
+  "后退": [
+    "Back",
+    "Zurück"
+  ],
+  "前进": [
+    "Forward",
+    "Vorwärts"
+  ],
+  "通知": [
+    "Notifications",
+    "Benachrichtigungen"
+  ],
+  "个人资料和设置": [
+    "Profile & settings",
+    "Profil und Einstellungen"
+  ],
+  "最小化": [
+    "Minimize",
+    "Minimieren"
+  ],
+  "关闭": [
+    "Close",
+    "Schließen"
+  ],
+  "主页": [
+    "Home",
+    "Startseite"
+  ],
+  "库": [
+    "Library",
+    "Bibliothek"
+  ],
+  "备份": [
+    "Backups",
+    "Sicherungen"
+  ],
+  "存档工具": [
+    "Save tools",
+    "Spielstandtools"
+  ],
+  "添加游戏信息": [
+    "Add game details",
+    "Spieldaten hinzufügen"
+  ],
+  "操作记录": [
+    "Activity log",
+    "Aktivitätsprotokoll"
+  ],
+  "刷新游戏库": [
+    "Refresh library",
+    "Bibliothek aktualisieren"
+  ],
+  "搜索游戏或备份": [
+    "Search games or backups",
+    "Spiele oder Sicherungen suchen"
+  ],
+  "队列": [
+    "Queue",
+    "Warteschlange"
+  ],
+  " 个存档批次": [
+    " save batches",
+    " Speicherstände"
+  ],
+  "上一页": [
+    "Previous page",
+    "Vorherige Seite"
+  ],
+  "下一页": [
+    "Next page",
+    "Nächste Seite"
+  ],
+  "第 ": [
+    "Page ",
+    "Seite "
+  ],
+  " 页": [
+    " ",
+    " "
+  ],
+  "查看游戏库": [
+    "View library",
+    "Zur Bibliothek"
+  ],
+  "请等待当前任务完成": [
+    "Wait for the current task to finish.",
+    "Warte, bis der aktuelle Vorgang abgeschlossen ist."
+  ],
+  "本地服务未响应": [
+    "The local service did not respond.",
+    "Der lokale Dienst antwortet nicht."
+  ],
+  "按字母顺序": [
+    "Alphabetical",
+    "Alphabetisch"
+  ],
+  "上次玩的时间": [
+    "Last played",
+    "Zuletzt gespielt"
+  ],
+  "备份数量": [
+    "Backup count",
+    "Anzahl der Sicherungen"
+  ],
+  "发布日期": [
+    "Release date",
+    "Veröffentlichung"
+  ],
+  "最近添加": [
+    "Recently added",
+    "Kürzlich hinzugefügt"
+  ],
+  "Xbox 网络": [
+    "Xbox network",
+    "Xbox-Netzwerk"
+  ],
+  "元数据待补全": [
+    "Incomplete game details",
+    "Unvollständige Daten"
+  ],
+  "缺少 ": [
+    "Missing ",
+    "Es fehlt "
+  ],
+  "未找到游戏": [
+    "No games found",
+    "Keine Spiele gefunden"
+  ],
+  "检查搜索词、筛选条件或当前账号。": [
+    "Check your search, filters or current account.",
+    "Überprüfe deine Suche, die Filter oder das aktuelle Konto."
+  ],
+  "清除筛选条件": [
+    "Clear filters",
+    "Filter entfernen"
+  ],
+  "标题": [
+    "Title",
+    "Titel"
+  ],
+  "发行商": [
+    "Publisher",
+    "Herausgeber"
+  ],
+  "上次游玩": [
+    "Last played",
+    "Zuletzt gespielt"
+  ],
+  "平台": [
+    "Platform",
+    "Plattform"
+  ],
+  "存储信息": [
+    "Storage",
+    "Speicher"
+  ],
+  "云存储标识完整": [
+    "Cloud IDs available",
+    "Cloud-IDs vorhanden"
+  ],
+  "待补充元数据": [
+    "Missing metadata",
+    "Fehlende Metadaten"
+  ],
+  "已有本地备份": [
+    "Local backups",
+    "Lokale Sicherungen"
+  ],
+  "暂无本地备份": [
+    "No local backups",
+    "Keine lokalen Sicherungen"
+  ],
+  "来源": [
+    "Source",
+    "Quelle"
+  ],
+  "Xbox 主机": [
+    "Xbox console",
+    "Xbox-Konsole"
+  ],
+  "电脑": [
+    "PC",
+    "PC"
+  ],
+  "类型": [
+    "Genre",
+    "Genre"
+  ],
+  "返回": [
+    "Back",
+    "Zurück"
+  ],
+  "筛选器": [
+    "Filters",
+    "Filter"
+  ],
+  " 款游戏": [
+    " games",
+    " Spiele"
+  ],
+  "选择要套用的筛选标签": [
+    "Choose tags to filter by",
+    "Filtertags auswählen"
+  ],
+  "套用筛选标签将缩小结果范围": [
+    "Tags narrow down the results.",
+    "Tags grenzen die Ergebnisse ein."
+  ],
+  "清空筛选器": [
+    "Clear all filters",
+    "Alle Filter löschen"
+  ],
+  "查看方式": [
+    "View as",
+    "Ansicht"
+  ],
+  "上次游玩: ": [
+    "Last played · ",
+    "Zuletzt gespielt · "
+  ],
+  "全部": [
+    "All",
+    "Alle"
+  ],
+  "最近 7 天": [
+    "Last 7 days",
+    "Letzte 7 Tage"
+  ],
+  "最近 30 天": [
+    "Last 30 days",
+    "Letzte 30 Tage"
+  ],
+  "上个月": [
+    "Last month",
+    "Letzter Monat"
+  ],
+  "更早": [
+    "Earlier",
+    "Früher"
+  ],
+  " 个备份": [
+    " backups",
+    " Sicherungen"
+  ],
+  "全部游戏": [
+    "All games",
+    "Alle Spiele"
+  ],
+  "最近玩过的游戏": [
+    "Recently played",
+    "Zuletzt gespielt"
+  ],
+  "还没有游戏": [
+    "No games yet",
+    "Noch keine Spiele"
+  ],
+  "云存档": [
+    "Cloud saves",
+    "Cloud-Spielstände"
+  ],
+  "已备份": [
+    "Backed up",
+    "Gesichert"
+  ],
+  "隐藏的游戏": [
+    "Hidden games",
+    "Ausgeblendete Spiele"
+  ],
+  " 的搜索结果": [
+    " · Search results",
+    " · Suchergebnisse"
+  ],
+  "游戏": [
+    "Games",
+    "Spiele"
+  ],
+  "查看所有结果": [
+    "See all results",
+    "Alle Ergebnisse"
+  ],
+  "打开": [
+    "Open",
+    "Öffnen"
+  ],
+  "管理备份": [
+    "Manage backups",
+    "Sicherungen verwalten"
+  ],
+  "取消隐藏": [
+    "Unhide",
+    "Einblenden"
+  ],
+  "隐藏": [
+    "Hide",
+    "Ausblenden"
+  ],
+  "排序依据": [
+    "Sort by",
+    "Sortieren nach"
+  ],
+  "反转排序": [
+    "Reverse order",
+    "Reihenfolge umkehren"
+  ],
+  "网格视图": [
+    "Grid view",
+    "Rasteransicht"
+  ],
+  "列表视图": [
+    "List view",
+    "Listenansicht"
+  ],
+  "上次游玩:": [
+    "Last played",
+    "Zuletzt gespielt"
+  ],
+  "正在读取账号与游戏库": [
+    "Loading account and library",
+    "Konto und Bibliothek werden geladen"
+  ],
+  "正在列举云存档": [
+    "Listing cloud saves",
+    "Cloud-Spielstände werden geladen"
+  ],
+  "正在下载存档": [
+    "Downloading saves",
+    "Spielstände werden geladen"
+  ],
+  "正在创建备份": [
+    "Creating backup",
+    "Sicherung wird erstellt"
+  ],
+  "正在传输并校验": [
+    "Transferring and verifying",
+    "Daten werden übertragen und geprüft"
+  ],
+  "正在进行只读核对": [
+    "Checking without writing",
+    "Schreibgeschützte Prüfung"
+  ],
+  "正在核对更改": [
+    "Reviewing changes",
+    "Änderungen werden geprüft"
+  ],
+  "正在保存副本": [
+    "Saving copy",
+    "Kopie wird gespeichert"
+  ],
+  "正在处理": [
+    "Working",
+    "In Bearbeitung"
+  ],
+  "请稍候": [
+    "Please wait",
+    "Bitte warten"
+  ],
+  " 秒": [
+    " s",
+    " s"
+  ],
+  " 条未读": [
+    " unread",
+    " ungelesen"
+  ],
+  "全部标记为已读": [
+    "Mark all as read",
+    "Alle als gelesen markieren"
+  ],
+  "通知设置": [
+    "Notification settings",
+    "Benachrichtigungseinstellungen"
+  ],
+  "暂无通知": [
+    "No notifications",
+    "Keine Benachrichtigungen"
+  ],
+  "操作结果将显示在这里。": [
+    "Activity results appear here.",
+    "Ergebnisse erscheinen hier."
+  ],
+  "最近": [
+    "Recent",
+    "Neu"
+  ],
+  "复制诊断信息": [
+    "Copy diagnostics",
+    "Diagnose kopieren"
+  ],
+  "完成": [
+    "Done",
+    "Fertig"
+  ],
+  "详细信息": [
+    "Details",
+    "Details"
+  ],
+  "操作未完成": [
+    "Could not finish",
+    "Vorgang nicht abgeschlossen"
+  ],
+  "返回编辑": [
+    "Back to editor",
+    "Zum Editor"
+  ],
+  "任务仍在进行，完成前请勿退出。": [
+    "A task is still running. Wait for it to finish before exiting.",
+    "Ein Vorgang läuft noch. Warte vor dem Beenden auf den Abschluss."
+  ],
+  "退出 Xbox Save Transfer？": [
+    "Exit Xbox Save Transfer?",
+    "Xbox Save Transfer beenden?"
+  ],
+  "本地备份和操作记录将保留在当前设备。": [
+    "Local backups and activity will remain on this device.",
+    "Lokale Sicherungen und der Verlauf bleiben auf diesem Gerät."
+  ],
+  "取消": [
+    "Cancel",
+    "Abbrechen"
+  ],
+  "退出": [
+    "Exit",
+    "Beenden"
+  ],
+  "已复制脱敏诊断信息": [
+    "Redacted diagnostics copied",
+    "Bereinigte Diagnose kopiert"
+  ],
+  "继续": [
+    "Continue",
+    "Weiter"
+  ],
+  "无法识别操作 ": [
+    "Unknown action ",
+    "Unbekannte Aktion "
+  ],
+  "自选下载": [
+    "Selected download",
+    "Auswahl-Download"
+  ],
+  "手动备份": [
+    "Manual backup",
+    "Manuelle Sicherung"
+  ],
+  "上传后回读": [
+    "Upload readback",
+    "Nach Upload gelesen"
+  ],
+  "写入前的云备份": [
+    "Pre-write cloud backup",
+    "Sicherung vor dem Schreiben"
+  ],
+  "恢复后回读": [
+    "Restore readback",
+    "Nach Wiederherstellung gelesen"
+  ],
+  "导入备份": [
+    "Imported backup",
+    "Importierte Sicherung"
+  ],
+  "操作前的本地副本": [
+    "Local copy before operation",
+    "Lokale Kopie vor dem Vorgang"
+  ],
+  "存档批次": [
+    "Save batch",
+    "Download"
+  ],
+  " 个容器": [
+    " containers",
+    " Container"
+  ],
+  "已打开的历史批次": [
+    "Previous batch",
+    "Frühere Sicherung"
+  ],
+  "本次下载": [
+    "Current download",
+    "Aktueller Download"
+  ],
+  "Xbox 已连接": [
+    "Xbox connected",
+    "Xbox verbunden"
+  ],
+  "离线游戏库": [
+    "Offline library",
+    "Offline-Bibliothek"
+  ],
+  "找不到游戏": [
+    "Game not found",
+    "Spiel nicht gefunden"
+  ],
+  "请在当前账号的游戏库中重新选择。": [
+    "Select a game again from the current account.",
+    "Wähle erneut ein Spiel aus der Bibliothek dieses Kontos."
+  ],
+  "打开游戏库": [
+    "Open library",
+    "Bibliothek öffnen"
+  ],
+  "附加信息": [
+    "Additional information",
+    "Zusätzliche Informationen"
+  ],
+  "描述": [
+    "Description",
+    "Beschreibung"
+  ],
+  "游戏 ID": [
+    "Title ID",
+    "Titel-ID"
+  ],
+  "服务配置 ID": [
+    "Service configuration ID",
+    "Dienstkonfigurations-ID"
+  ],
+  "未提供": [
+    "Unavailable",
+    "Nicht verfügbar"
+  ],
+  "包系列名称": [
+    "Package family name",
+    "Paketfamilienname"
+  ],
+  "信息来源": [
+    "Source",
+    "Quelle"
+  ],
+  "导入的游戏信息": [
+    "Imported details",
+    "Importierte Daten"
+  ],
+  "Xbox 游戏记录": [
+    "Xbox game history",
+    "Xbox-Spielverlauf"
+  ],
+  "云存档列表": [
+    "Cloud save list",
+    "Cloud-Spielstände"
+  ],
+  "未刷新": [
+    "Not refreshed",
+    "Nicht aktualisiert"
+  ],
+  "账号": [
+    "Account",
+    "Konto"
+  ],
+  "本地批次": [
+    "Local batches",
+    "Lokale Downloads"
+  ],
+  " 个": [
+    " ",
+    " "
+  ],
+  "当前批次": [
+    "Active batch",
+    "Aktiver Download"
+  ],
+  "备份根目录": [
+    "Backup root",
+    "Sicherungsordner"
+  ],
+  "图片": [
+    "Artwork",
+    "Spielbilder"
+  ],
+  "按游戏标识查询游戏目录，独立缓存。": [
+    "Art is resolved by game ID and cached separately.",
+    "Bilder werden über die Spiel-ID geladen und separat gespeichert."
+  ],
+  "导入目录": [
+    "Import folder",
+    "Ordner importieren"
+  ],
+  "导入 ZIP": [
+    "Import ZIP",
+    "ZIP importieren"
+  ],
+  "已列出 ": [
+    "Listed · ",
+    "Verfügbar · "
+  ],
+  "选择要下载的存档": [
+    "Choose the saves to download",
+    "Spielstände zum Download auswählen"
+  ],
+  "打开本机存档": [
+    "Open local save",
+    "Lokalen Spielstand öffnen"
+  ],
+  "选择文件、文件夹或 ZIP": [
+    "Choose a file, folder or ZIP",
+    "Datei, Ordner oder ZIP auswählen"
+  ],
+  " 个批次": [
+    " batches",
+    " Sicherungen"
+  ],
+  "上次下载": [
+    "Last download",
+    "Letzter Download"
+  ],
+  "只读核对": [
+    "Read-only check",
+    "Nur prüfen"
+  ],
+  "检查上一次写入的结果": [
+    "Verify the last write",
+    "Letzten Schreibvorgang prüfen"
+  ],
+  "存档库": [
+    "Save library",
+    "Spielstände"
+  ],
+  "最近备份": [
+    "Recent backups",
+    "Letzte Sicherungen"
+  ],
+  "查看全部 ": [
+    "See all ",
+    "Alle anzeigen "
+  ],
+  "暂无备份": [
+    "No backups yet",
+    "Noch keine Sicherungen"
+  ],
+  "下载存档或导入此游戏的备份后，可在此查看。": [
+    "Download a save or import a backup to see it here.",
+    "Lade einen Spielstand herunter oder importiere eine Sicherung."
+  ],
+  "打开游戏目录": [
+    "Open game folder",
+    "Spielordner öffnen"
+  ],
+  "此账号下的这个游戏还没有本地批次。": [
+    "No local batches for this game and account yet.",
+    "Für dieses Konto und Spiel gibt es noch keine lokalen Downloads."
+  ],
+  "选择云存档": [
+    "Choose cloud saves",
+    "Cloud-Spielstände auswählen"
+  ],
+  "选择存档": [
+    "Select saves",
+    "Spielstände"
+  ],
+  "补充信息": [
+    "Add details",
+    "Daten ergänzen"
+  ],
+  "连接账号": [
+    "Connect",
+    "Verbinden"
+  ],
+  "未连接": [
+    "Disconnected",
+    "Nicht verbunden"
+  ],
+  "存档管理": [
+    "Manage saves",
+    "Spielstände verwalten"
+  ],
+  "更多": [
+    "More",
+    "Mehr"
+  ],
+  "仅可下载": [
+    "Download only",
+    "Nur Download"
+  ],
+  "匹配 ": [
+    "Matches · ",
+    "Treffer · "
+  ],
+  "共 ": [
+    "Total · ",
+    "Anzahl · "
+  ],
+  "已下载": [
+    "Downloaded",
+    "Heruntergeladen"
+  ],
+  "没有匹配结果。": [
+    "No matches.",
+    "Keine Treffer."
+  ],
+  "此游戏没有返回存档。": [
+    "No saves returned for this game.",
+    "Keine Spielstände für dieses Spiel."
+  ],
+  "点击刷新列表。": [
+    "Refresh the list to start.",
+    "Aktualisiere zuerst die Liste."
+  ],
+  "已下载 ": [
+    "Downloaded · ",
+    "Geladen · "
+  ],
+  " 个 · 新增选择 ": [
+    "  · New · ",
+    "  · Neu · "
+  ],
+  "下载所选 (": [
+    "Download selected (",
+    "Auswahl laden ("
+  ],
+  "下载所选": [
+    "Download selected",
+    "Auswahl laden"
+  ],
+  "搜索": [
+    "Search",
+    "Suchen"
+  ],
+  "全选": [
+    "Select all",
+    "Alle auswählen"
+  ],
+  "刷新列表": [
+    "Refresh list",
+    "Aktualisieren"
+  ],
+  "清除选择": [
+    "Clear selection",
+    "Auswahl löschen"
+  ],
+  "尚未下载": [
+    "Nothing downloaded",
+    "Noch kein Download"
+  ],
+  "查看已下载": [
+    "View downloads",
+    "Downloads"
+  ],
+  "打开目录": [
+    "Open folder",
+    "Ordner öffnen"
+  ],
+  "查看上次下载": [
+    "View previous download",
+    "Letzten Download öffnen"
+  ],
+  "刷新于 ": [
+    "Updated ",
+    "Stand "
+  ],
+  "补充游戏信息": [
+    "Add game details",
+    "Spieldaten ergänzen"
+  ],
+  "缺少有效的 SCID 或包系列名称。可以导入此游戏的元数据 JSON，或直接打开本地文件。": [
+    "Missing SCID or package family name. Import this game's metadata JSON or open local files.",
+    "Die SCID oder der Paketfamilienname fehlt. Importiere die Metadaten als JSON oder öffne eine lokale Datei."
+  ],
+  "本机存档": [
+    "Local files",
+    "Lokale Dateien"
+  ],
+  "选择 JSON": [
+    "Select JSON",
+    "JSON auswählen"
+  ],
+  "无法打开此批次": [
+    "Cannot open batch",
+    "Download nicht verfügbar"
+  ],
+  "未找到存档文件，请检查备份目录。": [
+    "No save files found. Check the backup folder.",
+    "Keine Spielstände gefunden. Überprüfe den Sicherungsordner."
+  ],
+  "返回列表": [
+    "Back to list",
+    "Zur Liste"
+  ],
+  "搜索存档或文件": [
+    "Search saves or files",
+    "Spielstände oder Dateien suchen"
+  ],
+  "刷新更改": [
+    "Refresh changes",
+    "Aktualisieren"
+  ],
+  "编辑存档": [
+    "Edit save",
+    "Bearbeiten"
+  ],
+  "保存备份": [
+    "Save backup",
+    "Sichern"
+  ],
+  "打开备份目录": [
+    "Open backup folder",
+    "Sicherungsordner öffnen"
+  ],
+  "导出 ZIP": [
+    "Export ZIP",
+    "ZIP exportieren"
+  ],
+  "放入文件": [
+    "Place file",
+    "Datei einsetzen"
+  ],
+  "发送更改 (": [
+    "Send changes (",
+    "Änderungen senden ("
+  ],
+  "恢复上次发送前的备份": [
+    "Undo last upload",
+    "Letzten Upload rückgängig machen"
+  ],
+  "更多选项": [
+    "More options",
+    "Weitere Optionen"
+  ],
+  "有更改": [
+    "Changed",
+    "Geändert"
+  ],
+  " 个文件": [
+    " files",
+    " Dateien"
+  ],
+  "当前游戏尚无上次下载记录。": [
+    "No previous downloads for this game.",
+    "Für dieses Spiel gibt es noch keinen früheren Download."
+  ],
+  " · 已更改": [
+    " · Changed",
+    " · Geändert"
+  ],
+  "编辑": [
+    "Edit",
+    "Bearbeiten"
+  ],
+  "编辑 ": [
+    "Edit ",
+    "Bearbeiten · "
+  ],
+  "替换 ": [
+    "Replace ",
+    "Ersetzen · "
+  ],
+  "恢复原文件": [
+    "Reset file",
+    "Datei zurücksetzen"
+  ],
+  "编辑和替换仅改变本地副本。大于 2 MiB 的文件可在 editable 目录里用外部编辑器修改。": [
+    "Edits and replacements affect only the local copy. Use an external editor in the editable folder for files over 2 MiB.",
+    "Änderungen betreffen nur die lokale Kopie. Bearbeite Dateien über 2 MiB im Ordner editable mit einem externen Editor."
+  ],
+  "此容器缺少可写版本或不属于 savedGame，无法发送。": [
+    "The container has no writable version or is not a savedGame. It cannot be sent.",
+    "Dieser Container hat keine beschreibbare Version oder ist kein savedGame. Er kann nicht gesendet werden."
+  ],
+  "打开编辑目录": [
+    "Open edit folder",
+    "Arbeitsordner öffnen"
+  ],
+  "本机文件 · ": [
+    "Local file · ",
+    "Lokale Datei · "
+  ],
+  "文件内容": [
+    "File contents",
+    "Dateiinhalt"
+  ],
+  "关闭文件": [
+    "Close file",
+    "Datei schließen"
+  ],
+  "发送更改": [
+    "Send changes",
+    "Änderungen senden"
+  ],
+  "另存为": [
+    "Save as",
+    "Speichern unter"
+  ],
+  "保存副本": [
+    "Save copy",
+    "Kopie speichern"
+  ],
+  "有未保存的更改": [
+    "Unsaved changes",
+    "Ungespeicherte Änderungen"
+  ],
+  "另存为新文件，来源文件保持不变。": [
+    "Save a new file without changing the source.",
+    "Als neue Datei speichern. Das Original bleibt erhalten."
+  ],
+  "修改后请先保存本地副本。": [
+    "Save the local copy after editing.",
+    "Speichere nach dem Bearbeiten die lokale Kopie."
+  ],
+  "放弃尚未保存的更改？": [
+    "Discard unsaved changes?",
+    "Ungespeicherte Änderungen verwerfen?"
+  ],
+  "继续编辑": [
+    "Keep editing",
+    "Weiter bearbeiten"
+  ],
+  "放弃更改": [
+    "Discard",
+    "Verwerfen"
+  ],
+  "还原本地文件？": [
+    "Reset local file?",
+    "Lokale Datei zurücksetzen?"
+  ],
+  "将用下载时的原文件替换这个编辑副本，云端不会发生变化。": [
+    "This replaces the edited copy with the original download. Cloud data stays unchanged.",
+    "Die bearbeitete Kopie wird durch den ursprünglichen Download ersetzt. Die Cloud bleibt unverändert."
+  ],
+  "从备份恢复": [
+    "Restore a backup",
+    "Sicherung wiederherstellen"
+  ],
+  "选择要恢复的存档": [
+    "Select saves to restore",
+    "Spielstände auswählen"
+  ],
+  "已修改的存档": [
+    "Changed saves",
+    "Geänderte Spielstände"
+  ],
+  "该备份和当前批次没有可恢复的共同容器。": [
+    "This backup and the active batch have no matching containers to restore.",
+    "Keine gemeinsamen Container für die Wiederherstellung."
+  ],
+  "没有需要发送的更改。": [
+    "No changes to send.",
+    "Keine Änderungen zum Senden."
+  ],
+  "重新选择备份": [
+    "Choose another backup",
+    "Andere Sicherung auswählen"
+  ],
+  "预览恢复": [
+    "Preview restore",
+    "Vorschau"
+  ],
+  "预览发送": [
+    "Preview changes",
+    "Vorschau"
+  ],
+  "返回存档列表": [
+    "Back to saves",
+    "Zurück zu Spielständen"
+  ],
+  "先比较备份与本批次的原始版本，确认后只写入预览中列出的差异。": [
+    "The preview compares the backup with the original batch. Only the listed differences will be written.",
+    "Die Sicherung wird mit dem Original verglichen. Nur angezeigte Unterschiede werden geschrieben."
+  ],
+  "预览只列出已修改且勾选的文件。确认后将先备份要写入的容器，提交后回读校验。": [
+    "Only selected changes appear here. Xbox Save Transfer backs up the target containers first, then reads them back to verify the write.",
+    "Nur ausgewählte Änderungen werden gesendet. Die Zielcontainer werden zuerst gesichert und nach dem Schreiben erneut geprüft."
+  ],
+  "只读容器的本地修改不参与发送。": [
+    "Changes to read-only containers will stay local.",
+    "Änderungen an schreibgeschützten Containern bleiben lokal."
+  ],
+  "请先重新连接当前 Xbox 账号。": [
+    "Reconnect the current Xbox account first.",
+    "Verbinde zuerst das aktuelle Xbox-Konto erneut."
+  ],
+  "从其他备份恢复": [
+    "Restore from another backup",
+    "Andere Sicherung wiederherstellen"
+  ],
+  "只读核对上一次写入": [
+    "Check last write without modifying it",
+    "Letzten Schreibvorgang nur prüfen"
+  ],
+  "导入 Xbox Save Transfer 备份 ZIP": [
+    "Import Xbox Save Transfer backup ZIP",
+    "Xbox Save Transfer-Sicherung als ZIP importieren"
+  ],
+  "导入 Xbox Save Transfer 备份文件夹": [
+    "Import Xbox Save Transfer backup folder",
+    "Xbox Save Transfer-Sicherungsordner importieren"
+  ],
+  "打开游戏备份目录": [
+    "Open game backup folder",
+    "Sicherungsordner des Spiels öffnen"
+  ],
+  "只编辑本机文件": [
+    "Edit local files only",
+    "Nur lokale Dateien bearbeiten"
+  ],
+  "选择备份": [
+    "Select backup",
+    "Sicherung auswählen"
+  ],
+  "当前目标为 ": [
+    "Current target · ",
+    "Aktuelles Ziel · "
+  ],
+  "。只能选择同一账号、游戏和存储环境的备份。": [
+    ". Only backups for the same account, game and environment are available.",
+    ". Nur Sicherungen für dasselbe Konto, Spiel und dieselbe Umgebung werden angeboten."
+  ],
+  "手动备份、导入包和本地副本使用其可编辑文件。云下载、回读和写入前备份使用原始文件。": [
+    "Manual backups, imports and local copies use edited files. Cloud downloads, readbacks and pre-write backups use the originals.",
+    "Manuelle Sicherungen, Importe und lokale Kopien verwenden die bearbeiteten Dateien. Downloads, Prüfläufe und Sicherungen vor dem Schreiben verwenden die Originale."
+  ],
+  "Xbox 云存档": [
+    "Xbox cloud saves",
+    "Xbox-Cloud-Spielstände"
+  ],
+  "恢复": [
+    "Restore",
+    "Wiederherstellen"
+  ],
+  "发送": [
+    "Send",
+    "Senden"
+  ],
+  "确认": [
+    "Confirm ",
+    "Bestätigen · "
+  ],
+  " 个存档？": [
+    " saves?",
+    " Spielstände?"
+  ],
+  "将用备份里的文件替换所列云端内容。": [
+    "The listed cloud files will be replaced from the backup. ",
+    "Die aufgeführten Cloud-Dateien werden aus der Sicherung ersetzt. "
+  ],
+  "将向": [
+    "Target · ",
+    "Ziel · "
+  ],
+  "写入所列文件。": [
+    ". The listed files will be written. ",
+    ". Die aufgeführten Dateien werden geschrieben. "
+  ],
+  "写入前会检查版本并创建备份。": [
+    "Versions will be checked and a backup made first. ",
+    "Zuerst werden Versionen geprüft und eine Sicherung erstellt. "
+  ],
+  "请先退出正在运行的游戏。": [
+    "Close the game before continuing.",
+    "Schließe das Spiel, bevor du fortfährst."
+  ],
+  "选择文件": [
+    "Choose file",
+    "Datei wählen"
+  ],
+  "选择文件夹": [
+    "Choose folder",
+    "Ordner wählen"
+  ],
+  "选择 ZIP": [
+    "Choose ZIP",
+    "ZIP wählen"
+  ],
+  "搜索文件": [
+    "Search files",
+    "Dateien suchen"
+  ],
+  "来源文件": [
+    "Source files",
+    "Quelldateien"
+  ],
+  "放入本地副本": [
+    "Replace local copy",
+    "Lokale Kopie ersetzen"
+  ],
+  "本机文件": [
+    "Local files",
+    "Lokale Dateien"
+  ],
+  "只在本机编辑，保存时另存为新文件。": [
+    "Edit locally and save as a new file.",
+    "Lokal bearbeiten und als neue Datei speichern."
+  ],
+  "目标存档": [
+    "Target save",
+    "Zielspielstand"
+  ],
+  "目标文件": [
+    "Target file",
+    "Zieldatei"
+  ],
+  "放入": [
+    "Place file",
+    "Einsetzen"
+  ],
+  "打开编辑器": [
+    "Open editor",
+    "Editor öffnen"
+  ],
+  "内置编辑器支持 2 MiB 以内的文本或二进制文件。ZIP 中的文件逐项打开。": [
+    "The editor supports text and binary files up to 2 MiB. Open files in a ZIP one at a time.",
+    "Der Editor öffnet Text- und Binärdateien bis 2 MiB. ZIP-Inhalte lassen sich einzeln öffnen."
+  ],
+  "按原始字节替换所选文件。请核对游戏、文件格式与目标槽。": [
+    "Raw bytes will replace the target. Check the game, format and slot.",
+    "Die Datei wird bytegenau ersetzt. Prüfe Spiel, Format und Speicherplatz."
+  ],
+  "选择替换文件": [
+    "Choose replacement",
+    "Ersatzdatei auswählen"
+  ],
+  "尚未选择文件": [
+    "No file selected",
+    "Keine Datei ausgewählt"
+  ],
+  "未找到文件。": [
+    "No files found.",
+    "Keine Dateien gefunden."
+  ],
+  "选择存档文件、文件夹或 ZIP。": [
+    "Choose a save file, folder or ZIP.",
+    "Spielstand, Ordner oder ZIP auswählen."
+  ],
+  "替换本地文件？": [
+    "Replace local file?",
+    "Lokale Datei ersetzen?"
+  ],
+  "将覆盖这个文件的本地编辑副本。原始备份保留，云端不会发生变化。": [
+    "This overwrites the edited copy. The original backup and cloud data will stay unchanged.",
+    "Die bearbeitete Kopie wird überschrieben. Die ursprüngliche Sicherung und die Cloud bleiben unverändert."
+  ],
+  "确认放入": [
+    "Confirm replacement",
+    "Ersetzen"
+  ],
+  "最近完成的操作 (": [
+    "Recent activity (",
+    "Letzte Vorgänge ("
+  ],
+  "最近完成的操作": [
+    "Recent activity",
+    "Letzte Vorgänge"
+  ],
+  "当前没有排队的操作": [
+    "Queue is empty",
+    "Warteschlange ist leer"
+  ],
+  "传输时将显示进度，完成后可在这里检查结果。": [
+    "Transfer progress appears while jobs run. Check the results here afterward.",
+    "Hier findest du die Ergebnisse abgeschlossener Übertragungen."
+  ],
+  "全部已读": [
+    "Mark all as read",
+    "Alle als gelesen"
+  ],
+  "还没有备份": [
+    "No backups yet",
+    "Noch keine Sicherungen"
+  ],
+  "在游戏页选择存档，下载的批次会按账号和游戏出现在这里。": [
+    "Choose saves on the game page. Downloads appear here by account and game.",
+    "Wähle Spielstände auf der Spielseite. Downloads werden nach Konto und Spiel angezeigt."
+  ],
+  " 个批次 · ": [
+    " batches · ",
+    " Downloads · "
+  ],
+  "浏览": [
+    "Browse",
+    "Durchsuchen"
+  ],
+  "存储": [
+    "Storage",
+    "Speicher"
+  ],
+  "　添加": [
+    " Add",
+    " Hinzufügen"
+  ],
+  "存档和存储": [
+    "Saves and storage",
+    "Spielstände und Speicher"
+  ],
+  "管理用于新备份的路径": [
+    "Set a folder for new backups",
+    "Ziel für neue Sicherungen festlegen"
+  ],
+  "查看操作结果和诊断": [
+    "See results and diagnostics",
+    "Ergebnisse und Diagnose anzeigen"
+  ],
+  "在游戏详情页选择心形按钮即可添加。": [
+    "Select the heart on a game's page to add it.",
+    "Wähle das Herz auf der Spielseite, um ein Spiel hinzuzufügen."
+  ],
+  "编辑本机存档": [
+    "Edit local saves",
+    "Lokale Spielstände bearbeiten"
+  ],
+  "打开文件、文件夹或 ZIP": [
+    "Open a file, folder or ZIP",
+    "Datei, Ordner oder ZIP öffnen"
+  ],
+  "按游戏查看历史批次": [
+    "View past batches by game",
+    "Bisherige Downloads nach Spiel"
+  ],
+  "回顾传输结果": [
+    "Review transfer results",
+    "Übertragungen prüfen"
+  ],
+  "读取账号和游戏信息": [
+    "Load account and game details",
+    "Konto und Spieldaten laden"
+  ],
+  "选择备份目录": [
+    "Choose backup folder",
+    "Sicherungsordner wählen"
+  ],
+  "选择游戏以查看存档": [
+    "Select a game to see saves",
+    "Spiel wählen, um Spielstände zu sehen"
+  ],
+  "帐户": [
+    "Account",
+    "Konto"
+  ],
+  "设备与连接": [
+    "Devices & connections",
+    "Geräte und Verbindungen"
+  ],
+  "系统": [
+    "System",
+    "System"
+  ],
+  "游戏与存档": [
+    "Games & saves",
+    "Spiele und Spielstände"
+  ],
+  "应用": [
+    "App",
+    "App"
+  ],
+  "辅助功能": [
+    "Accessibility",
+    "Barrierefreiheit"
+  ],
+  "刷新账号与游戏库": [
+    "Refresh account and library",
+    "Konto und Bibliothek aktualisieren"
+  ],
+  "设置": [
+    "Settings",
+    "Einstellungen"
+  ],
+  "帮助和反馈": [
+    "Help & feedback",
+    "Hilfe und Feedback"
+  ],
+  "操作结果提示": [
+    "Activity alerts",
+    "Meldungen"
+  ],
+  "查看个人资料": [
+    "View profile",
+    "Profil anzeigen"
+  ],
+  "重新读取账号与游戏": [
+    "Refresh account and games",
+    "Konto und Spiele aktualisieren"
+  ],
+  "隐私和安全": [
+    "Privacy & safety",
+    "Datenschutz und Sicherheit"
+  ],
+  "Xbox 连接": [
+    "Xbox connection",
+    "Xbox-Verbindung"
+  ],
+  "本机存储": [
+    "Local storage",
+    "Lokaler Speicher"
+  ],
+  "检查账号": [
+    "Check account",
+    "Konto prüfen"
+  ],
+  "显示": [
+    "Display",
+    "Anzeige"
+  ],
+  "游戏图片": [
+    "Game artwork",
+    "Spielbilder"
+  ],
+  "语言和区域": [
+    "Language & region",
+    "Sprache und Region"
+  ],
+  "应用启动": [
+    "App startup",
+    "App-Start"
+  ],
+  "关于": [
+    "About",
+    "Info"
+  ],
+  "游戏库": [
+    "Game library",
+    "Spielebibliothek"
+  ],
+  "备份和存储": [
+    "Backups and storage",
+    "Sicherungen und Speicher"
+  ],
+  "发送与恢复": [
+    "Upload and restore",
+    "Senden und Wiederherstellen"
+  ],
+  "启动和退出": [
+    "Startup and exit",
+    "Start und Beenden"
+  ],
+  "操作提示": [
+    "Alerts",
+    "Meldungen"
+  ],
+  "动画效果": [
+    "Animations",
+    "Animationen"
+  ],
+  "键盘导航": [
+    "Keyboard navigation",
+    "Tastaturnavigation"
+  ],
+  "使用帮助": [
+    "User guide",
+    "Anleitung"
+  ],
+  "反馈问题": [
+    "Report a problem",
+    "Problem melden"
+  ],
+  " 剩余磁盘空间": [
+    " available",
+    " verfügbar"
+  ],
+  "存档备份": [
+    "Save backups",
+    "Spielstände sichern"
+  ],
+  "更改此应用保存新存档和备份的位置。": [
+    "Change where this app stores new saves and backups.",
+    "Lege fest, wo neue Spielstände und Sicherungen gespeichert werden."
+  ],
+  "更改文件夹": [
+    "Change folder",
+    "Ordner ändern"
+  ],
+  "已有备份": [
+    "Existing backups",
+    "Vorhandene Sicherungen"
+  ],
+  "更改目录后仍能从列表打开原有的备份。正在追加下载的批次继续使用原目录。": [
+    "Older backups remain available. Additions to an active download stay in its original folder.",
+    "Frühere Sicherungen bleiben verfügbar. Ergänzungen zu einem aktiven Download verbleiben im bisherigen Ordner."
+  ],
+  "按游戏查看备份": [
+    "View backups by game",
+    "Sicherungen nach Spiel"
+  ],
+  "存储环境": [
+    "Storage environment",
+    "Speicherumgebung"
+  ],
+  "添加语言": [
+    "Add a language",
+    "Sprache hinzufügen"
+  ],
+  "语言": [
+    "Language",
+    "Sprache"
+  ],
+  "Xbox Save Transfer 中使用的显示语言。": [
+    "Display language for Xbox Save Transfer.",
+    "Anzeigesprache für Xbox Save Transfer."
+  ],
+  "自定义语言": [
+    "Custom languages",
+    "Eigene Sprachen"
+  ],
+  "选择“添加语言”打开模板。保存文件后重新启动应用，新语言会出现在列表中。": [
+    "Select “Add a language” to open the template. Save it and restart Xbox Save Transfer to list the language.",
+    "Wähle „Sprache hinzufügen“, um die Vorlage zu öffnen. Speichere sie und starte Xbox Save Transfer neu, damit die Sprache angezeigt wird."
+  ],
+  "打开语言目录": [
+    "Open language folder",
+    "Sprachordner öffnen"
+  ],
+  "语言文件未载入": [
+    "Language file not loaded",
+    "Sprachdatei nicht geladen"
+  ],
+  "当前帐户": [
+    "Current account",
+    "Aktuelles Konto"
+  ],
+  "检查账号和游戏库": [
+    "Check account and library",
+    "Konto und Bibliothek prüfen"
+  ],
+  "游戏信息": [
+    "Game details",
+    "Spieldaten"
+  ],
+  "本机数据": [
+    "Local data",
+    "Lokale Daten"
+  ],
+  "游戏信息、存档副本与通知保存在此电脑。图片查询不发送存档内容。": [
+    "Game details, save copies and notifications stay on this PC. Artwork requests never include save contents.",
+    "Spieldaten, Kopien und Meldungen bleiben auf diesem PC. Bildabfragen enthalten keine Spielstanddateien."
+  ],
+  "反馈": [
+    "Feedback",
+    "Feedback"
+  ],
+  "在通知详情中复制诊断信息。发送给他人前请检查其中的游戏名、容器名和文件名。": [
+    "Copy diagnostics from a notification. Check the game, container and file names before sharing.",
+    "Kopiere die Diagnose aus einer Meldung. Prüfe Spiel-, Container- und Dateinamen vor dem Teilen."
+  ],
+  "任务结果保存在右上角的通知中。关闭提示后仍可查看记录。": [
+    "Results are kept in Notifications at the top right even when alerts are off.",
+    "Ergebnisse bleiben oben rechts in den Benachrichtigungen verfügbar, auch wenn Meldungen deaktiviert sind."
+  ],
+  "显示操作结果提示": [
+    "Show activity alerts",
+    "Meldungen anzeigen"
+  ],
+  "传输记录": [
+    "Transfer history",
+    "Übertragungsverlauf"
+  ],
+  "打开队列": [
+    "Open queue",
+    "Warteschlange öffnen"
+  ],
+  "显示隐藏的游戏": [
+    "Show hidden games",
+    "Ausgeblendete Spiele anzeigen"
+  ],
+  "收起侧边栏": [
+    "Collapse sidebar",
+    "Seitenleiste einklappen"
+  ],
+  "图片来源": [
+    "Artwork sources",
+    "Bildquellen"
+  ],
+  "根据 Xbox 游戏历史中的游戏标识查询微软目录。缺图的 Win32 游戏会按公开游戏名依次查询 Steam 和 Lutris，只采用唯一同名的 Windows 条目。": [
+    "Xbox Save Transfer queries the Microsoft catalog by Xbox title ID. For missing Win32 artwork, it searches Steam and then Lutris by public game name. Only a unique Windows title with an exact name match is used.",
+    "Xbox Save Transfer sucht per Xbox-Titel-ID im Microsoft-Katalog. Fehlen Win32-Bilder, wird der öffentliche Spielname erst bei Steam und dann bei Lutris gesucht. Es werden nur eindeutige Windows-Treffer mit gleichem Namen übernommen."
+  ],
+  "图片缓存": [
+    "Artwork cache",
+    "Bildspeicher"
+  ],
+  "重新获取缺失图片": [
+    "Retry missing artwork",
+    "Fehlende Bilder erneut laden"
+  ],
+  "启动行为": [
+    "Startup behavior",
+    "Startverhalten"
+  ],
+  "退出前询问": [
+    "Ask before exiting",
+    "Vor dem Beenden fragen"
+  ],
+  "跟随系统": [
+    "Use system setting",
+    "Systemeinstellung verwenden"
+  ],
+  "Tab / Shift + Tab · 切换焦点": [
+    "Tab / Shift + Tab · Move focus",
+    "Tab / Umschalt + Tab · Fokus wechseln"
+  ],
+  "后退和前进": [
+    "Back and forward",
+    "Zurück und vorwärts"
+  ],
+  "返回或关闭": [
+    "Go back or close",
+    "Zurück oder schließen"
+  ],
+  "保存文件": [
+    "Save file",
+    "Datei speichern"
+  ],
+  "选择存档后可编辑本地副本。预览确认后只发送所选的更改，写入前生成备份，完成后进行回读核对。": [
+    "Edit the local copy first. Xbox Save Transfer sends only selected changes after confirmation, backs up the affected saves and verifies them by reading them back.",
+    "Bearbeite die lokale Kopie. Nach Bestätigung werden die betroffenen Spielstände gesichert, ausgewählte Änderungen gesendet und durch erneutes Lesen geprüft."
+  ],
+  "恢复备份": [
+    "Restore backup",
+    "Sicherung wiederherstellen"
+  ],
+  "在回读批次中选择恢复上次发送前的备份，或从更多选项中选择其他备份。": [
+    "Undo the last upload in the verified batch, or select a different backup under More options.",
+    "Mache den letzten Upload im geprüften Download rückgängig oder wähle unter Weitere Optionen eine andere Sicherung."
+  ],
+  "选择游戏": [
+    "Select game",
+    "Spiel wählen"
+  ],
+  "本机编辑": [
+    "Local editing",
+    "Lokale Bearbeitung"
+  ],
+  "可直接选择本机文件、文件夹和 ZIP，编辑后另存为新文件。": [
+    "Choose local files, folders or ZIP archives. Save edits as a new file.",
+    "Wähle lokale Dateien, Ordner oder ZIP-Archive. Speichere Änderungen als neue Datei."
+  ],
+  "文件格式": [
+    "File formats",
+    "Dateiformate"
+  ],
+  "支持通用文本和十六进制编辑。游戏专用的格式、校验和及其他文件依赖需要由相应的游戏工具处理。": [
+    "Text and hex editing are supported. Use the appropriate game tool for game-specific formats, checksums and related files.",
+    "Text- und Hexbearbeitung werden unterstützt. Für spezielle Formate, Prüfsummen und abhängige Dateien benötigst du das passende Spielwerkzeug."
+  ],
+  "打开右上角通知，选中发生问题的记录并复制诊断信息。请核对内容后再自行分享。": [
+    "Open Notifications at the top right and select the relevant item. Copy and review the diagnostics before sharing.",
+    "Öffne oben rechts die Benachrichtigungen, wähle den betroffenen Eintrag und prüfe die kopierte Diagnose vor dem Teilen."
+  ],
+  "打开通知": [
+    "Open notifications",
+    "Benachrichtigungen öffnen"
+  ],
+  "版本": [
+    "Version",
+    "Version"
+  ],
+  "Xbox 存档库": [
+    "Xbox save library",
+    "Xbox-Spielstandbibliothek"
+  ],
+  "Windows 连接组件": [
+    "Windows connection component",
+    "Windows-Verbindungskomponente"
+  ],
+  "第三方许可": [
+    "Third-party licenses",
+    "Drittanbieterlizenzen"
+  ],
+  "帮助": [
+    "Help",
+    "Hilfe"
+  ],
+  "搜索游戏、存档等": [
+    "Search games, saves and more",
+    "Spiele und Spielstände suchen"
+  ],
+  "Xbox Save Transfer 主页": [
+    "Xbox Save Transfer home",
+    "Xbox Save Transfer-Startseite"
+  ],
+  "存档": [
+    "Save",
+    "Spielstand"
+  ],
+  "云端给出的文件上传地址不符合预期，未发送存档。": [
+    "The upload URL was unexpected. No save was sent.",
+    "Die Upload-Adresse ist unerwartet. Es wurde kein Spielstand gesendet."
+  ],
+  "当前游戏缺少云存储信息。": [
+    "Cloud storage details are missing for this game.",
+    "Für dieses Spiel fehlen Cloud-Speicherdaten."
+  ],
+  "当前账号与已选择的游戏不一致。": [
+    "The current account does not match the selected game.",
+    "Das Konto passt nicht zum gewählten Spiel."
+  ],
+  "列举云存档": [
+    "List cloud saves",
+    "Cloud-Spielstände abrufen"
+  ],
+  "云存档列表格式异常。": [
+    "Invalid cloud save list.",
+    "Ungültige Cloud-Liste."
+  ],
+  "云端目录存在重复或空的容器名。": [
+    "The cloud directory contains an empty or duplicate container name.",
+    "Die Cloud enthält leere oder doppelte Containernamen."
+  ],
+  "无法识别存档容器名。": [
+    "Unrecognized save container name.",
+    "Unbekannter Containername."
+  ],
+  "读取容器 · ": [
+    "Read container · ",
+    "Container lesen · "
+  ],
+  "下载文件 · ": [
+    "Download file · ",
+    "Datei herunterladen · "
+  ],
+  "文件大小与云端清单不一致。": [
+    "File size differs from the cloud manifest.",
+    "Die Dateigröße weicht vom Cloud-Manifest ab."
+  ],
+  "已有上传任务。": [
+    "An upload is already running.",
+    "Ein Upload läuft bereits."
+  ],
+  "申请云存档写入锁": [
+    "Request write lock",
+    "Schreibsperre anfordern"
+  ],
+  "释放云存档写入锁": [
+    "Release write lock",
+    "Schreibsperre aufheben"
+  ],
+  "尚未锁定云存档。": [
+    "Cloud saves are not locked yet.",
+    "Die Cloud-Spielstände sind noch nicht gesperrt."
+  ],
+  "申请文件上传地址": [
+    "Request upload URL",
+    "Upload-Adresse anfordern"
+  ],
+  "发送文件块失败，尚未提交该容器。": [
+    "Could not send a file block. The container has not been submitted.",
+    "Ein Dateiblock konnte nicht gesendet werden. Der Container wurde noch nicht übermittelt."
+  ],
+  "文件块被存储服务拒绝。": [
+    "Storage rejected the file block.",
+    "Der Speicherdienst hat den Dateiblock abgelehnt."
+  ],
+  "提交云文件": [
+    "Commit cloud file",
+    "Cloud-Datei bestätigen"
+  ],
+  "该容器不支持受版本保护的写回。": [
+    "This container does not support version-checked uploads.",
+    "Dieser Container unterstützt keine versionsgeprüften Uploads."
+  ],
+  "该容器名不能用于写回。": [
+    "This container name cannot be used for uploads.",
+    "Dieser Containername ist für Uploads ungeeignet."
+  ],
+  "写回容器 · ": [
+    "Publish container · ",
+    "Container schreiben · "
+  ],
+  "探索": [
+    "Exploration",
+    "Erkundung"
+  ],
+  "冒险": [
+    "Adventure",
+    "Abenteuer"
+  ],
+  "竞速": [
+    "Racing",
+    "Rennspiel"
+  ],
+  "存档 {0}": [
+    "Save {0}",
+    "Spielstand {0}"
+  ],
+  "图片请求或解码失败": [
+    "Image download or decoding failed",
+    "Bild konnte nicht geladen oder dekodiert werden"
+  ],
+  "目录未返回准确匹配的图片，或接口暂不可用": [
+    "No exact match or artwork service unavailable",
+    "Kein exakter Treffer oder Bilddienst nicht verfügbar"
+  ],
+  "目录不存在，可能已被移动。": [
+    "The folder is missing or was moved.",
+    "Der Ordner fehlt oder wurde verschoben."
+  ],
+  "该通知不存在。": [
+    "Notification not found.",
+    "Benachrichtigung nicht gefunden."
+  ],
+  "未取得可用图像": [
+    "No image available",
+    "Kein Bild verfügbar"
+  ],
+  "请选择本地磁盘。": [
+    "Select a local drive.",
+    "Wähle ein lokales Laufwerk."
+  ],
+  "游戏元数据 (*.json)": [
+    "Game metadata (*.json)",
+    "Spielmetadaten (*.json)"
+  ],
+  "此存档不在本次下载中。": [
+    "This save is not part of the current download.",
+    "Der Spielstand gehört nicht zum aktuellen Download."
+  ],
+  "存档备份 (*.zip)": [
+    "Save backup (*.zip)",
+    "Spielstand-Sicherung (*.zip)"
+  ],
+  "Xbox Save Transfer 备份 (*.zip)": [
+    "Xbox Save Transfer backup (*.zip)",
+    "Xbox Save Transfer-Sicherung (*.zip)"
+  ],
+  "请求的操作不可用。": [
+    "This action is unavailable.",
+    "Diese Aktion ist nicht verfügbar."
+  ],
+  "请等待当前操作完成。": [
+    "Wait for the current task to finish.",
+    "Warte, bis der aktuelle Vorgang abgeschlossen ist."
+  ],
+  "当前游戏已经切换，请重新打开。": [
+    "The selected game changed. Open it again.",
+    "Das ausgewählte Spiel hat sich geändert. Öffne es erneut."
+  ],
+  "当前批次已经切换。": [
+    "The active batch has changed.",
+    "Der aktive Download hat sich geändert."
+  ],
+  "文件操作未能完成，请检查磁盘空间、路径及权限。": [
+    "File operation failed. Check disk space, path and permissions.",
+    "Dateivorgang fehlgeschlagen. Prüfe Speicherplatz, Pfad und Berechtigungen."
+  ],
+  "无法完成此操作。": [
+    "This action could not be completed.",
+    "Der Vorgang konnte nicht abgeschlossen werden."
+  ],
+  "未完成": [
+    "Incomplete",
+    "Unvollständig"
+  ],
+  "Xbox Save Transfer · Xbox 存档库": [
+    "Xbox Save Transfer · Xbox save library",
+    "Xbox Save Transfer · Xbox-Spielstandbibliothek"
+  ],
+  "未找到原版 Xbox-Save-Transfer Windows 组件，或组件与发行版不一致。": [
+    "The original Xbox-Save-Transfer Windows components are missing or do not match this release.",
+    "Die Windows-Komponenten von Xbox-Save-Transfer fehlen oder passen nicht zu dieser Version."
+  ],
+  "缺少 Windows PowerShell。": [
+    "Windows PowerShell is missing.",
+    "Windows PowerShell fehlt."
+  ],
+  "Windows 拒绝启动 Xbox 组件。请检查应用权限及组织策略。": [
+    "Windows denied permission to start the Xbox component. Check app permissions and organization policies.",
+    "Windows hat den Start der Xbox-Komponente verweigert. Prüfe App-Berechtigungen und Richtlinien."
+  ],
+  "Xbox 组件无法在当前系统架构中启动。": [
+    "The Xbox component cannot run on this system architecture.",
+    "Die Xbox-Komponente unterstützt diese Architektur nicht."
+  ],
+  "Xbox 组件启动失败。请检查 Windows 上的 Xbox 应用和游戏服务。": [
+    "Xbox component startup failed. Check the Xbox app and Gaming Services on Windows.",
+    "Die Xbox-Komponente konnte nicht gestartet werden. Prüfe die Xbox-App und Gaming Services."
+  ],
+  "Xbox 服务返回的数据无法解析。": [
+    "The Xbox response could not be parsed.",
+    "Die Xbox-Antwort konnte nicht gelesen werden."
+  ],
+  "Xbox 服务返回的数据类型不符。": [
+    "Unexpected Xbox response type.",
+    "Unerwarteter Xbox-Antworttyp."
+  ],
+  "Xbox 账号连接需要 Windows。": [
+    "Connecting to Xbox requires Windows.",
+    "Für die Xbox-Verbindung ist Windows erforderlich."
+  ],
+  "Xbox 组件启动超时。": [
+    "Xbox component startup timed out.",
+    "Zeitüberschreitung beim Start der Xbox-Komponente."
+  ],
+  "退出码 {0}": [
+    "Exit code {0}",
+    "Exitcode {0}"
+  ],
+  "Xbox 未能验证当前个人资料。请检查 Xbox 应用中的账号和网络。": [
+    "Xbox could not verify the current profile. Check your account in the Xbox app and your network.",
+    "Xbox konnte das Profil nicht bestätigen. Prüfe dein Konto in der Xbox-App und das Netzwerk."
+  ],
+  "Xbox 账号已切换，请重新读取游戏。": [
+    "Your Xbox account has changed. Reload the games.",
+    "Das Xbox-Konto wurde gewechselt. Lade die Spiele erneut."
+  ],
+  "验证 Xbox 账号超时。请检查 Xbox 游戏服务是否正常运行。": [
+    "Xbox verification timed out. Check Gaming Services.",
+    "Zeitüberschreitung bei der Xbox-Prüfung. Prüfe Gaming Services."
+  ],
+  "Xbox 连接已经关闭。": [
+    "The Xbox connection is closed.",
+    "Die Xbox-Verbindung ist geschlossen."
+  ],
+  "Xbox 连接中断。如果正在上传，请先进行只读核对。": [
+    "Xbox disconnected. After an upload, run a read-only check first.",
+    "Xbox-Verbindung getrennt. Prüfe nach einem Upload zuerst den Schreibstatus."
+  ],
+  "Xbox 请求未完成，请检查网络。": [
+    "Xbox request failed. Check your network.",
+    "Xbox-Anfrage fehlgeschlagen. Prüfe das Netzwerk."
+  ],
+  "Xbox 组件返回的状态无效。": [
+    "The Xbox component returned an invalid status.",
+    "Die Xbox-Komponente meldete einen ungültigen Status."
+  ],
+  "当前 Xbox 会话需要重新验证。": [
+    "Verify the Xbox session again.",
+    "Bestätige die Xbox-Sitzung erneut."
+  ],
+  "当前账号无权访问这项云存档。": [
+    "This account cannot access the cloud save.",
+    "Dieses Konto hat keinen Zugriff auf den Cloud-Spielstand."
+  ],
+  "未找到对应的云存档资源。": [
+    "Cloud save resource not found.",
+    "Cloud-Ressource nicht gefunden."
+  ],
+  "云存档正被使用或版本已变化。": [
+    "The cloud save is busy or its version changed.",
+    "Der Cloud-Spielstand ist belegt oder wurde geändert."
+  ],
+  "云存档已更新，请重新读取后再操作。": [
+    "The cloud save changed. Read it again first.",
+    "Der Cloud-Spielstand wurde geändert. Lies ihn zuerst erneut."
+  ],
+  "云存档当前被锁定。": [
+    "The cloud save is locked.",
+    "Der Cloud-Spielstand ist gesperrt."
+  ],
+  "Xbox 服务请求过于频繁，稍后再试。": [
+    "Too many Xbox requests. Try again later.",
+    "Zu viele Xbox-Anfragen. Versuche es später erneut."
+  ],
+  "Xbox 服务暂时不可用，请稍后再试。": [
+    "Xbox is temporarily unavailable. Try again later.",
+    "Xbox ist vorübergehend nicht verfügbar. Versuche es später erneut."
+  ],
+  "Xbox 服务拒绝了该请求。": [
+    "Xbox refused the request.",
+    "Xbox hat die Anfrage abgelehnt."
+  ],
+  "Xbox 返回了重复或无效的分页标记。": [
+    "Xbox returned a repeated or invalid page token.",
+    "Xbox lieferte ein doppeltes oder ungültiges Seitenkennzeichen."
+  ],
+  "Xbox 返回的页数超过预期，已停止读取。": [
+    "Stopped because Xbox returned too many pages.",
+    "Wegen zu vieler Xbox-Seiten wurde das Lesen beendet."
+  ],
+  "读取账号的游戏历史": [
+    "Load game history",
+    "Spielverlauf laden"
+  ],
+  "服务未返回游戏历史列表。": [
+    "The service did not return a game history list.",
+    "Der Dienst lieferte keinen Spielverlauf."
+  ],
+  "无法启动记事本。请在语言目录中打开模板。": [
+    "Could not start Notepad. Open the template in the language folder.",
+    "Editor konnte nicht gestartet werden. Öffne die Vorlage im Sprachordner."
+  ],
+  "语言文件过大或无法读取。": [
+    "The language file is too large or unreadable.",
+    "Die Sprachdatei ist zu groß oder nicht lesbar."
+  ],
+  "语言文件格式不正确。": [
+    "Invalid language file format.",
+    "Ungültiges Sprachdateiformat."
+  ],
+  "语言名称无效。": [
+    "Invalid language name.",
+    "Ungültiger Sprachname."
+  ],
+  "缺少翻译字典。": [
+    "Missing translation table.",
+    "Übersetzungen fehlen."
+  ],
+  "语言区域代码无效。": [
+    "Invalid locale code.",
+    "Ungültiger Sprachcode."
+  ],
+  "存在无效的翻译。": [
+    "Invalid translation.",
+    "Ungültige Übersetzung."
+  ],
+  "翻译中的占位符与原文不一致。": [
+    "The translation placeholders do not match the original.",
+    "Die Platzhalter stimmen nicht mit dem Original überein."
+  ],
+  "请选择可用语言。": [
+    "Select an available language.",
+    "Wähle eine verfügbare Sprache."
+  ],
+  "我的语言 ": [
+    "My language ",
+    "Meine Sprache "
+  ],
+  "不能把不同账号的游戏记入同一次枚举。": [
+    "Cannot mix games from different accounts in one scan.",
+    "Eine Abfrage darf nur Spiele desselben Kontos enthalten."
+  ],
+  "无效的游戏属性。": [
+    "Invalid game property.",
+    "Ungültige Spieleigenschaft."
+  ],
+  "备份记录与已有批次冲突。": [
+    "The backup conflicts with an existing batch.",
+    "Die Sicherung kollidiert mit einem bestehenden Download."
+  ],
+  "找不到属于当前账号和游戏的该次备份。": [
+    "No matching backup for this account and game.",
+    "Keine passende Sicherung für dieses Konto und Spiel."
+  ],
+  "大于 2 MiB 的文件请使用外部编辑器。": [
+    "Use an external editor for files over 2 MiB.",
+    "Verwende für Dateien über 2 MiB einen externen Editor."
+  ],
+  "编辑内容的格式无效。": [
+    "Invalid document format.",
+    "Ungültiges Dokumentformat."
+  ],
+  "请按两个十六进制字符一组填写数据。": [
+    "Enter hexadecimal bytes as pairs of digits.",
+    "Gib hexadezimale Bytes in Zweiergruppen ein."
+  ],
+  "内置编辑器支持不超过 2 MiB 的文件。": [
+    "The built-in editor accepts files up to 2 MiB.",
+    "Der integrierte Editor unterstützt Dateien bis 2 MiB."
+  ],
+  "来源已被修改或替换，请重新选择。": [
+    "The source was changed or replaced. Select it again.",
+    "Die Quelle wurde geändert oder ersetzt. Wähle sie erneut aus."
+  ],
+  "压缩包损坏或格式不受支持。": [
+    "Archive damaged or unsupported.",
+    "Archiv beschädigt oder nicht unterstützt."
+  ],
+  "来源文件不完整。": [
+    "Incomplete source file.",
+    "Unvollständige Quelldatei."
+  ],
+  "来源文件长度发生变化。": [
+    "The source file size changed.",
+    "Die Größe der Quelldatei hat sich geändert."
+  ],
+  "来源文件不存在，或指向链接。": [
+    "Source missing or linked.",
+    "Quelle fehlt oder ist eine Verknüpfung."
+  ],
+  "所选目录中的文件过多，请选择更小的目录。": [
+    "Too many files. Select a smaller folder.",
+    "Zu viele Dateien. Wähle einen kleineren Ordner."
+  ],
+  "单个文件大小超过 2 GiB。": [
+    "A file exceeds 2 GiB.",
+    "Eine Datei überschreitet 2 GiB."
+  ],
+  "存在重复的来源文件名。": [
+    "Duplicate source filename.",
+    "Doppelter Quelldateiname."
+  ],
+  "请选择存档文件夹。": [
+    "Choose a save folder.",
+    "Wähle einen Spielstandordner."
+  ],
+  "请选择导入备份目录以校验游戏信息。": [
+    "Use Import folder to validate the game details.",
+    "Nutze den Ordnerimport zur Prüfung der Spieldaten."
+  ],
+  "来源目录含有链接或目录联接。": [
+    "The source contains links or directory junctions.",
+    "Die Quelle enthält Verknüpfungen oder Verzeichnisverbindungen."
+  ],
+  "来源不是普通文件。": [
+    "The source is not a regular file.",
+    "Die Quelle ist keine reguläre Datei."
+  ],
+  "压缩包内的文件过多。": [
+    "Too many files in archive.",
+    "Zu viele Dateien im Archiv."
+  ],
+  "压缩包包含无效路径。": [
+    "The archive contains an invalid path.",
+    "Das Archiv enthält einen ungültigen Pfad."
+  ],
+  "不支持加密项或链接。": [
+    "Encrypted entries and links are unsupported.",
+    "Verschlüsselte Einträge und Verknüpfungen werden nicht unterstützt."
+  ],
+  "请在游戏的备份页导入此 Xbox Save Transfer 备份包。": [
+    "Import this Xbox Save Transfer archive from the game's backup page.",
+    "Importiere dieses Xbox Save Transfer-Archiv über die Sicherungsseite des Spiels."
+  ],
+  "解压后的数据超过 16 GiB。": [
+    "Uncompressed data exceeds 16 GiB.",
+    "Entpackte Daten überschreiten 16 GiB."
+  ],
+  "请选择存档文件。": [
+    "Choose a save file.",
+    "Wähle eine Spielstanddatei."
+  ],
+  "没有可以处理的文件。": [
+    "No usable files.",
+    "Keine geeigneten Dateien."
+  ],
+  "来源已过期，请重新选择文件。": [
+    "The source expired. Select a file again.",
+    "Die Quelle ist abgelaufen. Wähle erneut eine Datei."
+  ],
+  "来源和目标是同一个文件。": [
+    "Source and destination are the same file.",
+    "Quelle und Ziel sind dieselbe Datei."
+  ],
+  "来源与当前编辑副本的内容完全相同。": [
+    "The source already matches the edited copy.",
+    "Die Quelle stimmt bereits mit der bearbeiteten Kopie überein."
+  ],
+  "本次放入尚未确认或目标已更改。": [
+    "Replacement not confirmed or target changed.",
+    "Ersetzung nicht bestätigt oder Ziel geändert."
+  ],
+  "来源已更改，请重新预览。": [
+    "The source changed. Preview again.",
+    "Quelle geändert. Öffne die Vorschau erneut."
+  ],
+  "本地副本已更改，请重新预览。": [
+    "The local copy changed. Preview again.",
+    "Lokale Kopie geändert. Öffne die Vorschau erneut."
+  ],
+  "无法读取记录，文件可能不完整或没有访问权限。": [
+    "Could not read the record. Check the file and its permissions.",
+    "Eintrag nicht lesbar. Prüfe Datei und Berechtigungen."
+  ],
+  "备份中含有无效路径。": [
+    "The backup contains an invalid path.",
+    "Die Sicherung enthält einen ungültigen Pfad."
+  ],
+  "备份内不允许使用链接或联接目录。": [
+    "Links and junctions are not allowed in backups.",
+    "Verknüpfungen und Verzeichnisverbindungen sind in Sicherungen nicht erlaubt."
+  ],
+  "目标超出了当前备份目录。": [
+    "The destination is outside this backup.",
+    "Das Ziel liegt außerhalb dieser Sicherung."
+  ],
+  "缺少有效的账号或游戏标识。": [
+    "Invalid account or game ID.",
+    "Ungültige Konto- oder Spiel-ID."
+  ],
+  "该游戏缺少有效的 SCID 或包系列名称。可从你自己的游戏元数据补充。": [
+    "The game lacks a valid SCID or package family name. Add the game's metadata.",
+    "Eine gültige SCID oder ein Paketfamilienname fehlt. Ergänze die Spielmetadaten."
+  ],
+  "游戏信息不完整。": [
+    "Incomplete game details.",
+    "Unvollständige Spieldaten."
+  ],
+  "无法识别备份中的游戏信息。": [
+    "Unrecognized backup game details.",
+    "Unbekannte Spieldaten in der Sicherung."
+  ],
+  "存档文件缺少文件名或云端标识。": [
+    "The save has a missing filename or cloud ID.",
+    "Dateiname oder Cloud-ID fehlt."
+  ],
+  "无效的云文件标识。": [
+    "Invalid cloud file ID.",
+    "Ungültige Cloud-Datei-ID."
+  ],
+  "无法识别云文件的类型。": [
+    "Unknown cloud file type.",
+    "Unbekannter Cloud-Dateityp."
+  ],
+  "云文件大小无效。": [
+    "Invalid cloud file size.",
+    "Ungültige Cloud-Dateigröße."
+  ],
+  "无法识别云端容器清单。": [
+    "Unrecognized cloud manifest.",
+    "Unbekanntes Cloud-Manifest."
+  ],
+  "无法识别云端容器里的文件列表。": [
+    "Unrecognized cloud file list.",
+    "Unbekannte Dateiliste des Cloud-Containers."
+  ],
+  "容器中存在重名文件。": [
+    "Duplicate filenames inside one container.",
+    "Doppelte Dateinamen im Container."
+  ],
+  "读取账号与游戏库": [
+    "Load account and library",
+    "Konto und Bibliothek laden"
+  ],
+  "更改存档目录": [
+    "Change save folder",
+    "Speicherordner ändern"
+  ],
+  "切换存档磁盘": [
+    "Change drive",
+    "Laufwerk wechseln"
+  ],
+  "刷新云存档": [
+    "Refresh cloud saves",
+    "Cloud-Spielstände aktualisieren"
+  ],
+  "下载所选存档": [
+    "Download selection",
+    "Auswahl herunterladen"
+  ],
+  "创建备份": [
+    "Create backup",
+    "Sicherung erstellen"
+  ],
+  "导入备份目录": [
+    "Import backup folder",
+    "Sicherungsordner importieren"
+  ],
+  "保存编辑": [
+    "Save edits",
+    "Änderungen speichern"
+  ],
+  "替换文件": [
+    "Replace file",
+    "Datei ersetzen"
+  ],
+  "还原本地文件": [
+    "Reset local file",
+    "Lokale Datei zurücksetzen"
+  ],
+  "发送存档": [
+    "Send saves",
+    "Spielstände senden"
+  ],
+  "更改游戏标记": [
+    "Change game flags",
+    "Spielmarkierung ändern"
+  ],
+  "生成发送预览": [
+    "Prepare preview",
+    "Vorschau erstellen"
+  ],
+  "获取游戏图片": [
+    "Load artwork",
+    "Spielbilder laden"
+  ],
+  "读取文件": [
+    "Read file",
+    "Datei lesen"
+  ],
+  "保存设置": [
+    "Save settings",
+    "Einstellungen speichern"
+  ],
+  "打开游戏": [
+    "Open game",
+    "Spiel öffnen"
+  ],
+  "打开批次": [
+    "Open batch",
+    "Download öffnen"
+  ],
+  "选择来源": [
+    "Select source",
+    "Quelle wählen"
+  ],
+  "读取本机文件": [
+    "Read local file",
+    "Lokale Datei lesen"
+  ],
+  "另存为本机文件": [
+    "Save local copy",
+    "Lokale Kopie speichern"
+  ],
+  "检查替换文件": [
+    "Check replacement",
+    "Ersatzdatei prüfen"
+  ],
+  "读取备份": [
+    "Read backup",
+    "Sicherung lesen"
+  ],
+  "打开语言模板": [
+    "Open translation template",
+    "Sprachvorlage öffnen"
+  ],
+  "待核对": [
+    "Check required",
+    "Prüfung erforderlich"
+  ],
+  "失败": [
+    "Failed",
+    "Fehlgeschlagen"
+  ],
+  "未完成。": [
+    "Incomplete.",
+    "Unvollständig."
+  ],
+  "部分游戏图片不可用": [
+    "Some artwork is unavailable",
+    "Einige Spielbilder fehlen"
+  ],
+  "{0} 款游戏未能取得匹配图片，已显示名称占位。可刷新游戏库重试。": [
+    "No matching artwork for {0} games. Showing names instead. Refresh the library to retry.",
+    "Für {0} Spiele fehlen passende Bilder. Es werden Namen angezeigt. Aktualisiere die Bibliothek, um es erneut zu versuchen."
+  ],
+  "请编辑并保存模板，重启后即可选择新语言。": [
+    "Edit and save the template. Restart to select the new language.",
+    "Bearbeite und speichere die Vorlage. Nach dem Neustart kannst du die neue Sprache auswählen."
+  ],
+  "识别出 {0} 个本地文件。": [
+    "Found {0} local files.",
+    "{0} lokale Dateien gefunden."
+  ],
+  "{0} · {1}，已替换本地副本，尚未发送。": [
+    "{0} · {1} was replaced locally. No upload yet.",
+    "{0} · {1} wurde lokal ersetzt. Noch nicht hochgeladen."
+  ],
+  "已写入独立文件，未修改来源。": [
+    "Wrote a new file. Source unchanged.",
+    "Neue Datei gespeichert. Quelle unverändert."
+  ],
+  "库中共 {0} 款游戏，{1} 款具有完整存储标识。": [
+    "Library · {0} games, {1} with complete storage IDs.",
+    "Bibliothek · {0} Spiele, davon {1} mit vollständigen Speicher-IDs."
+  ],
+  "列出 {0} 个容器。": [
+    "Listed {0} containers.",
+    "{0} Container geladen."
+  ],
+  "部分存档未能读取": [
+    "Could not read some saves",
+    "Einige Spielstände nicht lesbar"
+  ],
+  "其中 {0} 个暂不可用。": [
+    "{0} temporarily unavailable.",
+    "{0} vorübergehend nicht verfügbar."
+  ],
+  "本次请求 {0} 个，当前批次共 {1} 个容器。": [
+    "Requested {0}. The active batch contains {1} containers.",
+    "{0} angefordert. Die aktuelle Sicherung enthält {1} Container."
+  ],
+  "发送预览已就绪": [
+    "Upload preview ready",
+    "Upload-Vorschau bereit"
+  ],
+  "恢复预览已就绪": [
+    "Restore preview ready",
+    "Wiederherstellungsvorschau bereit"
+  ],
+  "涉及 {0} 个容器，尚未写入云端。": [
+    "{0} containers. No cloud writes yet.",
+    "{0} Container. Noch kein Schreibzugriff auf die Cloud."
+  ],
+  "恢复已回读验证": [
+    "Restore verified by readback",
+    "Wiederherstellung durch erneutes Lesen bestätigt"
+  ],
+  "上传已回读验证": [
+    "Upload verified by readback",
+    "Upload durch erneutes Lesen bestätigt"
+  ],
+  "已验证 {0} 个容器。": [
+    "Verified {0} containers.",
+    "{0} Container geprüft."
+  ],
+  "已核实": [
+    "Verified",
+    "Bestätigt"
+  ],
+  "{0} · {1}，仅更改了本地副本。": [
+    "{0} · {1} changed only in the local copy.",
+    "{0} · {1} nur in der lokalen Kopie geändert."
+  ],
+  "已建立独立副本 {0}。": [
+    "Created an independent copy · {0}.",
+    "Separate Kopie erstellt · {0}."
+  ],
+  "新备份将写入所选目录，原有备份仍可打开。": [
+    "New backups will use the selected folder. Older backups are still available.",
+    "Neue Sicherungen verwenden diesen Ordner. Frühere Sicherungen bleiben verfügbar."
+  ],
+  "文件校验通过。": [
+    "File verification passed.",
+    "Dateiprüfung erfolgreich."
+  ],
+  "已隐藏": [
+    "Hidden",
+    "Ausgeblendet"
+  ],
+  "已取消隐藏": [
+    "Unhidden",
+    "Eingeblendet"
+  ],
+  "未知的运行模式。": [
+    "Unknown mode.",
+    "Unbekannter Modus."
+  ],
+  "检查 Windows Xbox 账号": [
+    "Checking Windows Xbox account",
+    "Xbox-Konto wird geprüft"
+  ],
+  "正在读取游戏和封面": [
+    "Loading games and covers",
+    "Spiele und Bilder werden geladen"
+  ],
+  "请先读取当前 Xbox 账号。": [
+    "Load the current Xbox account first.",
+    "Lade zuerst das aktuelle Xbox-Konto."
+  ],
+  "请选择游戏元数据 JSON。": [
+    "Choose a game metadata JSON file.",
+    "Wähle eine JSON-Datei mit Spielmetadaten."
+  ],
+  "该元数据属于其他账号。": [
+    "These details belong to another account.",
+    "Diese Metadaten gehören zu einem anderen Konto."
+  ],
+  "游戏信息格式不正确。": [
+    "Invalid game metadata format.",
+    "Ungültiges Metadatenformat."
+  ],
+  "请选择当前账号的游戏。": [
+    "Select a game from this account.",
+    "Wähle ein Spiel dieses Kontos."
+  ],
+  "请先选择游戏。": [
+    "Select a game first.",
+    "Wähle zuerst ein Spiel."
+  ],
+  "未知设置。": [
+    "Unknown setting.",
+    "Unbekannte Einstellung."
+  ],
+  "设置值无效。": [
+    "Invalid setting value.",
+    "Ungültiger Einstellungswert."
+  ],
+  "未找到对应游戏。": [
+    "Game not found.",
+    "Spiel nicht gefunden."
+  ],
+  "当前显示上次枚举的游戏，请重新验证 Xbox 账号。": [
+    "Showing the last library scan. Verify your Xbox account again.",
+    "Die letzte Bibliotheksabfrage wird angezeigt. Prüfe dein Xbox-Konto erneut."
+  ],
+  "云存档与当前选择不匹配。": [
+    "The cloud save does not match your selection.",
+    "Der Cloud-Spielstand passt nicht zur Auswahl."
+  ],
+  "正在读取云存档列表": [
+    "Reading cloud saves",
+    "Cloud-Spielstände werden gelesen"
+  ],
+  "这份列表已失效，请使用最新列表。": [
+    "List expired. Use the latest list.",
+    "Liste abgelaufen. Verwende die aktuelle Liste."
+  ],
+  "下载存档": [
+    "Download saves",
+    "Spielstände laden"
+  ],
+  "保存带时间戳的备份": [
+    "Saving timestamped backup",
+    "Sicherung mit Zeitstempel wird erstellt"
+  ],
+  "该存档不在当前批次中。": [
+    "This save is not in the active batch.",
+    "Dieser Spielstand gehört nicht zum aktiven Download."
+  ],
+  "找不到该文件。": [
+    "File not found.",
+    "Datei nicht gefunden."
+  ],
+  "当前文件或批次已变化，请重新打开。": [
+    "The file or batch changed. Open it again.",
+    "Datei oder Download geändert. Erneut öffnen."
+  ],
+  "放入操作已过期。": [
+    "Replacement request expired.",
+    "Ersetzungsanfrage abgelaufen."
+  ],
+  "请保存到备份批次以外的目录。": [
+    "Save outside all backup batches.",
+    "Speichere außerhalb aller Sicherungsordner."
+  ],
+  "请另选保存位置。": [
+    "Choose another location.",
+    "Wähle einen anderen Speicherort."
+  ],
+  "请另存为一个新文件以保留来源。": [
+    "Save a new file to preserve the source.",
+    "Speichere eine neue Datei, um die Quelle zu erhalten."
+  ],
+  "来源已更改，请重新打开。": [
+    "The source changed. Open it again.",
+    "Quelle geändert. Erneut öffnen."
+  ],
+  "请先连接 Xbox 账号。": [
+    "Connect your Xbox account first.",
+    "Verbinde zuerst dein Xbox-Konto."
+  ],
+  "当前批次没有可撤销的发送记录。": [
+    "This batch has no upload to undo.",
+    "Für diesen Download gibt es keinen rückgängig zu machenden Upload."
+  ],
+  "请选择其他备份。": [
+    "Choose a different backup.",
+    "Wähle eine andere Sicherung."
+  ],
+  "未知的发送模式。": [
+    "Unknown upload mode.",
+    "Unbekannter Upload-Modus."
+  ],
+  "预览已失效或尚未确认。": [
+    "Preview expired or not confirmed.",
+    "Vorschau abgelaufen oder nicht bestätigt."
+  ],
+  "已验证云端写入，但未能刷新本地批次。请重新下载。": [
+    "Cloud write verified, but the local batch could not be refreshed. Download again.",
+    "Cloud-Schreibvorgang geprüft. Die lokale Aktualisierung ist fehlgeschlagen. Lade erneut herunter."
+  ],
+  "写入已核实，但解除云锁未得到确认。": [
+    "Write verified. Unlock was not confirmed.",
+    "Schreibvorgang bestätigt. Entsperrung nicht bestätigt."
+  ],
+  "已验证": [
+    "Verified",
+    "Geprüft"
+  ],
+  "有提醒": [
+    "Warning",
+    "Hinweis"
+  ],
+  "这个游戏还没有写入记录。": [
+    "No writes recorded for this game.",
+    "Für dieses Spiel liegen keine Schreibvorgänge vor."
+  ],
+  "选中的容器不在该备份内。": [
+    "The backup does not contain the selected containers.",
+    "Die gewählten Container fehlen in der Sicherung."
+  ],
+  "备份和目标槽的文件结构不同。": [
+    "Backup and target have different file structures.",
+    "Sicherung und Ziel haben verschiedene Dateistrukturen."
+  ],
+  "没有可用的版本号或类型不支持写入。": [
+    "Missing version or unsupported write type.",
+    "Version fehlt oder Schreibtyp wird nicht unterstützt."
+  ],
+  "所选存档没有需要发送的更改。": [
+    "No changes to send for these saves.",
+    "Für diese Spielstände gibt es keine Änderungen zum Senden."
+  ],
+  "文件仍在改动，请保存完成后重新预览。": [
+    "A file is still changing. Save it, then preview again.",
+    "Eine Datei wird noch bearbeitet. Speichere sie und öffne die Vorschau erneut."
+  ],
+  "云端已删除某个容器。": [
+    "A container was removed from the cloud.",
+    "Ein Container wurde aus der Cloud entfernt."
+  ],
+  "云端文件引用与计划不一致，请只读核对。": [
+    "Cloud references do not match the preview. Run a read-only check.",
+    "Die Cloud-Verweise weichen ab. Führe eine schreibgeschützte Prüfung durch."
+  ],
+  "云端回读与本地文件不一致。": [
+    "The readback differs from the local file.",
+    "Die zurückgelesenen Daten weichen von der lokalen Datei ab."
+  ],
+  "回读期间云端出现新的修改。": [
+    "Cloud data changed during verification.",
+    "Cloud-Daten haben sich während der Prüfung geändert."
+  ],
+  "该上传记录属于另一个账号或游戏。": [
+    "The upload log belongs to another account or game.",
+    "Das Upload-Protokoll gehört zu einem anderen Konto oder Spiel."
+  ],
+  "未提交": [
+    "Not submitted",
+    "Nicht übermittelt"
+  ],
+  "未写入": [
+    "Not written",
+    "Nicht geschrieben"
+  ],
+  "版本不同": [
+    "Different version",
+    "Andere Version"
+  ],
+  "预览内容发生变化，请重新预览。": [
+    "Preview contents changed. Preview again.",
+    "Vorschau geändert. Erneut prüfen."
+  ],
+  "已切换到其他批次，请重新预览。": [
+    "The active batch changed. Preview again.",
+    "Download gewechselt. Erneut prüfen."
+  ],
+  "当前备份的版本号已经改变。": [
+    "The backup version changed.",
+    "Die Sicherungsversion hat sich geändert."
+  ],
+  "待发送文件已变化。": [
+    "An upload file changed.",
+    "Eine Upload-Datei wurde geändert."
+  ],
+  "目标容器不存在该文件。": [
+    "The target container does not contain that file.",
+    "Die Datei fehlt im Zielcontainer."
+  ],
+  "预览以后本地文件发生变化，请重新预览。": [
+    "Local files changed after preview. Preview again.",
+    "Lokale Dateien wurden nach der Vorschau geändert. Erneut prüfen."
+  ],
+  "本次计划已执行过，请先只读核对。": [
+    "This plan was already used. Run a read-only check first.",
+    "Dieser Plan wurde bereits verwendet. Führe zuerst eine schreibgeschützte Prüfung durch."
+  ],
+  "检查本地副本": [
+    "Checking local copy",
+    "Lokale Kopie wird geprüft"
+  ],
+  "正在申请云端写入锁": [
+    "Requesting cloud write lock",
+    "Schreibsperre wird angefordert"
+  ],
+  "云端存档已经更新，未覆盖新进度。请重新下载并核对。": [
+    "The cloud save changed. New progress was left intact. Download again to compare.",
+    "Der Cloud-Spielstand wurde geändert. Der neue Fortschritt blieb erhalten. Lade ihn zum Vergleich erneut herunter."
+  ],
+  "正在备份即将写入的容器": [
+    "Backing up target containers",
+    "Zielcontainer werden gesichert"
+  ],
+  "上传前回读与下载时不一致。": [
+    "Pre-upload readback differs from the downloaded version.",
+    "Die Vorabprüfung weicht vom ursprünglichen Download ab."
+  ],
+  "云端版本已改变，已停止。": [
+    "Stopped because the cloud version changed.",
+    "Abgebrochen, da die Cloud-Version geändert wurde."
+  ],
+  "发送内容与预览不同，已停止。": [
+    "Stopped because the upload differs from the preview.",
+    "Upload weicht von der Vorschau ab. Vorgang gestoppt."
+  ],
+  "提交前云端发生变化，已停止。": [
+    "Cloud data changed before commit. Stopped.",
+    "Cloud-Daten wurden vor dem Schreiben geändert. Vorgang gestoppt."
+  ],
+  "回读校验 · ": [
+    "Verifying readback · ",
+    "Erneut prüfen · "
+  ],
+  "更新本次下载": [
+    "Refreshing current download",
+    "Download wird aktualisiert"
+  ],
+  "刷新后存档不同，请检查上传日志。": [
+    "The refreshed save differs. Check the upload log.",
+    "Der aktualisierte Spielstand weicht ab. Prüfe das Upload-Protokoll."
+  ],
+  "另一个有本地更改的容器已在云端更新，请打开原批次检查。": [
+    "A different edited container changed in the cloud. Check the original batch.",
+    "Ein anderer bearbeiteter Container wurde in der Cloud geändert. Prüfe den ursprünglichen Download."
+  ],
+  "提交中断": [
+    "Submission interrupted",
+    "Übermittlung unterbrochen"
+  ],
+  "写入已开始，结果尚未全部核实。请先执行只读核对，勿直接重试。": [
+    "Writing started but not all results were verified. Run a read-only check before retrying.",
+    "Der Schreibvorgang hat begonnen. Einige Ergebnisse sind unbestätigt. Führe vor einem neuen Versuch eine schreibgeschützte Prüfung durch."
+  ],
+  "上传前备份": [
+    "Pre-upload backup",
+    "Sicherung vor Upload"
+  ],
+  "操作前本地副本": [
+    "Local copy before operation",
+    "Lokale Kopie vor dem Vorgang"
+  ],
+  "该存档在列表生成后已经变化，请刷新列表。": [
+    "This save changed since the list was loaded. Refresh it.",
+    "Der Spielstand hat sich seit dem Laden geändert. Aktualisiere die Liste."
+  ],
+  "该容器没有可以下载的文件。": [
+    "No downloadable files in this container.",
+    "Dieser Container enthält keine herunterladbaren Dateien."
+  ],
+  "{0} · 文件 {1}/{2} · {3}": [
+    "{0} · File {1}/{2} · {3}",
+    "{0} · Datei {1}/{2} · {3}"
+  ],
+  "下载的文件不完整。": [
+    "Incomplete download.",
+    "Unvollständiger Download."
+  ],
+  "下载过程中云存档发生变化，本次下载未合并。": [
+    "The cloud save changed during download. Batch unchanged.",
+    "Cloud-Spielstand während des Downloads geändert. Bisheriger Download unverändert."
+  ],
+  "备份与当前的账号、游戏或存储环境不一致。": [
+    "The backup does not match this account, game or environment.",
+    "Die Sicherung passt nicht zu Konto, Spiel oder Umgebung."
+  ],
+  "备份索引为空或已经损坏。": [
+    "Backup index empty or damaged.",
+    "Sicherungsindex leer oder beschädigt."
+  ],
+  "存档目录和索引不一致。": [
+    "Save folder and index do not match.",
+    "Speicherordner und Index stimmen nicht überein."
+  ],
+  "存档清单和文件信息不匹配。": [
+    "Save manifest and file records do not match.",
+    "Manifest und Dateieinträge stimmen nicht überein."
+  ],
+  "本地存档文件缺失或不完整。": [
+    "Missing or incomplete local save.",
+    "Lokaler Spielstand fehlt oder ist unvollständig."
+  ],
+  "原始备份的文件校验失败。": [
+    "Original backup failed integrity check.",
+    "Integritätsprüfung der Originalsicherung fehlgeschlagen."
+  ],
+  "无法识别备份清单。": [
+    "Unrecognized backup manifest.",
+    "Unbekanntes Sicherungsmanifest."
+  ],
+  "备份目录已存在。": [
+    "The backup folder already exists.",
+    "Der Sicherungsordner existiert bereits."
+  ],
+  "请从当前列表中选择有效且不重复的存档。": [
+    "Select valid saves from the current list without duplicates.",
+    "Wähle gültige Spielstände aus der aktuellen Liste ohne Duplikate."
+  ],
+  "所选存档都已下载，请选择新的存档。": [
+    "All selected saves are downloaded. Select new saves.",
+    "Alle gewählten Spielstände sind bereits geladen. Wähle neue Spielstände."
+  ],
+  "云存档列表已改变，请刷新后重试。": [
+    "Cloud list changed. Refresh before retrying.",
+    "Cloud-Liste geändert. Vor dem nächsten Versuch aktualisieren."
+  ],
+  "所选存档版本已改变，请刷新列表。": [
+    "The selected save changed. Refresh the list.",
+    "Spielstand geändert. Aktualisiere die Liste."
+  ],
+  "下载 {0}/{1} · {2}": [
+    "Download {0}/{1} · {2}",
+    "Download {0}/{1} · {2}"
+  ],
+  "容器 {0}/{1} · {2}": [
+    "Container {0}/{1} · {2}",
+    "Container {0}/{1} · {2}"
+  ],
+  "完成下载时所选存档已变化，本次未合并。": [
+    "The selected saves changed before completion. Batch unchanged.",
+    "Spielstände vor Abschluss geändert. Bisheriger Download unverändert."
+  ],
+  "追加目标已存在，已保留原文件。": [
+    "The destination already exists. Original files preserved.",
+    "Ziel bereits vorhanden. Originaldateien wurden beibehalten."
+  ],
+  "请先下载目标存档。": [
+    "Download the target save first.",
+    "Lade zuerst den Zielspielstand."
+  ],
+  "找不到所选文件。": [
+    "Selected file not found.",
+    "Gewählte Datei nicht gefunden."
+  ],
+  "在目标容器里找不到这个文件。": [
+    "The target container does not contain this file.",
+    "Die Datei fehlt im Zielcontainer."
+  ],
+  "请将备份包保存到批次目录之外。": [
+    "Save the ZIP outside the batch folder.",
+    "Speichere das ZIP außerhalb des Downloadordners."
+  ],
+  "导出的压缩包校验失败。": [
+    "Exported ZIP failed verification.",
+    "Prüfung der exportierten ZIP-Datei fehlgeschlagen."
+  ],
+  "存档包超过 16 GiB 或文件数量过多。": [
+    "Archive exceeds 16 GiB or contains too many files.",
+    "Archiv über 16 GiB oder zu viele Dateien."
+  ],
+  "不允许重复、加密或链接文件。": [
+    "Duplicate, encrypted or linked files are not allowed.",
+    "Doppelte, verschlüsselte oder verknüpfte Dateien sind unzulässig."
+  ],
+  "请选择 Xbox Save Transfer 导出的备份 ZIP。": [
+    "Choose a ZIP backup exported by Xbox Save Transfer.",
+    "Wähle eine von Xbox Save Transfer exportierte ZIP-Sicherung."
+  ],
+  "压缩包内有清单之外的文件。": [
+    "The archive contains files missing from its manifest.",
+    "Das Archiv enthält Dateien außerhalb des Manifests."
+  ],
+  "备份压缩包已损坏或格式不受支持。": [
+    "Backup ZIP damaged or unsupported.",
+    "ZIP-Sicherung beschädigt oder nicht unterstützt."
+  ],
+  "模拟": [
+    "Simulation",
+    "Simulation"
+  ],
+  "{0}完成": [
+    "{0} · Done",
+    "{0} · Fertig"
+  ],
+  "{0}失败": [
+    "{0} · Failed",
+    "{0} · Fehlgeschlagen"
+  ],
+  "{0}待核对": [
+    "{0} · Check required",
+    "{0} · Prüfung erforderlich"
+  ],
+  "{0} 个存档？": [
+    "{0} saves?",
+    "{0} Spielstände?"
+  ],
+  "上传日期": [
+    "Upload date",
+    "Upload-Datum"
+  ],
+  "下载日期": [
+    "Download date",
+    "Download-Datum"
+  ],
+  "备份日期": [
+    "Backup date",
+    "Sicherungsdatum"
+  ],
+  "上次上传": [
+    "Last upload",
+    "Letzter Upload"
+  ],
+  "上次保存": [
+    "Last saved",
+    "Zuletzt gespeichert"
+  ],
+  "上次备份": [
+    "Last backup",
+    "Letzte Sicherung"
+  ],
+  "上次导入": [
+    "Last import",
+    "Letzter Import"
+  ],
+  "上次导出": [
+    "Last export",
+    "Letzter Export"
+  ],
+  "上次恢复": [
+    "Last restore",
+    "Zuletzt wiederhergestellt"
+  ],
+  "上次放入文件": [
+    "Last file added",
+    "Zuletzt eingefügt"
+  ],
+  "上次替换文件": [
+    "Last file replaced",
+    "Zuletzt ersetzt"
+  ],
+  "上次核对": [
+    "Last checked",
+    "Zuletzt geprüft"
+  ],
+  "上次还原文件": [
+    "Last file reset",
+    "Zuletzt zurückgesetzt"
+  ],
+  "云存档待查询": [
+    "Cloud saves not checked",
+    "Cloud noch nicht geprüft"
+  ],
+  "云存档查询失败": [
+    "Cloud check failed",
+    "Cloud-Abfrage fehlgeschlagen"
+  ],
+  "云存档：": [
+    "Cloud saves: ",
+    "Cloud-Spielstände: "
+  ],
+  "本地备份：": [
+    "Local backups: ",
+    "Lokale Sicherungen: "
+  ],
+  "加入待办清单": [
+    "Add to to-do list",
+    "Zur Aufgabenliste hinzufügen"
+  ],
+  "移出待办清单": [
+    "Remove from to-do list",
+    "Von der Aufgabenliste entfernen"
+  ],
+  "已加入待办清单": [
+    "Added to to-do list",
+    "Zur Aufgabenliste hinzugefügt"
+  ],
+  "已移出待办清单": [
+    "Removed from to-do list",
+    "Von der Aufgabenliste entfernt"
+  ],
+  "历史记录": [
+    "History",
+    "Verlauf"
+  ],
+  "启动时自动验证 Xbox 账号": [
+    "Verify Xbox account on startup",
+    "Xbox-Konto beim Start prüfen"
+  ],
+  "在主页点击“现在获取”，选择游戏和存档并下载，再从“操作”打开本地批次。": [
+    "Select “Fetch now” on Home, choose a game and download the saves. Open the local batch under “Actions”.",
+    "Wähle auf der Startseite „Jetzt abrufen“ und lade die gewünschten Spielstände eines Spiels herunter. Öffne dann unter „Aktionen“ den lokalen Satz."
+  ],
+  "游戏库按账号保留已获取的游戏。再次获取会更新游戏信息。": [
+    "The library keeps games by account. Fetch again to update game details.",
+    "Die Bibliothek speichert Spiele pro Konto. Beim erneuten Abrufen werden die Spieldaten aktualisiert."
+  ],
+  "已上传": [
+    "Uploaded",
+    "Hochgeladen"
+  ],
+  "已保存": [
+    "Saved",
+    "Gespeichert"
+  ],
+  "已导入": [
+    "Imported",
+    "Importiert"
+  ],
+  "已导出": [
+    "Exported",
+    "Exportiert"
+  ],
+  "已恢复": [
+    "Restored",
+    "Wiederhergestellt"
+  ],
+  "已放入文件": [
+    "File added",
+    "Datei eingefügt"
+  ],
+  "已替换文件": [
+    "File replaced",
+    "Datei ersetzt"
+  ],
+  "已核对": [
+    "Checked",
+    "Geprüft"
+  ],
+  "已获取": [
+    "Fetched",
+    "Abgerufen"
+  ],
+  "已还原文件": [
+    "File reset",
+    "Datei zurückgesetzt"
+  ],
+  "还原文件": [
+    "Reset file",
+    "Datei zurücksetzen"
+  ],
+  "待办清单": [
+    "To-do list",
+    "Aufgabenliste"
+  ],
+  "待办清单为空": [
+    "Your to-do list is empty",
+    "Deine Aufgabenliste ist leer"
+  ],
+  "所有备份": [
+    "All backups",
+    "Alle Sicherungen"
+  ],
+  "操作": [
+    "Actions",
+    "Aktionen"
+  ],
+  "无存档": [
+    "No saves",
+    "Keine Spielstände"
+  ],
+  "暂无": [
+    "No history yet",
+    "Noch kein Verlauf"
+  ],
+  "点击“现在获取”以加载游戏列表。": [
+    "Select “Fetch now” to load the game list.",
+    "Wähle „Jetzt abrufen“, um die Spieleliste zu laden."
+  ],
+  "现在获取": [
+    "Fetch now",
+    "Jetzt abrufen"
+  ],
+  "等待下载至本地": [
+    "Waiting for a download",
+    "Warten auf einen Download"
+  ],
+  "缺少有效的 SCID 或包系列名称。请先在库中补充游戏信息。": [
+    "A valid SCID or package family name is missing. Add the game details in the library first.",
+    "Eine gültige SCID oder ein Paketfamilienname fehlt. Ergänze zuerst die Spieldaten in der Bibliothek."
+  ],
+  "重新获取": [
+    "Fetch again",
+    "Erneut abrufen"
+  ],
+  "隐藏无存档的游戏": [
+    "Hide games without saves",
+    "Spiele ohne Spielstände ausblenden"
+  ],
+  "验证 Xbox 账号": [
+    "Verify Xbox account",
+    "Xbox-Konto prüfen"
+  ],
+  "查询云存档数量": [
+    "Check cloud save counts",
+    "Anzahl der Cloud-Spielstände prüfen"
+  ],
+  "部分游戏未能查询云存档数量": [
+    "Some cloud save counts are unavailable",
+    "Einige Cloud-Spielstände konnten nicht gezählt werden"
+  ],
+  "{0} 款游戏查询失败，未计为无存档。": [
+    "The check failed for {0} games. These games remain visible.",
+    "Die Abfrage ist für {0} Spiele fehlgeschlagen. Diese Spiele bleiben sichtbar."
+  ],
+  "头像和列表图片仅在内存中使用。有本地备份的游戏会缓存封面，更新时覆盖旧图。": [
+    "Profile pictures and library images stay in memory. Artwork for games with local backups is cached and replaced when updated.",
+    "Profil- und Bibliotheksbilder bleiben im Arbeitsspeicher. Cover für Spiele mit lokalen Sicherungen werden zwischengespeichert und bei Änderungen ersetzt."
+  ],
+  "未找到云存档": [
+    "No cloud saves found",
+    "Keine Cloud-Spielstände gefunden"
+  ],
+  "1 个批次": [
+    "1 batch",
+    "1 Sicherung"
+  ],
+  "1 个容器": [
+    "1 container",
+    "1 Container"
+  ],
+  "1 个文件": [
+    "1 file",
+    "1 Datei"
+  ],
+  "1 个存档？": [
+    "1 save?",
+    "1 Spielstand?"
+  ],
+  "1 款游戏": [
+    "1 game",
+    "1 Spiel"
+  ],
+  "1 天前": [
+    "1 day ago",
+    "vor 1 Tag"
+  ],
+  "1 个月前": [
+    "1 month ago",
+    "vor 1 Monat"
+  ],
+  "1 年前": [
+    "1 year ago",
+    "vor 1 Jahr"
+  ],
+  "本次读取 1 款游戏。": [
+    "This scan returned 1 game.",
+    "Dieser Abruf ergab 1 Spiel."
+  ],
+  "识别出 1 个本地文件。": [
+    "Found 1 local file.",
+    "1 lokale Datei gefunden."
+  ],
+  "列出 1 个容器。": [
+    "Listed 1 container.",
+    "1 Container geladen."
+  ],
+  "涉及 1 个容器，尚未写入云端。": [
+    "1 container. No cloud writes yet.",
+    "1 Container. Noch kein Schreibzugriff auf die Cloud."
+  ],
+  "已验证 1 个容器。": [
+    "Verified 1 container.",
+    "1 Container geprüft."
+  ],
+  "1 款游戏未能取得匹配图片，已显示名称占位。可刷新游戏库重试。": [
+    "No matching artwork for 1 game. Refresh the library to retry.",
+    "Für 1 Spiel fehlt ein passendes Bild. Aktualisiere die Bibliothek, um es erneut zu versuchen."
+  ],
+  "1 款游戏查询失败，未计为无存档。": [
+    "The check failed for 1 game. It remains visible.",
+    "Die Abfrage für 1 Spiel ist fehlgeschlagen. Es bleibt sichtbar."
+  ],
+  "本次请求 {0} 个，当前批次共 1 个容器。": [
+    "Requested {0}. The active batch contains 1 container.",
+    "{0} angefordert. Die aktuelle Sicherung enthält 1 Container."
+  ]
+}

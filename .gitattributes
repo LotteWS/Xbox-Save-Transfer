@@ -1,0 +1,7 @@
+* text=auto eol=lf
+scripts/*.ps1 -text
+*.ico binary
+*.png binary
+*.webp binary
+*.jpg binary
+*.iss -text

@@ -1,7 +1,15 @@
 .venv/
+.local/
 __pycache__/
 *.pyc
 /build/
-dist/
-release/
+/dist/
+/release/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 *.dpapi
+*.sqlite*
+*.db
+*.log

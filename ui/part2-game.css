@@ -1,0 +1,760 @@
+.onGame {
+  background: #191b1d;
+}
+
+.gamePage {
+  --tone: #202327;
+  position: relative;
+  min-height: 100%;
+  isolation: isolate;
+  animation: reveal .34s var(--ease) both;
+}
+
+.heroimg {
+  position: sticky;
+  top: 0;
+  height: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.heroimg .art {
+  position: absolute;
+  width: calc(var(--available)*.85);
+  height: auto;
+  aspect-ratio: 16/9;
+  top: calc(-1 * var(--bar) - 2px);
+  right: -5px;
+  background: #191b1f;
+  overflow: hidden;
+}
+
+.heroimg .art img {
+  object-fit: cover;
+  object-position: center;
+  transition: opacity .48s;
+}
+
+.gamePage {
+  background: linear-gradient(to bottom,var(--tone) calc(var(--available)*.42),#191b1d calc(var(--available)*.42 + 420px));
+}
+
+.heroimg:after {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--bar)) -10px auto 0;
+  height: calc(var(--available)*.48);
+  background: linear-gradient(0deg,var(--tone) 3%,transparent 57%),linear-gradient(72deg,var(--tone) 32%,transparent 69%),linear-gradient(180deg,#060709e8,transparent 39%);
+}
+
+.gameInner {
+  padding: 0 calc(var(--left) - 10px) 78px var(--left);
+}
+
+.gameHead {
+  --height: calc(var(--available)*.19 + 213.4px);
+  display: flex;
+  align-items: flex-end;
+  min-height: var(--height);
+  gap: 24px;
+}
+
+.gameTitle {
+  font: 750 clamp(34px,calc(var(--available)*.059),132px)/1.12 var(--heavy);
+  letter-spacing: -.036em;
+  text-shadow: 0 3px 6px #0009;
+  color: white;
+  max-width: 100%;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  margin-bottom: 18px;
+}
+
+.gameHead .tags {
+  gap: 15px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22px;
+  margin-bottom: 8px;
+}
+
+.ownTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #13aa5228;
+  color: #bef7b9;
+  border: 1px solid #16b45a80;
+  border-radius: 40px;
+  padding: 2px 11px;
+  height: 28px;
+  font-weight: 600;
+}
+
+.ownTag .ico {
+  font-size: 14px;
+}
+
+.ownTag.missing {
+  background: #65593166;
+  border-color: #b89c5c88;
+  color: #ffdc8e;
+}
+
+.mainActions {
+  margin-top: 24px;
+}
+
+.mainActions button {
+  height: 56px;
+  min-width: 56px;
+  background-color: #44464ac9;
+  font-size: 15px;
+}
+
+.mainActions button.primary {
+  min-width: 136px;
+  background-color: #00783a;
+}
+
+.mainActions button.heartOn {
+  color: #ffadb8;
+}
+
+.identitycard {
+  min-width: 236px;
+  max-width: 312px;
+  min-height: 118px;
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 1px #ffffff20;
+  background: rgba(21,22,22,.85);
+  backdrop-filter: blur(32px);
+  padding: 16px;
+  align-items: flex-start;
+  gap: 16px;
+  font-size: 13px;
+  line-height: 22px;
+}
+
+.identitycard .avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 6px;
+  font-size: 20px;
+}
+
+.identitycard small {
+  font-size: 12px;
+}
+
+.gameTabs {
+  justify-content: center;
+  gap: 0;
+  margin: 68px 0 37px;
+}
+
+.gameTabs .tab {
+  font-size: 14px;
+  padding: 0 10px;
+}
+
+.gameTabs .tab.active {
+  background: #ffffff15;
+}
+
+.gameInner>h2,.gameInner>.sectionTitle {
+  margin-bottom: 16px;
+}
+
+.gameInner .wideCard {
+  width: clamp(320px,calc((100vw - var(--rail) - 120px) * .37),560px);
+}
+
+.gameInner .wideCard>.art {
+  aspect-ratio: 16/9;
+}
+
+.gameInner .cardText {
+  bottom: 0;
+  padding-top: 74px;
+}
+
+.gameInner .ribbon {
+  margin-bottom: 45px;
+}
+
+.infogrid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 32px;
+  text-align: left;
+}
+
+.facts>div {
+  margin-bottom: 28px;
+}
+
+.facts p {
+  font-size: 14px;
+  color: #c5c5c8;
+  line-height: 22px;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+.facts strong {
+  display: block;
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.gameInner .emptyNote {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 16px;
+  background: #ffffff08;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+
+.archiveRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-radius: 8px;
+  background: #17191b;
+  min-height: 86px;
+  padding: 8px;
+  line-height: 20px;
+  margin-bottom: 16px;
+  width: 100%;
+  text-align: left;
+  justify-content: flex-start;
+}
+
+.archiveRow>.art,.archiveRow>.badge {
+  width: 70px;
+  height: 70px;
+  border-radius: 6px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  background: #222529;
+}
+
+.archiveRow>.badge .ico {
+  font-size: 26px;
+}
+
+.archiveRow:hover {
+  background: #232629;
+}
+
+.archiveRow small {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.archiveRow .outline {
+  margin-right: 20px;
+}
+
+#modal:not(:empty) {
+  position: fixed;
+  inset: 0;
+  background: #000c;
+  z-index: 75;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: shade .22s var(--smooth);
+}
+
+@keyframes shade {
+  from {
+    background: #0000;
+  }
+  to {
+    background: #000c;
+  }
+}
+
+.dialog {
+  position: relative;
+  width: 832px;
+  min-height: 250px;
+  max-width: calc(100vw - 64px);
+  max-height: calc(100vh - 60px);
+  border-radius: 16px;
+  background: linear-gradient(141deg,#1b1d20,#111315 62%,#07080a);
+  box-shadow: inset 0 0 0 1px #ffffff0d,0 32px 64px #0006;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: enter .25s var(--ease) both;
+  outline: none;
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.dialog>header {
+  padding: 19px 17px 0 32px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  min-height: 56px;
+}
+
+.dialog>header h2 {
+  font-size: 20px;
+  letter-spacing: -.45px;
+}
+
+.dialog>header .square .ico {
+  font-size: 12px;
+}
+
+.dialog>header .row .ico {
+  font-size: 16px;
+}
+
+.dialog .body {
+  padding: 24px 32px 32px;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.dialog .body p {
+  color: #cdced0;
+  margin-bottom: 14px;
+  line-height: 22px;
+  overflow-wrap: anywhere;
+}
+
+.dialog.confirm {
+  width: 548px;
+  min-height: 200px;
+  background: #1c1d20;
+}
+
+.dialog.confirm .body {
+  padding-top: 15px;
+}
+
+.dialog .actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.dialog .actions button {
+  min-width: 112px;
+}
+
+.dialog-picker {
+  height: 620px;
+}
+
+.twocol {
+  display: grid;
+  grid-template-columns: minmax(0,1.29fr) minmax(0,1fr);
+  gap: 32px;
+  flex: 1;
+  min-height: 0;
+  padding: 28px 32px 32px;
+}
+
+.pickList,.pickSide {
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.pickList>.search {
+  height: 40px;
+  flex: none;
+  margin-bottom: 22px;
+  background: #16181a;
+}
+
+.pickList>.search:focus-within,.pickList>.search:hover {
+  background: #21252b;
+}
+
+.pickList .scroll {
+  flex: 1;
+  scrollbar-width: thin;
+  scrollbar-color: #ffffff40 transparent;
+}
+
+.pickSide {
+  gap: 12px;
+}
+
+.pickSide>button {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.pickSide h3 {
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.pickSide .info {
+  line-height: 20px;
+  color: #c2c4c6;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+
+.pickSide .muted {
+  font-size: 13px;
+}
+
+.pickSide .actions {
+  margin: 0;
+}
+
+.pickSide .actions button {
+  flex: 1;
+  min-width: auto;
+  font-size: 13px;
+  padding: 5px 10px;
+}
+
+.pickSide .scroll {
+  flex: 1;
+}
+
+.pickHead {
+  justify-content: space-between;
+  min-height: 32px;
+  margin-bottom: 12px;
+  color: #ccc;
+}
+
+.pickHead .row,.checkbox {
+  cursor: pointer;
+}
+
+.pickHead .row {
+  padding-right: 12px;
+}
+
+input[type=checkbox] {
+  width: 16px;
+  height: 16px;
+  appearance: none;
+  flex: none;
+  cursor: pointer;
+  border-radius: 3px;
+  margin: 0;
+  border: 1px solid #bfc3c7;
+  display: inline-grid;
+  place-content: center;
+}
+
+input[type=checkbox]:checked,input[type=checkbox]:indeterminate {
+  background: #11843f;
+  border-color: #159648;
+}
+
+input[type=checkbox]:checked:after {
+  content: "\e73e";
+  font: 12px "Segoe Fluent Icons";
+  color: white;
+}
+
+input[type=checkbox]:indeterminate:after {
+  content: "";
+  background: #fff;
+  width: 10px;
+  height: 1px;
+}
+
+input[type=checkbox]:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+input[type=checkbox]:disabled {
+  cursor: default;
+}
+
+.pickrow {
+  min-height: 72px;
+  text-align: left;
+  display: flex;
+  border-radius: 7px;
+  overflow: hidden;
+  gap: 14px;
+  align-items: center;
+  background: #ffffff09;
+  padding-right: 15px;
+  margin: 0 0 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: background .16s;
+}
+
+.pickrow:hover {
+  background: #ffffff13;
+}
+
+.pickrow:active {
+  background: #ffffff0e;
+}
+
+.pickrow:has(input:disabled) {
+  opacity: .48;
+  cursor: default;
+}
+
+.pickrow:has(input:checked:enabled) {
+  background: #ffffff16;
+}
+
+.pickrow>.art,.pickrow>.badge {
+  width: 72px;
+  height: 72px;
+  border-radius: 6px;
+  background: #16191c;
+  color: #aaa;
+  font-size: 20px;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.pickrow small,.pickrow .grow strong {
+  display: block;
+  font-size: 12px;
+  line-height: 17px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pickrow .grow strong {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.pickrow .status {
+  font-size: 12px;
+  color: #8be8a7;
+  flex: none;
+}
+
+.localNote {
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #ffffff0a;
+  overflow-wrap: anywhere;
+  line-height: 21px;
+  font-size: 13px;
+  user-select: text;
+}
+
+.localNote strong {
+  font-size: 14px;
+}
+
+.path {
+  user-select: text;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  color: #adaeb1;
+  line-height: 17px;
+}
+
+.fileList {
+  margin: 10px 0;
+}
+
+.fileLine {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 8px;
+  padding: 8px;
+  background: #ffffff08;
+  margin: 6px 0;
+}
+
+.fileLine strong {
+  user-select: text;
+  overflow-wrap: anywhere;
+}
+
+.fileLine small {
+  display: block;
+  font-size: 12px;
+}
+
+.fileLine button {
+  padding: 0 8px;
+  font-size: 13px;
+}
+
+.fileLine .square {
+  width: 32px;
+  height: 36px;
+}
+
+.editor {
+  width: min(1000px,90vw);
+  height: min(760px,90vh);
+}
+
+.editor .body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.editor textarea {
+  padding: 16px;
+  background: #0c0d0f;
+  resize: none;
+  flex: 1;
+  font: 14px/22px Consolas,monospace;
+  border: 1px solid #ffffff20;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  user-select: text;
+  tab-size: 4;
+}
+
+.editor textarea:focus {
+  border-color: #68cf93;
+}
+
+.editor .actions {
+  margin: 0;
+}
+
+.details {
+  background: #101215;
+  padding: 14px;
+  border-radius: 8px;
+  color: #c6c9cf;
+  user-select: text;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  margin-top: 8px;
+}
+
+details summary {
+  cursor: pointer;
+  margin: 14px 0 10px;
+  font-weight: 600;
+}
+
+.warning {
+  background: #ffba4115;
+  border-left: 3px solid #f2c553;
+  border-radius: 6px;
+  padding: 12px;
+  line-height: 22px;
+  font-size: 14px;
+}
+
+#busy:not(:empty) {
+  z-index: 115;
+  position: fixed;
+  inset: 0;
+  background: #0009;
+  display: grid;
+  place-items: center;
+  animation: shade .2s both;
+}
+
+.busypanel {
+  background: #1b1d20;
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  box-shadow: 0 20px 60px #000a;
+  padding: 26px 32px;
+  border-radius: 16px;
+  min-width: 360px;
+  max-width: 600px;
+  overflow-wrap: anywhere;
+}
+
+.busypanel small {
+  display: block;
+  margin-top: 6px;
+}
+
+.spinner {
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border: 3px solid #ffffff20;
+  border-top-color: #70df98;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.underCard .gameHead {
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.underCard .gameHead>.grow {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  min-height: var(--height);
+  width: 100%;
+  flex: auto;
+}
+
+.underCard .gameHead .tags {
+  max-width: 100%;
+}
+
+.underCard .identitycard {
+  width: 236px;
+  min-height: 118px;
+}
+
+.tight .gameHead {
+  --height: calc(var(--available)*.19 + 201.4px);
+}
+
+.tight .mainActions {
+  margin-top: 12px;
+}

@@ -1,0 +1,172 @@
+#edges>div {
+  position: fixed;
+  z-index: 121;
+}
+
+#edges .left,#edges .right {
+  width: 4px;
+  top: 5px;
+  bottom: 5px;
+}
+
+#edges .top,#edges .bottom {
+  height: 4px;
+  left: 5px;
+  right: 5px;
+}
+
+#edges .left {
+  left: 0;
+}
+
+#edges .right {
+  right: 0;
+}
+
+#edges .top {
+  top: 0;
+}
+
+#edges .bottom {
+  bottom: 0;
+}
+
+#edges .topleft,#edges .topright,#edges .bottomleft,#edges .bottomright {
+  width: 6px;
+  height: 6px;
+}
+
+#edges .topleft {
+  left: 0;
+  top: 0;
+}
+
+#edges .topright {
+  right: 0;
+  top: 0;
+}
+
+#edges .bottomleft {
+  left: 0;
+  bottom: 0;
+}
+
+#edges .bottomright {
+  right: 0;
+  bottom: 0;
+}
+
+body.resizing #side,body.resizing .page,body.resizing #app:before {
+  transition: none;
+}
+
+body.automatic [data-act=collapse] {
+  display: none;
+}
+
+body.automatic .home>h1 {
+  font-size: 20px;
+  line-height: 24px;
+  margin-bottom: 8px;
+}
+
+body.automatic .home h2 {
+  font-size: 20px;
+  line-height: 24px;
+  margin-bottom: 8px;
+}
+
+.underCard .circlebar .tabs,.underCard .circlebar .add {
+  height: 48px;
+}
+
+.underCard .circlebar .add {
+  width: 48px;
+}
+
+.underCard .circlebar .tab {
+  height: 32px;
+}
+
+.automatic .page>.bar {
+  margin-bottom: 16px;
+}
+
+body.automatic #search {
+  left: calc(50% - 57px);
+  width: min(320px,calc(100vw - 457px));
+}
+
+.collapsed .sideitem {
+  padding-inline: 4px;
+}
+
+@media(max-width:940px) {
+  .dialog.settings {
+    grid-template-columns: minmax(170px,25vw) minmax(0,1fr);
+    width: calc(100vw - 36px);
+  }
+  .settings .crumb {
+    left: calc(max(170px,25vw) + 16px);
+  }
+  .settings .settingRail {
+    padding-inline: 12px;
+    gap: 8px;
+  }
+  .settings .settingContent {
+    padding-inline: 24px;
+  }
+  .settings .settingBox .row,.dialog .actions,.mainActions,.gameHead .tags {
+    flex-wrap: wrap;
+  }
+  .dialog-picker .twocol,.twocol {
+    gap: 18px;
+    padding-inline: 18px;
+    grid-template-columns: minmax(0,1.24fr) minmax(0,1fr);
+  }
+  .dialog {
+    max-width: calc(100vw - 36px);
+  }
+  .bar {
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .gameInner .infogrid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .dialog .actions button,.pickSide button,.settingBox button {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media(max-height:680px) {
+  .dialog-picker .pickList>.search {
+    margin-bottom: 16px;
+  }
+  .dialog-picker .pickSide>.primary {
+    margin-top: 4px;
+  }
+  .dialog-picker .pickSide {
+    gap: 8px;
+  }
+  .dialog .actions {
+    flex-wrap: wrap;
+  }
+}
+
+@media(max-height:570px) {
+  #nav {
+    height: auto;
+  }
+  .navlink,.sideaction {
+    height: 42px;
+  }
+  #queue {
+    height: 58px;
+  }
+  #side {
+    gap: 9px;
+    padding-block: 9px;
+  }
+}

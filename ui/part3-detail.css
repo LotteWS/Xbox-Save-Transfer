@@ -1,0 +1,353 @@
+.gameInner .wideCard .playbadge {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #0a0b0dae;
+  transform: translate(-50%,-50%);
+  transition: background .16s,scale .18s var(--ease);
+  transform-origin: 0 0;
+}
+
+.gameInner .playbadge .ico {
+  font-size: 24px;
+}
+
+.gameInner .wideCard:hover .playbadge {
+  background: #15161ad9;
+  scale: 1.08;
+}
+
+.gameInner .wideCard {
+  width: clamp(315px,calc((100vw - var(--rail) - 120px) * .371),566px);
+}
+
+.gameHead .mainActions button.neutral:hover {
+  background: #5d5f62;
+}
+
+.mainActions button:active {
+  transform: scale(.965);
+}
+
+.gameInner .identitycard .avatar {
+  background: #119343;
+  color: white;
+  flex: none;
+  display: grid;
+  place-items: center;
+}
+
+.gamePage>.heroimg:after {
+  transition: background .5s ease;
+}
+
+.gameTabs {
+  margin: 68px 0 37px;
+}
+
+.gameInner>.infogrid {
+  min-height: 470px;
+}
+
+.gameHead .tags {
+  text-transform: uppercase;
+}
+
+.gameInner .ribbon,.gameInner>h2,.gameInner .infogrid {
+  margin-inline: 4px;
+}
+
+.gameInner .ribbon .arrow {
+  opacity: 0;
+  transition: opacity .22s,background .16s;
+}
+
+.gameInner .ribbon:hover .arrow,.gameInner .ribbon .arrow:focus-visible {
+  opacity: 1;
+}
+
+.gameInner .ribbon .arrow[hidden] {
+  display: none;
+}
+
+.gameInner .mainActions .outline {
+  width: 17px;
+}
+
+.gameTitle {
+  line-height: 1.12;
+}
+
+.pickSide {
+  overflow: auto;
+  scrollbar-width: thin;
+}
+
+
+.pickSide>:not(.scroll) {
+  flex-shrink: 0;
+}
+
+.pickSide .line {
+  border-top: 1px solid #ffffff16;
+  margin-block: 3px;
+}
+
+.pickList .emptySlots {
+  padding: 24px 6px;
+  color: #bfc0c2;
+}
+
+.pickList .pickHead button {
+  font-size: 13px;
+  border-radius: 5px;
+  height: 28px;
+  padding: 0 8px;
+}
+
+.pickList .pickHead button:hover {
+  background: #ffffff0f;
+}
+
+.pickrow .badge>.ico {
+  font-size: 22px;
+}
+
+.pickrow.active {
+  background: #ffffff24;
+}
+
+.pickrow.active .badge {
+  color: #afdac0;
+  background: #164027;
+}
+
+.pickSide .folderInfo {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+  color: #c2c4c6;
+}
+
+.pickSide .operations {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pickSide .operations button {
+  flex: 1;
+  min-width: 64px;
+}
+
+.pickSide .operations .ico {
+  font-size: 14px;
+}
+
+.pickSide .status {
+  color: #8edfa4;
+}
+
+.pickSide .slotExtra {
+  max-height: 265px;
+  min-height: 88px;
+}
+
+.dialog-picker .twocol {
+  gap: 32px;
+  grid-template-columns: 1.295fr minmax(0,1fr);
+}
+
+.dialog-picker .pickSide h3 {
+  margin-top: 1px;
+}
+
+.dialog-picker .pickSide>.primary {
+  margin-top: 20px;
+}
+
+.dialog-picker .pickList>.search {
+  margin-bottom: 34px;
+}
+
+.dialog-picker .pickrow {
+  width: calc(100% - 6px);
+}
+
+.dialog>header .square:last-child {
+  background: #ffffff0e;
+}
+
+.dialog>header .square:last-child:hover {
+  background: #ffffff1a;
+}
+
+.dialog-picker>header {
+  padding-top: 16px;
+}
+
+.dialog-picker .twocol {
+  padding-top: 32px;
+}
+
+.fileLine>.badge {
+  display: grid;
+  place-items: center;
+  height: 42px;
+  width: 42px;
+  background: #ffffff09;
+  border-radius: 7px;
+}
+
+.fileLine>.badge .ico {
+  font-size: 18px;
+}
+
+.editor .actions small {
+  font-size: 13px;
+}
+
+.editor .body small {
+  line-height: 20px;
+}
+
+.editor textarea {
+  overflow-wrap: anywhere;
+}
+
+.previewDialog {
+  width: 660px;
+}
+
+.previewDialog .body {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.changes {
+  margin: 6px 0 20px;
+  max-height: 46vh;
+}
+
+.changes .localNote+.localNote {
+  margin-top: 8px;
+}
+
+.changes details summary {
+  font-size: 12px;
+  color: var(--sub);
+  margin: 6px 0 0;
+}
+
+.changes .change {
+  margin-top: 8px;
+}
+
+.changes+.warning {
+  background: #fbcd6c0a;
+  color: #ddd;
+}
+
+.dialog .menuitem {
+  min-height: 46px;
+}
+
+.pickList .pickHead+.scroll .pickrow:has(.status) {
+  padding-right: 10px;
+}
+
+.dialog-picker .pickList .pickHead {
+  margin-bottom: 10px;
+}
+
+.dialog-picker .pickSide>.primary {
+  margin-top: 19px;
+}
+
+.dialog .selectLabel {
+  display: grid;
+  gap: 7px;
+  font-weight: 600;
+}
+
+.selectLabel select {
+  width: 100%;
+  max-width: 318px;
+  padding: 8px 10px;
+  min-height: 38px;
+  background: #2b2e32;
+  border: 1px solid #ffffff13;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.selectLabel select:focus {
+  border-color: #98d5ac;
+}
+
+.selectLabel select:hover {
+  background: #383c42;
+}
+
+.dialog .afterHint {
+  margin-top: 12px;
+}
+
+.pickSide .folderInfo {
+  min-height: 18px;
+}
+
+.pickSide .selectLabel+.primary {
+  margin-top: 8px;
+}
+
+.dialog-picker .pickSide .actions button {
+  min-height: 36px;
+}
+
+.dialog-picker .pickSide .info:empty {
+  display: none;
+}
+
+@media(max-height:715px) {
+  .pickSide,.pickList {
+    scrollbar-width: thin;
+  }
+  .dialog-picker .twocol {
+    padding-top: 16px;
+    padding-bottom: 18px;
+  }
+}
+
+.gamePage .wideCard>.art img {
+  object-position: center 38%;
+}
+
+.gameHead .tags {
+  display: block;
+}
+
+.gameHead .ownTag {
+  flex: none;
+}
+
+.gameHead .mainActions {
+  flex-wrap: wrap;
+}
+
+.gameHead .mainActions button:not(.primary) {
+  padding-inline: 8px;
+}
+
+.gameHead .mainActions .primary {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}

@@ -1,32 +1,21 @@
-# Third-party licenses
+# Xbox Save Transfer · Mark 2
 
-Xbox Save Transfer is distributed under GNU GPL v3. Third-party libraries retain their original copyright and licenses. The files under `licenses/` reproduce their notices; this list describes actual bundled runtime or build dependencies, not a developer-contribution roster.
+[Source code](https://github.com/LotteWS/Xbox-Save-Transfer/tree/Mark2) · [GNU GPL v3](LICENSE)
 
-| Component | Purpose | License |
-| --- | --- | --- |
-| Python | Embedded interpreter | PSF license and included notices |
-| pywebview | Native desktop window | BSD-3-Clause |
-| pythonnet | .NET integration | MIT |
-| clr_loader | CLR loader | MIT |
-| WebView2Loader | Windows webview loader | Microsoft redistributable terms and third-party notices |
-| bottle | pywebview dependency | MIT |
-| proxy_tools | pywebview dependency | BSD |
-| HTTPX | HTTP transport | BSD-3-Clause |
-| httpcore | HTTP transport dependency | BSD-3-Clause |
-| h11 | HTTP/1.1 support | MIT |
-| AnyIO | HTTPX dependency | MIT |
-| idna | Internationalized host names | BSD-3-Clause |
-| certifi | CA certificate bundle | MPL-2.0 |
-| exceptiongroup | Python compatibility | MIT |
-| typing_extensions | Python compatibility | PSF-2.0 |
-| CFFI | CLR loader dependency | MIT |
-| pycparser | CFFI dependency | BSD-3-Clause |
-| setuptools / pkg_resources | Runtime compatibility utilities | MIT |
-| PyInstaller | Windows executable builder | GPL with bootloader exception |
-| pyinstaller-hooks-contrib | Build hooks | GPL with distribution exceptions |
-| altgraph | Build dependency | MIT |
-| packaging | Build dependency | Apache-2.0 / BSD-2-Clause |
-| pefile | Build dependency | MIT |
-| pywin32-ctypes | Build dependency | BSD-3-Clause |
+## Components
 
-The application icon was supplied by the project owner. Xbox is a trademark of its respective owner; no affiliation or endorsement is implied.
+| Component | Use |
+| --- | --- |
+| Python | Windows runtime |
+| pywebview, pythonnet, clr_loader, pywin32 | Desktop window, Windows integration and dialogs |
+| Microsoft Edge WebView2 | Web rendering |
+| Pillow | Game artwork and avatar processing |
+| httpx, httpcore, h11, anyio, certifi, idna | Network requests and TLS |
+| bottle, proxy_tools, cffi, pycparser, exceptiongroup, typing_extensions, setuptools, packaging | Runtime dependencies |
+| PyInstaller, pyinstaller-hooks-contrib, altgraph, pefile, pywin32-ctypes | Windows packaging |
+| tree-sitter, tree-sitter-javascript | JavaScript processing during packaging |
+| Inno Setup | Windows installer |
+
+The Windows packages include the interpreter license, dependency notices and a component version list in `licenses/`. The WebView2 redistributable terms and notices are available in [Microsoft-WebView2-LICENSE.txt](licenses/Microsoft-WebView2-LICENSE.txt) and [Microsoft-WebView2-NOTICE.txt](licenses/Microsoft-WebView2-NOTICE.txt). The JavaScript components of pywebview are listed in [WebView-JavaScript.txt](licenses/WebView-JavaScript.txt).
+
+Xbox and Microsoft are trademarks of the Microsoft group of companies. Game names, logos and artwork belong to their respective owners.

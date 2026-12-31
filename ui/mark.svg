@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="24" height="24" role="img" aria-label="Xbox Save Transfer">
+<defs><mask id="ws-cut"><circle cx="64" cy="64" r="61" fill="#fff"/><path fill="#000" d="M10 24 Q21 17 38 45 Q44 55 49 71 Q53 50 64 33 Q75 50 79 71 Q85 53 91 44 Q108 17 118 24 Q101 47 83 109 Q74 102 64 66 Q54 102 45 109 Q27 47 10 24Z"/></mask></defs><circle cx="64" cy="64" r="61" fill="#fff" mask="url(#ws-cut)"/>
+</svg>

@@ -1,4 +1,3 @@
-# Own-user protected IPC. Native credentials stay inside the Xbox package process.
 param([Parameter(Mandatory=$true)][string]$Metadata, [Parameter(Mandatory=$true)][string]$PipeName, [Parameter(Mandatory=$true)][string]$ReadyFile)
 $ErrorActionPreference = 'Stop'
 $state = [ordered]@{ ready = $false; complete = $false; source = 'Xbox-app-native-broker' }
@@ -18,8 +17,8 @@ function Get-Credentials([string]$method, [string]$url, [byte[]]$body) {
         $buffer = [System.Runtime.InteropServices.WindowsRuntime.WindowsRuntimeBufferExtensions]::AsBuffer($body)
         $requestType.GetProperty('Body').SetValue($request, $buffer, $null)
     }
-    # Custom HTTP header projection is deliberately omitted: the native signer
-    # accepts method/URL/body and signs them, as verified by the real lock probe.
+
+
     return Await-Native ($user.GetTokenAndSignatureAsync($request)) $tokenType
 }
 function Send-Native([string]$method, [string]$url, $headers, [byte[]]$body) {
@@ -53,7 +52,7 @@ function Send-Native([string]$method, [string]$url, $headers, [byte[]]$body) {
     } finally { $message.Dispose() }
 }
 try {
-    $target = Get-Content -LiteralPath $Metadata -Raw | ConvertFrom-Json
+    $target = Get-Content -LiteralPath $Metadata -Raw -Encoding UTF8 | ConvertFrom-Json
     Add-Type -AssemblyName System.Runtime.WindowsRuntime
     Add-Type -AssemblyName System.Net.Http
     $initType = [Type]::GetType('Microsoft.GamePlatform.Services.Identity.XboxAuthInitializationArgs, Microsoft.GamePlatform.Services, ContentType=WindowsRuntime', $true)
@@ -74,7 +73,16 @@ try {
     $client = [System.Net.Http.HttpClient]::new($handler)
     $client.Timeout = [TimeSpan]::FromSeconds(30)
     $profileUrl = 'https://profile.xboxlive.com/users/me/profile/settings?settings=Gamertag'
-    $profile = Send-Native 'GET' $profileUrl ([pscustomobject]@{ 'x-xbl-contract-version' = '2' }) $null
+
+    $profile = $null
+    if ([string]$target.scid -eq [Guid]::Empty.ToString()) {
+        try {
+            $profile = Send-Native 'GET' ($profileUrl + ',GameDisplayPicRaw') ([pscustomobject]@{ 'x-xbl-contract-version' = '2' }) $null
+        } catch { $profile = $null }
+    }
+    if ($null -eq $profile -or $profile.status -ne 200) {
+        $profile = Send-Native 'GET' $profileUrl ([pscustomobject]@{ 'x-xbl-contract-version' = '2' }) $null
+    }
     if ($profile.status -ne 200) { throw 'Native server profile verification failed' }
     $profileJson = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String($profile.body_base64)) | ConvertFrom-Json
     if ([string]$profileJson.profileUsers[0].id -ne [string]$target.xuid) { throw 'Native profile identity mismatch' }
@@ -89,6 +97,9 @@ try {
     $state.ready = $true
     $state.xuid = [string]$target.xuid
     $state.gamertag = [string]$user.Gamertag
+    foreach ($setting in $profileJson.profileUsers[0].settings) {
+        if ($setting.id -eq 'GameDisplayPicRaw') { $state.picture = [string]$setting.value }
+    }
     $state.server_profile_verified = $true
     Save-State
     $pipe.WaitForConnection()

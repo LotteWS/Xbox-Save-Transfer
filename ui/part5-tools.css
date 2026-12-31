@@ -1,0 +1,193 @@
+.queuePage {
+  padding-top: 76px;
+  margin: 0 48px 0 48px;
+}
+
+.queuePage h1 {
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.queueState {
+  height: 148px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.queueState strong {
+  font-size: 16px;
+}
+
+.queueState p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.queueHeader {
+  height: 40px;
+  margin: 0 0 16px;
+  position: relative;
+}
+
+.queueHeader>button:first-child {
+  font-size: 14px;
+  gap: 12px;
+  height: 40px;
+}
+
+.queueHeader>button .ico {
+  font-size: 14px;
+  transition: transform .25s var(--ease);
+}
+
+.queueHeader .expanded .ico {
+  transform: rotate(-180deg);
+}
+
+.queuePage .archiveRow {
+  padding-right: 22px;
+}
+
+.queueHeader .neutral {
+  min-width: 120px;
+}
+
+.queueHeader>button:first-child:hover {
+  color: #d4d4d6;
+}
+
+.queueItems {
+  display: grid;
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transition: grid-template-rows .08s var(--smooth),opacity .06s;
+}
+
+.queueItems.closed {
+  grid-template-rows: 0fr;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.queueItems>div {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.shelf>.tabs {
+  margin-bottom: 32px;
+}
+
+.shelf>.tabs>.primary {
+  height: 40px;
+  border-radius: 32px;
+}
+
+.shelf .addMeta {
+  min-width: 142px;
+  font-size: 13px;
+  height: 34px;
+  border-radius: 20px;
+}
+
+.shelf .addMeta:hover {
+  background: #ffffff12;
+}
+
+.shelf h2 {
+  margin-bottom: 16px;
+}
+
+.shelf h2>button {
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.shelf h2>button:hover {
+  color: #cdcdcd;
+}
+
+.shelf h2>button>.outline {
+  width: 14px;
+  height: 14px;
+}
+
+.tileGlyph {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(at top right,#3b7353,#142625);
+}
+
+.tileGlyph .ico {
+  font-size: clamp(52px,5vw,120px);
+  opacity: .85;
+}
+
+.shelf .promocard .cardText {
+  padding-top: 120px;
+}
+
+.shelf .wideCard .wideText {
+  font-size: 14px;
+}
+
+.shelf .wideCard {
+  background: transparent;
+  align-self: flex-start;
+}
+
+.shelf .wideCard:hover {
+  background: #1d1f21;
+}
+
+.shelf .wideCard .wideText strong {
+  display: block;
+}
+
+.shelf .wideCard .wideText small {
+  display: block;
+  margin-top: 5px;
+}
+
+.shelf h2 {
+  margin-bottom: 18px;
+}
+
+.shelf h2+.ribbon .arrow {
+  opacity: 0;
+  transition: opacity .16s;
+}
+
+.shelf h2+.ribbon:hover .arrow,.shelf h2+.ribbon .arrow:focus-visible {
+  opacity: 1;
+}
+
+.queueItems .archiveRow>small {
+  font-size: 13px;
+}
+
+.queueItems .dot {
+  margin-right: 6px;
+}
+
+.shelf .wideCard small {
+  font-size: 12px;
+}
+
+.shelf .tabs .grow {
+  min-width: 8px;
+}
+
+@media(max-width:1270px) {
+  .queuePage {
+    margin-inline: 30px;
+  }
+  .queuePage .archiveRow>small {
+    font-size: 12px;
+  }
+}
