@@ -886,7 +886,7 @@ def test_mark2_carousels_wheel_drag_steps_and_edges(ui):
         x, y = round(rect["x"] + rect["width"] * 0.6), round(rect["y"] + rect["height"] / 2)
         p.mouse.move(x, y)
         p.mouse.wheel(0, 157)
-        p.wait_for_timeout(120)
+        p.wait_for_function("t => t.scrollLeft > 0 && !t.glide", arg=track.element_handle(), timeout=2000)
         pos = track.evaluate("t=>t.scrollLeft")
         assert 140 < pos < 180, (shelf, pos)
         p.mouse.down()
@@ -1064,3 +1064,40 @@ def test_singular_counts_in_each_language(ui, code, singular, plural):
         code,
     )
     assert counts == [singular, plural]
+
+
+def test_wheel_accumulates_reverses_and_respects_reduced_motion(ui):
+    t = ui.page.locator(".home [data-shelf=acquired] .track")
+    ui.settle(".home")
+    values = t.evaluate(
+        """async t => {
+          const wheel = (deltaY, deltaX = 0) => !t.dispatchEvent(new WheelEvent(
+            'wheel', {deltaY, deltaX, cancelable: true, bubbles: true}
+          ));
+          const frame = () => new Promise(requestAnimationFrame);
+          document.body.classList.remove('reduced');
+          const edge = wheel(-100);
+          wheel(100);
+          const initial = t.scrollLeft;
+          wheel(100);
+          wheel(100);
+          const goal = t.glide.goal;
+          const offsets = [];
+          while (t.glide && offsets.length < 120) {
+            await frame();
+            offsets.push(t.scrollLeft)
+          }
+          wheel(150);
+          wheel(0, -100);
+          const reverse = t.glide.goal;
+          document.body.classList.add('reduced');
+          wheel(-50);
+          return {edge, initial, goal, offsets, reverse, reduced: t.scrollLeft, moving: !!t.glide}
+        }"""
+    )
+    assert not values["edge"] and values["initial"] == 0 and 300 < values["goal"] <= 525
+    samples = values["offsets"]
+    assert samples == sorted(samples) and len(set(samples)) > 2
+    assert abs(samples[-1] - values["goal"]) <= 1
+    assert abs(values["reverse"] - samples[-1] + 100) <= 1
+    assert not values["moving"] and abs(values["reduced"] - samples[-1] + 50) <= 1

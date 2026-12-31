@@ -389,3 +389,37 @@ def test_unconfirmed_not_found_is_an_error(data):
     with pytest.raises(Fault) as failure:
         cloud.entries(display=True)
     assert failure.value.code == "http_404"
+
+
+@pytest.mark.parametrize("frozen", [True, False])
+def test_broker_uses_a_windowed_entry_and_console_free_child(tmp_path, monkeypatch, frozen):
+    exe = tmp_path / ("Xbox-Save-Transfer.exe" if frozen else "python.exe")
+    host = exe if frozen else tmp_path / "pythonw.exe"
+    host.touch()
+    session = tmp_path / "a b" / "xbox-transfer-a01foo__"
+    session.mkdir(parents=True)
+    (session / "target.json").write_bytes(b"{}")
+    name = "XboxSaveTransfer." + "a" * 32
+    monkeypatch.setattr(gateway.sys, "frozen", frozen, raising=False)
+    monkeypatch.setattr(gateway.sys, "executable", str(exe))
+    monkeypatch.setattr(gateway, "system_shell", lambda: tmp_path / "powershell.exe")
+    monkeypatch.setattr(gateway, "runtime", lambda: tmp_path / "launch_xbox_app_broker.ps1")
+    monkeypatch.setattr(gateway.subprocess, "CREATE_NO_WINDOW", 0x08000000, raising=False)
+    commands = []
+
+    def run(argv, **kwargs):
+        commands.append((argv, kwargs))
+        return gateway.subprocess.CompletedProcess(argv, 0)
+
+    monkeypatch.setattr(gateway.subprocess, "run", run)
+    args = gateway.session_command(session, name)
+    assert args[args.index("-Application") + 1] == str(host)
+    assert ("-FromSource" in args) != frozen
+    assert gateway.run_session([str(session), "other"]) == 2
+    assert gateway.run_session([str(session), name]) == 0
+    assert len(commands) == 1
+    argv, opts = commands[0]
+    assert opts["creationflags"] == 0x08000000
+    assert argv[argv.index("-File") + 1] == str(tmp_path / "native_storage_broker.ps1")
+    assert argv[argv.index("-Metadata") + 1] == str(session / "target.json")
+    assert argv[argv.index("-PipeName") + 1] == name

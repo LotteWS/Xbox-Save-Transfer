@@ -20,7 +20,7 @@ from urllib.parse import urlencode
 from .model import Fault, Game, encode, require
 
 BROKERS = {
-    "launch_xbox_app_broker.ps1": "e2d6b251ece0b9672d450a3c45145b6a438216628a7d7d190d0aeafba92ce4e7",
+    "launch_xbox_app_broker.ps1": "7cfe9cbd86ddb0ac149859fab3acc086cd45243498f643169dfba4d960282137",
     "native_storage_broker.ps1": "8f23000f1689e7b2ee605b021fb80ce69b390263186964dc8a3b76f6971a3490",
 }
 
@@ -69,6 +69,74 @@ def system_shell():
         if candidate.is_file():
             return candidate
     raise Fault("powershell", "缺少 Windows PowerShell。", architecture())
+
+
+def session_command(directory, endpoint):
+    app = Path(sys.executable)
+    frozen = getattr(sys, "frozen", False)
+    if not frozen:
+        app = app.with_name("pythonw.exe")
+    require(
+        app.is_file(),
+        "dependency",
+        "未找到原版 Xbox-Save-Transfer Windows 组件，或组件与发行版不一致。",
+        app.name,
+    )
+    args = [str(system_shell()), "-NoLogo", "-NoProfile", "-NonInteractive", "-File", str(runtime())]
+    args.extend(["-Application", str(app), "-Session", str(directory), "-PipeName", endpoint])
+    if not frozen:
+        args.append("-FromSource")
+    return args
+
+
+def run_session(args):
+    if len(args) != 2 or not re.fullmatch(r"XboxSaveTransfer\.[a-f0-9]{32}", args[1]):
+        return 2
+    directory = Path(args[0])
+    target = directory / "target.json"
+    marker = directory / "profile.json"
+    if (
+        not directory.is_absolute()
+        or not re.fullmatch(r"xbox-transfer-[a-z0-9_]{8}", directory.name)
+        or not target.is_file()
+        or marker.exists()
+    ):
+        return 2
+    try:
+        script = runtime().with_name("native_storage_broker.ps1")
+        proc = subprocess.run(
+            [
+                str(system_shell()),
+                "-NoLogo",
+                "-NoProfile",
+                "-NonInteractive",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                str(script),
+                "-Metadata",
+                str(target),
+                "-PipeName",
+                args[1],
+                "-ReadyFile",
+                str(marker),
+            ],
+            stdin=subprocess.DEVNULL,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+            creationflags=subprocess.CREATE_NO_WINDOW,
+        )
+        if not proc.returncode:
+            return 0
+        reason = f"PowerShell ({proc.returncode})"
+    except (Fault, OSError) as exc:
+        reason = scrub(exc)
+    try:
+        with marker.open("xb") as stream:
+            stream.write(encode({"startupError": reason}))
+    except OSError:
+        pass
+    return 1
 
 
 def scrub(value):
@@ -138,20 +206,7 @@ class Pipe:
         bootstrap = {"scid": str(uuid.UUID(int=0)), "xuid": "", "pfn": ""}
         config.write_bytes(encode(self.game.target() if self.game else bootstrap))
         endpoint = "XboxSaveTransfer." + uuid.uuid4().hex
-        args = [
-            str(system_shell()),
-            "-NoLogo",
-            "-NoProfile",
-            "-NonInteractive",
-            "-File",
-            str(runtime()),
-            "-PipeName",
-            endpoint,
-            "-Output",
-            str(marker),
-            "-Metadata",
-            str(config),
-        ]
+        args = session_command(directory, endpoint)
         try:
             proc = subprocess.run(
                 args, timeout=35, capture_output=True, creationflags=subprocess.CREATE_NO_WINDOW
@@ -173,6 +228,8 @@ class Pipe:
             except (OSError, ValueError):
                 time.sleep(0.08)
                 continue
+            if "startupError" in profile:
+                raise startup_error(profile["startupError"])
             if "errorType" in profile:
                 hr = str(profile.get("hresult", ""))
                 msg = f"{architecture()} · {profile['errorType']} · {hr} · {profile.get('errorLine', '')}"

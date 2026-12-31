@@ -454,24 +454,70 @@ function stops(t) {
   return positions
 }
 
+function stopTrack(t) {
+  cancelAnimationFrame(t.tick);
+  t.glide = null
+}
+
+function rollTrack(t, amount) {
+  const max = t.scrollWidth - t.clientWidth;
+  const clamp = x => Math.min(max, Math.max(0, x));
+  if (document.body.classList.contains('reduced')) {
+    stopTrack(t);
+    t.scrollTo({left: clamp(t.scrollLeft + amount), behavior: 'instant'});
+    return
+  }
+  const now = performance.now(), dir = Math.sign(amount);
+  let g = t.glide;
+  if (!g || g.dir !== dir || Math.abs(t.scrollLeft - g.x) > 1) {
+    stopTrack(t);
+    g = t.glide = {x: t.scrollLeft, goal: t.scrollLeft, speed: 0, gain: 1, dir, at: now, last: -Infinity};
+    t.tick = requestAnimationFrame(frame)
+  }
+  const gap = now - g.last;
+  g.last = now;
+  const fine = Math.abs(amount) < 40;
+  g.gain = fine || gap >= 160 ? 1 : Math.min(1.75, g.gain + .32 * (1 - gap / 160));
+  g.rate = fine ? .048 : .027;
+  g.goal = clamp(g.goal + amount * g.gain);
+
+  function frame(ms) {
+    if (!t.isConnected || t.glide !== g) return;
+    const dt = Math.max(0, ms - g.at);
+    g.at += dt;
+    g.goal = Math.min(g.goal, Math.max(0, t.scrollWidth - t.clientWidth));
+    const offset = g.x - g.goal, decay = Math.exp(-g.rate * dt);
+    const slope = g.speed + g.rate * offset;
+    g.x = g.goal + (offset + slope * dt) * decay;
+    g.speed = (g.speed - g.rate * slope * dt) * decay;
+    const done = (g.goal - g.x) * g.dir <= .25 || document.body.classList.contains('reduced');
+    t.scrollTo({left: done ? g.goal : g.x, behavior: 'instant'});
+    if (done) t.glide = null;
+    else t.tick = requestAnimationFrame(frame)
+  }
+}
+
 function swipeTrack(t) {
   let drag = null, suppress = false;
   const limit = () => t.scrollWidth - t.clientWidth;
   t.addEventListener('wheel', e => {
-    if (e.ctrlKey || e.metaKey || limit() < 2) return;
+    if (e.ctrlKey || e.metaKey || drag || limit() < 2) return;
+    const unit = e.deltaMode === 1 ? 20 : e.deltaMode === 2 ? t.clientWidth : 1;
     const amount = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
-    if (!amount || (amount < 0 && t.scrollLeft <= 1) || (amount > 0 && t.scrollLeft >= limit() - 1)) return;
+    if (!amount) return;
+    if (amount < 0 ? t.scrollLeft <= 1 : t.scrollLeft >= limit() - 1) {
+      if (t.glide && Math.sign(amount) !== t.glide.dir) stopTrack(t);
+      return
+    }
     e.preventDefault();
-    cancelAnimationFrame(t.tick);
-    const factor = e.deltaMode === 1 ? 20 : e.deltaMode === 2 ? t.clientWidth : 1;
-    t.scrollBy({left: factor * amount, behavior: 'instant'});
+    rollTrack(t, amount * unit);
     hideTip()
   }, {passive: false});
   t.ondragstart = e => e.preventDefault();
   t.onpointerdown = e => {
     suppress = false;
     if (e.button || !e.isPrimary || limit() < 2) return;
-    cancelAnimationFrame(t.tick);
+    stopTrack(t);
     drag = {id: e.pointerId, x: e.clientX, y: e.clientY, left: t.scrollLeft}
   };
   t.onpointermove = e => {
@@ -563,7 +609,7 @@ function slide(t, target) {
   const first = t.scrollLeft,
     delta = Math.max(0, Math.min(t.scrollWidth - t.clientWidth, target)) - first,
     at = performance.now() + 40;
-  cancelAnimationFrame(t.tick);
+  stopTrack(t);
 
   function tick(ms) {
     if (!t.isConnected) return;
