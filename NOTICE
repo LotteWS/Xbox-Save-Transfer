@@ -1,0 +1,41 @@
+Xbox Save Transfer — Attribution requirements / 署名要求
+LotteWS · https://github.com/LotteWS/Xbox-Save-Transfer
+
+When attribution is required
+----------------------------
+You do not need to add credit to an existing version if you leave it
+unchanged or update only unrelated features. Copies already received
+remain subject to the licence terms under which they were obtained.
+
+When you add or modify code from Xbox Save Transfer, attribution is
+required only if at least one of these conditions applies:
+
+1. The code comes from Mark 2 or later.
+2. You add or modify the code on or after 1 January 2027, even if it
+   comes from Mark 1.
+
+Credit Xbox Save Transfer by LotteWS and link directly to:
+https://github.com/LotteWS/Xbox-Save-Transfer
+
+In software with a user interface, place the credit on the page or in
+the section where the feature is used. To fit the design of your
+interface, you may choose any position and style on that page. A small,
+readable link in a corner or footer is enough. A link only on a separate
+About or Credits page does not meet this requirement.
+
+署名适用条件
+------------
+已有版本保持原样或只更新其他功能，均无需补署名。
+此前已取得的副本仍按取得时的许可条款使用。
+
+仅在新引入或改动来自本项目的代码时，符合以下任一条件才须署名：
+
+1. 引入或改动的代码来自 Mark 2 或后续版本。
+2. 引入或改动发生在 2027 年 1 月 1 日或之后，包括使用 Mark 1 代码的情况。
+
+署名须注明 Xbox Save Transfer 和作者 LotteWS，并直接链接至原仓库：
+https://github.com/LotteWS/Xbox-Save-Transfer
+
+有用户界面的软件须在对应功能页面或板块内标注。为兼顾界面美观，署名的位置和
+样式可自由选择，放在该页面的页脚、角落等不显眼的位置也可以，只要文字清晰
+可读、链接可点击即可。仅在单独的“关于”或“致谢”页面标注不满足此要求。

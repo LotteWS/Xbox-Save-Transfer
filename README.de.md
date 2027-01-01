@@ -162,3 +162,14 @@ Das Projekt duldet weder den Verkauf unter falschem Namen noch erfundene Lizenze
 Beziehe offizielle Versionen ausschließlich aus dem GitHub-Repository des Projekts. Achte auf irreführende Werbung, kostenpflichtige Downloadportale, weiterverkaufte Dateien, gefälschte Websites und Installationsprogramme unbekannter Herkunft.
 
 Die von der [GPL-3.0](LICENSE) gewährten Rechte bleiben von diesen Hinweisen unberührt. Xbox Save Transfer ist kein offizielles Microsoft-Produkt.
+
+### Wiederverwendung von Code und Quellenangabe
+
+**Bleibt eine bestehende Version unverändert oder werden nur andere Funktionen aktualisiert, musst du keine Quellenangabe nachtragen.**
+
+Wenn du Code aus diesem Projekt neu einbindest oder änderst, ist die Quellenangabe nur erforderlich, wenn **mindestens eine** der folgenden Bedingungen erfüllt ist:
+
+- Der Code stammt aus **Mark 2 oder einer späteren Version**.
+- Du bindest den Code **am oder nach dem 1. Januar 2027** ein oder änderst ihn ab diesem Datum. Das gilt auch für Code aus Mark 1.
+
+Verlinke [Xbox Save Transfer von LotteWS](https://github.com/LotteWS/Xbox-Save-Transfer) auf der Seite oder im Bereich der jeweiligen Funktion. Damit der Hinweis zum Design deiner Oberfläche passt, kannst du ihn dort frei platzieren. Ein kleiner, gut lesbarer Link in einer Ecke oder in der Fußzeile genügt. Einzelheiten findest du in [NOTICE](NOTICE).

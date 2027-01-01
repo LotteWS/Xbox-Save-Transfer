@@ -158,3 +158,14 @@ This project does not endorse impersonation, fraudulent paid licenses, activatio
 Download official releases only from this project's GitHub repository. Beware of misleading promoters, paid download sites, resold archives, fake official websites, and untrusted installers.
 
 This project is licensed under [GPL-3.0](LICENSE). This notice does not alter the rights granted by that license. Xbox Save Transfer is not an official Microsoft product.
+
+### Code reuse and attribution
+
+**You don’t need to add credit to an existing version if you leave it unchanged or update only unrelated features.**
+
+When you add or modify code from this project, attribution is required only if **at least one** of these conditions applies:
+
+- The code comes from **Mark 2 or later**.
+- You add or modify the code **on or after 1 January 2027**, even if it comes from Mark 1.
+
+Link to [Xbox Save Transfer by LotteWS](https://github.com/LotteWS/Xbox-Save-Transfer) on the page or in the section where the feature is used. To fit the design of your interface, you may place the credit anywhere on that page. A small, readable link in a corner or footer is enough. See [NOTICE](NOTICE).
