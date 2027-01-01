@@ -629,6 +629,11 @@ function slide(t, target) {
 
 function historyLabel(g, last = false) {
   const labels = {
+    delete: [tr("已删除云存档"), tr("上次删除云存档")],
+    clear: [tr("已清空云存档"), tr("上次清空云存档")],
+    create: [tr("已创建容器"), tr("上次创建容器")],
+    drop: [tr("已删除容器"), tr("上次删除容器")],
+    undo: [tr("已撤销删除"), tr("上次撤销删除")],
     download: [tr("已下载"), tr("上次下载")],
     save: [tr("已保存"), tr("上次保存")],
     backup: [tr("已备份"), tr("上次备份")],
@@ -683,6 +688,7 @@ function homePage() {
     ribbon(resumeRow(acquired), acquired.length, false, 'acquired') +
     '<h2 class="block">' + esc(tr("操作")) + '</h2>' +
     ribbon(operations || emptyTile('promocard', tr("等待下载至本地"), 'down'), local.length, true, 'operations') +
+    '<div id="updateHost">' + updateBanner() + '</div>' +
     '<h2 class="block">' + esc(tr("历史记录")) + '</h2>' + historyRow() + '</section>'
 }
 
@@ -797,6 +803,7 @@ async function start() {
   el('search').querySelector('[data-icon]').outerHTML = ic('search');
   if (!await run('state')) return;
   render();
+  checkUpdates();
   if (S.env === 'xbox' && !S.verified && S.prefs.autoConnect !== false) {
     await run('profile', {startup: true});
     render()

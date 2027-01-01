@@ -217,3 +217,39 @@ class XboxCloud:
             statuses=(200, 201, 204),
             payload={"atoms": [{"name": k, "atom": v.upper()} for k, v in refs.items()]},
         )
+
+    def store_container(self, base, refs, *, version="", file_time="", display=""):
+        require(self.lock, "lock", "尚未锁定云存档。")
+        target = container_path(base)
+        args = {"clientFileTime": file_time or now()}
+        if display:
+            args["displayName"] = display
+        guard = {"if-match": version} if version else {"if-none-match": "*"}
+        require(version != "*", "version", "请刷新后重新选择存档。")
+        return self.call(
+            "PUT", target + "?" + urlencode(args), "写回容器 · " + base,
+            extra=guard, statuses=(200, 201, 204),
+            payload={"atoms": [{"name": name, "atom": str(uuid.UUID(ref)).upper()} for name, ref in refs.items()]},
+        )
+
+    def remove_container(self, base, version):
+        require(self.lock and version and version != "*", "version", "请刷新后重新选择存档。")
+        return self.call(
+            "DELETE", container_path(base), "删除容器", extra={"if-match": version}, statuses=(200, 204)
+        )
+
+    def read_object(self, ident):
+        r = self.call(
+            "GET", "/" + str(uuid.UUID(ident)).upper() + ",binary", "读取上传文件", statuses=(200, 404, 410)
+        )
+        return r.data if r.status == 200 else None
+
+
+def container_path(base):
+    require(
+        isinstance(base, str) and 0 < len(base) <= 256 and base == base.strip()
+        and all(p and p not in (".", "..") for p in base.split("/"))
+        and not re.search(r"[\x00-\x1f\x7f\\?#]", base),
+        "container", "请填写有效的容器名称。",
+    )
+    return "/savedgames/" + quote(base, safe="")

@@ -9,7 +9,8 @@ const sections = () => ({
   system: tr("系统"),
   games: tr("游戏与存档"),
   app: tr("应用"),
-  ease: tr("辅助功能")
+  ease: tr("辅助功能"),
+  labs: tr("实验性功能")
 });
 const toggle = value => '<span class="toggle' + (value ? ' on' : '') + '" aria-hidden="true"></span>';
 const toggler = (name, label, defaultOn = false) => btn('togglePref', '<span class="grow">' + esc(label) +
@@ -230,7 +231,7 @@ function settings(id = 'account', sub = '') {
   section = id;
   settingSub = sub;
   dropChoice = '';
-  const items = sectionChoices()[id],
+  const items = sectionChoices()[id] || [],
     label = sections()[id] || tr("帮助和反馈"),
     choice = items.find(v => v[0] === sub);
   const rail = '<div class="settingRail"><div class="row settingUser">' + avatar() + '<strong class="truncate">' +
@@ -245,7 +246,7 @@ function settings(id = 'account', sub = '') {
       id: 'help',
       sub: 'feedback'
     }) + '</div>';
-  const content = sub ? '<div class="crumb">' + btn('settings', ic('left'), 'square', {
+  const content = id === 'labs' ? labSettings(label) : sub ? '<div class="crumb">' + btn('settings', ic('left'), 'square', {
       id
     }, tr("返回")) + btn('settings', esc(label), '', {
       id

@@ -87,7 +87,7 @@ def read_slot(cloud, entry, expected, progress=None):
         version = "etag:" + m.etag if expected.startswith("etag:") else "manifest:" + m.version
         require(version == expected, "stale", "该存档在列表生成后已经变化，请刷新列表。", name)
     parts = m.parts
-    require(parts, "empty", "该容器没有可以下载的文件。", name)
+    require(parts or entry.get("size") == 0, "empty", "该容器没有可以下载的文件。", name)
 
     def contents():
         for i, part in enumerate(parts, 1):
@@ -159,7 +159,8 @@ def load(root: Path, game: Game, *, full=False):
             m = Manifest(item["etag"], item["manifest"])
             files = item["files"]
             require(
-                files
+                isinstance(files, list)
+                and (files or item["entry"].get("size") == 0)
                 and [a["name"] for a in files] == [p.name for p in m.parts]
                 and isinstance(item["etag"], str),
                 "metadata",

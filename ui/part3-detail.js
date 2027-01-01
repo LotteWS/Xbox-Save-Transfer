@@ -136,7 +136,7 @@ function gamePage(view) {
     '<div class="tags truncate">' + esc(meta) + '</div><span class="ownTag' + (!g.ready || !S.verified ?
       ' missing' : '') + '">' + ic(g.ready && S.verified ? 'check' : 'info') +
     esc(!g.ready ? tr("缺少 ") + g.missing : ctx()) + '</span><div class="row mainActions">' +
-    btn(!S.verified ? 'verify' : !g.ready ? 'add' : 'picker', button, 'primary') +
+    withFlask(btn(!S.verified ? 'verify' : !g.ready ? 'add' : 'picker', button, 'primary'), 'game') +
     btn('toggleFav', ic(g.favorite ? 'heartOn' : 'heart'), 'neutral' + (g.favorite ? ' heartOn' : ''), {
       key: g.key
     }, g.favorite ? tr("移出待办清单") : tr("加入待办清单")) +

@@ -10,7 +10,7 @@ import time
 from contextlib import suppress
 from pathlib import Path
 
-from . import __version__
+from . import __version__, experiments, updates
 from . import workspace as ws
 from .covers import Covers
 from .gateway import architecture, scrub
@@ -49,6 +49,8 @@ class Desktop:
     _service = Service
 
     def __init__(self, base, mode):
+        self._release = None
+        self._checked = False
         self._stage = ""
         self._busy = threading.Lock()
         self._counts = threading.BoundedSemaphore(2)
@@ -66,6 +68,12 @@ class Desktop:
         if not isinstance(self._saved, dict):
             self._saved = {}
         self._close_dispatch = threading.Lock()
+
+    def check_update(self):
+        if not self._checked:
+            self._checked = True
+            self._release = updates.latest()
+        return self._release.public() if self._release else None
 
     def _progress(self, text):
         self._stage = str(text)
@@ -280,6 +288,29 @@ class Desktop:
             return s.favorite(d["key"], d["flag"], d["value"])
         if op == "preferences":
             return s.set_pref(d["name"], d["value"])
+        if op in ("updateVisit", "updateDownload"):
+            release = self._release
+            require(release and d.get("tag") == release.tag, "release", "请重新检查更新。")
+            if op == "updateVisit":
+                os.startfile(release.page)
+                return True
+            path = self._pick("save", release.name)
+            if not path:
+                return False
+            s.check_export_path(path)
+            return updates.download(release, path, self._progress)
+        if op == "labToggle":
+            return experiments.toggle(s, d.get("id"), d.get("enabled"), d.get("phrase"))
+        if op == "labList":
+            return experiments.begin(s)
+        if op == "labPick":
+            return experiments.pick(s, d, self._pick)
+        if op == "labDirectory":
+            return experiments.directory(s, d)
+        if op == "labPreview":
+            return experiments.preview(s, d)
+        if op == "labDo":
+            return experiments.execute(s, d)
         if op == "languageTemplate":
             return str(s.languages.template())
         if op == "languageDirectory":
@@ -400,6 +431,11 @@ class Desktop:
             data = d if isinstance(d, dict) else {}
             if op in {
                 "view",
+                "labList",
+                "labPick",
+                "labDo",
+                "labDirectory",
+                "labPreview",
                 "download",
                 "scan",
                 "replace",
@@ -456,7 +492,7 @@ class Desktop:
                 )
             result = {"ok": False, "error": error}
             if (
-                op in {"scan", "connect", "profile", "download", "send", "check"}
+                op in {"scan", "connect", "profile", "download", "send", "check", "labDo", "labList"}
                 and self._state.env == "xbox"
                 and error["code"] in {"account", "profile", "profile_timeout", "http_401"}
             ):

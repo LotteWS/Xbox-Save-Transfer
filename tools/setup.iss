@@ -1,19 +1,19 @@
 #ifndef Payload
-#define Payload "..\dist\Mark 2\Xbox-Save-Transfer"
+#define Payload "..\dist\Mark 3\Xbox-Save-Transfer"
 #endif
 
 [Setup]
 AppId=LotteWS.Xbox-Save-Transfer
 AppName=Xbox Save Transfer
-AppVersion=Mark 2
-AppVerName=Xbox Save Transfer Mark 2
+AppVersion=Mark 3
+AppVerName=Xbox Save Transfer Mark 3
 AppPublisher=LotteWS
 AppPublisherURL=https://github.com/LotteWS/Xbox-Save-Transfer
 AppSupportURL=https://github.com/LotteWS/Xbox-Save-Transfer/issues
 AppUpdatesURL=https://github.com/LotteWS/Xbox-Save-Transfer/releases
-VersionInfoVersion=2.0.0.0
-VersionInfoProductVersion=2.0.0.0
-VersionInfoDescription=Xbox Save Transfer Mark 2
+VersionInfoVersion=3.0.0.0
+VersionInfoProductVersion=3.0.0.0
+VersionInfoDescription=Xbox Save Transfer Mark 3
 VersionInfoCompany=LotteWS
 DefaultDirName={localappdata}\Programs\Xbox-Save-Transfer
 DefaultGroupName=Xbox Save Transfer
@@ -30,8 +30,8 @@ LanguageDetectionMethod=uilanguage
 ShowLanguageDialog=auto
 UninstallDisplayIcon={app}\Xbox-Save-Transfer.exe
 SetupIconFile=..\ui\app.ico
-OutputDir=..\dist\Mark 2
-OutputBaseFilename=Xbox-Save-Transfer-Mark2-setup
+OutputDir=..\dist\Mark 3
+OutputBaseFilename=Xbox-Save-Transfer-Mark3-setup
 Compression=lzma2/max
 SolidCompression=yes
 CloseApplications=yes

@@ -2,6 +2,9 @@ let busyInterval;
 
 function busyPanel(op) {
   const verbs = {
+    labList: tr("正在读取云存档列表"),
+    labDo: tr("实验性操作"),
+    updateDownload: tr("正在下载更新"),
     profile: tr("检查 Windows Xbox 账号"),
     connect: tr("正在读取账号与游戏库"),
     scan: tr("正在列举云存档"),

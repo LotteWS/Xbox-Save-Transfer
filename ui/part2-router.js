@@ -106,6 +106,8 @@ async function action(a, d, n, e) {
     });
     return
   }
+  if (a.startsWith('lab')) return labAction(a, d, n);
+  if (a.startsWith('update')) return updateAction(a, d, n);
   if (typeof gameAction === 'function' && await gameAction(a, d, n, e)) return;
   if (typeof settingAction === 'function' && await settingAction(a, d, n, e)) return;
   if (typeof utilityAction === 'function' && await utilityAction(a, d, n, e)) return;

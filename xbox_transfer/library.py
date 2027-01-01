@@ -239,6 +239,13 @@ class Library:
             if item["kind"] in ("backup", "before", "draft", "import"):
                 row.setdefault("backupDate", item["updated"])
         labels = {
+            "已删除选中的云存档": "delete",
+            "已清空此游戏的云存档": "clear",
+            "已删除选中的容器": "drop",
+            "已创建容器": "create",
+            "文件已上传到指定容器": "upload",
+            "文件已上传到容器外": "upload",
+            "已撤销上次删除": "undo",
             "下载存档": "download",
             "手动备份": "backup",
             "导出 ZIP": "export",

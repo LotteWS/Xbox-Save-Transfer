@@ -1,0 +1,101 @@
+#updateHost:empty {
+  display: none;
+}
+#updateHost {
+  margin-top: 56px;
+  position: sticky;
+  bottom: 16px;
+  z-index: 3;
+  container-type: inline-size;
+}
+.updateBar {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  min-height: 96px;
+  padding: 14px 13px 12px 14px;
+  border-radius: 8px;
+  border: 3px solid transparent;
+  background:
+    linear-gradient(180deg,transparent 14%,#081a26a6) padding-box,
+    linear-gradient(98deg,#2c594c,#1c4a46 50%,#0a343d) padding-box,
+    linear-gradient(151deg,#008646 2%,#007cb4 85%) border-box;
+  color: white;
+  animation: reveal .25s var(--ease) both;
+}
+.updateInfo {
+  display: flex;
+  align-self: stretch;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 11px;
+  overflow-wrap: anywhere;
+}
+.updateInfo .row {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 600;
+  letter-spacing: -.45px;
+  text-transform: uppercase;
+  gap: 4px;
+}
+.updateInfo svg {
+  height: 21px;
+  width: 21px;
+}
+.updateInfo strong {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+.updateActions {
+  gap: 4px;
+  flex-shrink: 0;
+  margin-bottom: -4px;
+}
+.updateActions button {
+  min-height: 36px;
+  padding-inline: 13px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  transition: background .14s, transform .12s;
+}
+.updateActions .updateDownload {
+  background: #ffffff1a;
+  gap: 6px;
+}
+.updateActions .updateDismiss {
+  width: 36px;
+  font-size: 13px;
+  padding: 0;
+}
+.updateActions .ico {
+  font-size: 13px;
+}
+.updateActions button:hover {
+  background: #ffffff32;
+}
+.updateActions button:active {
+  transform: scale(.96);
+  background: #ffffff17;
+}
+@container (max-width: 570px) {
+  .updateBar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .updateActions {
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+  .updateInfo {
+    gap: 4px;
+  }
+  .updateInfo strong {
+    font-size: 17px;
+    line-height: 22px;
+  }
+}

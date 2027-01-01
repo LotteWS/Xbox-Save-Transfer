@@ -3086,5 +3086,573 @@
   "本次请求 {0} 个，当前批次共 1 个容器。": [
     "Requested {0}. The active batch contains 1 container.",
     "{0} angefordert. Die aktuelle Sicherung enthält 1 Container."
+  ],
+  "我": [
+    "I",
+    "Ich"
+  ],
+  "我明白此页面的功能都是具有数据丢失与损坏风险的实验性操作，使用这些操作是风险自负的": [
+    "I understand that all features on this page are experimental, that using them may cause data loss or corruption, and that I use them at my own risk.",
+    "Ich verstehe, dass alle Funktionen auf dieser Seite experimentell sind, dass dabei Daten verloren gehen oder beschädigt werden können und dass ich diese Funktionen auf eigenes Risiko verwende."
+  ],
+  "我确定": [
+    "I confirm",
+    "Ich bestätige"
+  ],
+  "我确认创建容器": [
+    "I confirm that I want to create the container",
+    "Ich bestätige, dass ich den Container erstellen möchte"
+  ],
+  "我确认删除选中的云存档": [
+    "I confirm that I want to delete the selected cloud saves",
+    "Ich bestätige, dass ich die ausgewählten Cloud-Spielstände löschen möchte"
+  ],
+  "我确认删除选中的容器": [
+    "I confirm that I want to delete the selected containers",
+    "Ich bestätige, dass ich die ausgewählten Container löschen möchte"
+  ],
+  "我确认将文件上传到容器外": [
+    "I confirm that I want to upload the file outside a container",
+    "Ich bestätige, dass ich die Datei außerhalb eines Containers hochladen möchte"
+  ],
+  "我确认将文件上传到指定容器": [
+    "I confirm that I want to upload to the selected containers",
+    "Ich bestätige, dass ich in die ausgewählten Container hochladen möchte"
+  ],
+  "我确认撤销上次删除": [
+    "I confirm that I want to undo the last deletion",
+    "Ich bestätige, dass ich den letzten Löschvorgang rückgängig machen möchte"
+  ],
+  "我确认清空此游戏的全部云存档": [
+    "I confirm that I want to delete all cloud saves for this game",
+    "Ich bestätige, dass ich alle Cloud-Spielstände für dieses Spiel löschen möchte"
+  ],
+  "上次创建容器": [
+    "Last container creation",
+    "Letzte Containererstellung"
+  ],
+  "上次删除云存档": [
+    "Last cloud save deletion",
+    "Letzte Löschung eines Cloud-Spielstands"
+  ],
+  "上次删除容器": [
+    "Last container deletion",
+    "Letzte Containerlöschung"
+  ],
+  "上次撤销删除": [
+    "Last deletion undone",
+    "Zuletzt rückgängig gemacht"
+  ],
+  "上次清空云存档": [
+    "Last cleared",
+    "Zuletzt geleert"
+  ],
+  "下载更新": [
+    "Download update",
+    "Update herunterladen"
+  ],
+  "下载更新失败，请检查网络或前往发布页面。": [
+    "The update download failed. Check your connection or visit the release page.",
+    "Das Update konnte nicht heruntergeladen werden. Prüfe deine Verbindung oder öffne die Release-Seite."
+  ],
+  "从本地选择文件，直接上传到容器外。已验证上传后能按文件标识读回，存档列表中不会显示。仅支持上传本地文件，无法直接请求创建文件。": [
+    "Upload a local file outside any container. In testing, the file could be read back by ID and was absent from the save list. Select an existing local file. The service does not create a file on request.",
+    "Lade eine lokale Datei außerhalb eines Containers hoch. Im Test ließ sie sich über ihre ID abrufen und erschien nicht in der Spielstandsliste. Wähle eine vorhandene lokale Datei aus. Der Dienst legt auf Anfrage keine Datei an."
+  ],
+  "创建容器": [
+    "Create a container",
+    "Container erstellen"
+  ],
+  "删除云存档": [
+    "Delete cloud saves",
+    "Cloud-Spielstände löschen"
+  ],
+  "删除前会在本地保存一份副本。": [
+    "A local copy will be saved before deletion.",
+    "Vor dem Löschen wird eine lokale Kopie gespeichert."
+  ],
+  "删除副本校验失败。": [
+    "The recovery copy failed verification.",
+    "Die Kopie für die Wiederherstellung ist fehlerhaft."
+  ],
+  "删除容器": [
+    "Delete containers",
+    "Container löschen"
+  ],
+  "删除指定云存档": [
+    "Delete selected cloud saves",
+    "Ausgewählte Cloud-Spielstände löschen"
+  ],
+  "删除指定容器。测试中容器从列表消失后，仍能读取里面的存档数据，原因尚未排查。": [
+    "Delete selected containers. In testing, the save data remained readable after the containers disappeared from the list. The cause is still unknown.",
+    "Lösche ausgewählte Container. Im Test blieben die Daten lesbar, nachdem die Container aus der Liste verschwunden waren. Die Ursache ist noch ungeklärt."
+  ],
+  "删除结果与预期不符，请刷新云存档。": [
+    "Some entries are still listed. Refresh the cloud saves.",
+    "Einige Einträge sind noch vorhanden. Aktualisiere die Cloud-Spielstände."
+  ],
+  "删除记录已变化，请重新打开实验性选项。": [
+    "The deletion history changed. Reopen Experimental options.",
+    "Der Löschverlauf hat sich geändert. Öffne die experimentellen Optionen erneut."
+  ],
+  "前往": [
+    "View release",
+    "Zur Release-Seite"
+  ],
+  "前往发布页面": [
+    "Open release page",
+    "Release-Seite öffnen"
+  ],
+  "可上传单个文件、容器文件夹或含多个容器的母文件夹。容器不存在时，按输入的名称创建后上传。已成功上传 TXT 文件，其他格式尚未测试。": [
+    "Upload a file, a container folder, or a parent folder with multiple containers. Missing containers are created using the specified names. TXT uploads worked in testing. Other formats are untested.",
+    "Lade eine Datei, einen Containerordner oder einen übergeordneten Ordner mit mehreren Containern hoch. Fehlende Container werden unter den angegebenen Namen erstellt. TXT-Dateien wurden erfolgreich getestet. Weitere Formate sind noch ungetestet."
+  ],
+  "可使用自动生成的路径，也可以输入自己的 UUID。请保存文件标识，之后可凭它读取文件。": [
+    "Keep the generated path or enter your own UUID. Save the file ID to retrieve the file later.",
+    "Übernimm den vorgeschlagenen Pfad oder gib eine eigene UUID ein. Bewahre die Datei-ID für den späteren Abruf auf."
+  ],
+  "可删除选中的云存档，或清空当前游戏的全部云存档。已在 Xbox One 版 GTA V 中测试成功。": [
+    "Delete selected cloud saves or clear all cloud saves for the current game. Successfully tested with GTA V for Xbox One.",
+    "Lösche einzelne oder alle Cloud-Spielstände des aktuellen Spiels. Erfolgreich mit GTA V für Xbox One getestet."
+  ],
+  "同名容器已有其他内容，已保留云端存档。": [
+    "A container with this name has different contents. The cloud save was kept.",
+    "Ein gleichnamiger Container hat andere Inhalte. Der Cloud-Spielstand bleibt erhalten."
+  ],
+  "向容器外部自选路径上传文件": [
+    "Upload to a path outside a container",
+    "Datei außerhalb eines Containers hochladen"
+  ],
+  "在指定容器上传任意内容": [
+    "Upload files to selected containers",
+    "Dateien in ausgewählte Container hochladen"
+  ],
+  "存在多个同名容器，请核对名称。": [
+    "Multiple containers match this name. Check the name.",
+    "Mehrere Container haben denselben Namen. Prüfe den Namen."
+  ],
+  "存在重名容器，请检查文件夹名称。": [
+    "Duplicate container names. Check the folder names.",
+    "Doppelte Containernamen. Prüfe die Ordnernamen."
+  ],
+  "存档列表已变化，请重新确认上传位置。": [
+    "The save list changed. Review the upload destinations again.",
+    "Die Spielstandsliste hat sich geändert. Prüfe die Upload-Ziele erneut."
+  ],
+  "存档列表已变化，请重新确认清空范围。": [
+    "The save list changed. Review which saves to clear again.",
+    "Die Spielstandsliste hat sich geändert. Prüfe erneut, welche Spielstände gelöscht werden sollen."
+  ],
+  "实验性功能": [
+    "Experimental features",
+    "Experimentelle Funktionen"
+  ],
+  "实验性功能总开关": [
+    "Enable experimental features",
+    "Experimentelle Funktionen aktivieren"
+  ],
+  "实验性功能设置": [
+    "Experimental feature settings",
+    "Einstellungen für experimentelle Funktionen"
+  ],
+  "实验性操作": [
+    "Experimental operation",
+    "Experimenteller Vorgang"
+  ],
+  "实验性选项": [
+    "Experimental options",
+    "Experimentelle Optionen"
+  ],
+  "容器不存在时将自动创建。同名文件会被替换，其余文件保留。": [
+    "Missing containers will be created. Files with matching names will be replaced. Other files will be kept.",
+    "Fehlende Container werden erstellt. Gleichnamige Dateien werden ersetzt. Alle anderen Dateien bleiben erhalten."
+  ],
+  "容器内的文件名": [
+    "File name in the container",
+    "Dateiname im Container"
+  ],
+  "容器名称": [
+    "Container name",
+    "Containername"
+  ],
+  "容器外的文件路径": [
+    "File path outside a container",
+    "Dateipfad außerhalb eines Containers"
+  ],
+  "容器已存在，请换一个名称。": [
+    "This container already exists. Choose a different name.",
+    "Dieser Container existiert bereits. Wähle einen anderen Namen."
+  ],
+  "容器文件夹": [
+    "Container folder",
+    "Containerordner"
+  ],
+  "将从本地删除副本恢复以下容器。": [
+    "These containers will be restored from the local recovery copy.",
+    "Diese Container werden aus der lokalen Kopie wiederhergestellt."
+  ],
+  "将删除此游戏的所有云存档，包括下列容器中的全部文件。": [
+    "All cloud saves for this game will be deleted, including every file in the following containers.",
+    "Alle Cloud-Spielstände für dieses Spiel werden gelöscht, einschließlich sämtlicher Dateien in den folgenden Containern."
+  ],
+  "已创建容器": [
+    "Container created",
+    "Container erstellt"
+  ],
+  "已删除云存档": [
+    "Cloud saves deleted",
+    "Cloud-Spielstände gelöscht"
+  ],
+  "已删除容器": [
+    "Containers deleted",
+    "Container gelöscht"
+  ],
+  "已删除选中的云存档": [
+    "Selected cloud saves deleted",
+    "Ausgewählte Cloud-Spielstände gelöscht"
+  ],
+  "已删除选中的容器": [
+    "Selected containers deleted",
+    "Ausgewählte Container gelöscht"
+  ],
+  "已撤销上次删除": [
+    "Last deletion undone",
+    "Letzter Löschvorgang rückgängig gemacht"
+  ],
+  "已撤销删除": [
+    "Deletion undone",
+    "Löschung rückgängig gemacht"
+  ],
+  "已有容器": [
+    "Existing container",
+    "Vorhandener Container"
+  ],
+  "已清空云存档": [
+    "Cloud saves cleared",
+    "Cloud-Spielstände geleert"
+  ],
+  "已清空此游戏的云存档": [
+    "All cloud saves for this game deleted",
+    "Alle Cloud-Spielstände für dieses Spiel gelöscht"
+  ],
+  "开启后，可在下方选择要使用的功能，并从游戏操作页的烧杯图标进入“实验性选项”。": [
+    "Choose individual features below, then open Experimental options with the flask button on the game’s save screen.",
+    "Wähle unten die gewünschten Funktionen aus. Über das Kolbensymbol auf der Spielseite öffnest du die experimentellen Optionen."
+  ],
+  "开启实验性功能": [
+    "Enable experimental features",
+    "Experimentelle Funktionen aktivieren"
+  ],
+  "恢复后未找到容器，删除副本已保留。": [
+    "The restored container was not found. The recovery copy has been kept.",
+    "Der wiederhergestellte Container wurde nicht gefunden. Die lokale Kopie bleibt erhalten."
+  ],
+  "批量上传时选择母文件夹，子文件夹名用作容器名。上传一个容器时，直接选择它的文件夹。": [
+    "For a batch, select the parent folder. Each subfolder supplies a container name. For one container, choose its folder directly.",
+    "Wähle für mehrere Container den übergeordneten Ordner. Die Unterordner geben die Containernamen vor. Für einen einzelnen Container wählst du seinen Ordner direkt."
+  ],
+  "找不到删除副本。": [
+    "The recovery copy is missing.",
+    "Die lokale Kopie fehlt."
+  ],
+  "撤掉删除": [
+    "Undo deletions",
+    "Löschen rückgängig machen"
+  ],
+  "撤销上次删除的内容": [
+    "Undo last deletion",
+    "Letzte Löschung rückgängig machen"
+  ],
+  "文件已上传到容器外": [
+    "File uploaded outside a container",
+    "Datei außerhalb eines Containers hochgeladen"
+  ],
+  "文件已上传到指定容器": [
+    "Files uploaded to selected containers",
+    "Dateien in ausgewählte Container hochgeladen"
+  ],
+  "文件标识": [
+    "File ID",
+    "Datei-ID"
+  ],
+  "新增": [
+    "Add",
+    "Hinzufügen"
+  ],
+  "新建容器": [
+    "New container",
+    "Neuer Container"
+  ],
+  "无需上传存档即可创建容器。已通过初步测试，尚未测试游戏原有命名格式以外的容器名。": [
+    "Create a container without uploading a save. Initial testing succeeded. Names outside the game’s naming scheme are untested.",
+    "Erstelle einen Container, ohne einen Spielstand hochzuladen. Der erste Test war erfolgreich. Namen außerhalb des spielüblichen Schemas sind noch ungetestet."
+  ],
+  "是否确认开启“{0}”？": [
+    "Enable “{0}”?",
+    "Möchtest du „{0}“ aktivieren?"
+  ],
+  "更新包下载地址无效。": [
+    "The update download address is invalid.",
+    "Die Download-Adresse des Updates ist ungültig."
+  ],
+  "更新包大小不符。": [
+    "The update file size does not match.",
+    "Die Größe der Update-Datei stimmt nicht überein."
+  ],
+  "更新包已下载": [
+    "Update downloaded",
+    "Update heruntergeladen"
+  ],
+  "更新包校验失败。": [
+    "Update verification failed.",
+    "Die Überprüfung des Updates ist fehlgeschlagen."
+  ],
+  "替换": [
+    "Replace",
+    "Ersetzen"
+  ],
+  "有可用更新 · {0}": [
+    "Update available · {0}",
+    "Update verfügbar · {0}"
+  ],
+  "本地文件已变化，请重新选择。": [
+    "The local file changed. Select it again.",
+    "Die lokale Datei hat sich geändert. Wähle sie erneut aus."
+  ],
+  "查看存档目录结构": [
+    "View save folder structure",
+    "Ordnerstruktur der Spielstände anzeigen"
+  ],
+  "正在上传本地文件": [
+    "Uploading local files",
+    "Lokale Dateien werden hochgeladen"
+  ],
+  "正在下载更新": [
+    "Downloading update",
+    "Update wird heruntergeladen"
+  ],
+  "正在保存删除副本": [
+    "Saving a recovery copy",
+    "Lokale Kopie wird gespeichert"
+  ],
+  "正在删除云存档": [
+    "Deleting cloud saves",
+    "Cloud-Spielstände werden gelöscht"
+  ],
+  "正在回读云存档": [
+    "Reading back cloud saves",
+    "Cloud-Spielstände werden überprüft"
+  ],
+  "正在恢复删除副本": [
+    "Restoring the recovery copy",
+    "Lokale Kopie wird wiederhergestellt"
+  ],
+  "正在核对上传位置": [
+    "Checking upload destinations",
+    "Upload-Ziele werden geprüft"
+  ],
+  "正在读取存档目录结构": [
+    "Loading save folder structure",
+    "Ordnerstruktur wird geladen"
+  ],
+  "正在读取本地文件": [
+    "Reading local files",
+    "Lokale Dateien werden gelesen"
+  ],
+  "此游戏暂无可撤销的删除": [
+    "No deletions to undo for this game",
+    "Für dieses Spiel gibt es keine Löschungen zum Wiederherstellen"
+  ],
+  "此游戏还没有云存档，可直接上传本地文件或文件夹。": [
+    "This game has no cloud saves yet. You can upload local files or folders directly.",
+    "Für dieses Spiel gibt es noch keine Cloud-Spielstände. Du kannst lokale Dateien oder Ordner direkt hochladen."
+  ],
+  "母文件夹": [
+    "Parent folder",
+    "Übergeordneter Ordner"
+  ],
+  "没有找到可上传的文件。请选择包含存档文件的文件夹。": [
+    "No files to upload. Choose a folder containing save files.",
+    "Keine Dateien zum Hochladen gefunden. Wähle einen Ordner mit Speicherdateien."
+  ],
+  "清空所有云存档": [
+    "Delete all cloud saves",
+    "Alle Cloud-Spielstände löschen"
+  ],
+  "直接下载": [
+    "Download now",
+    "Direkt herunterladen"
+  ],
+  "确认上传": [
+    "Confirm upload",
+    "Upload bestätigen"
+  ],
+  "确认上传位置": [
+    "Review upload destinations",
+    "Upload-Ziele prüfen"
+  ],
+  "确认创建": [
+    "Create container",
+    "Container erstellen"
+  ],
+  "确认删除": [
+    "Confirm deletion",
+    "Löschen bestätigen"
+  ],
+  "确认恢复": [
+    "Confirm restore",
+    "Wiederherstellung bestätigen"
+  ],
+  "确认操作": [
+    "Confirm action",
+    "Vorgang bestätigen"
+  ],
+  "该文件标识已被使用，请换一个标识。": [
+    "This file ID is already in use. Choose another ID.",
+    "Diese Datei-ID wird bereits verwendet. Wähle eine andere ID."
+  ],
+  "请保留更新包原有的文件扩展名。": [
+    "Keep the original extension of the update file.",
+    "Behalte die ursprüngliche Dateiendung des Updates bei."
+  ],
+  "请先在设置中开启对应的实验性功能。": [
+    "Enable this experimental feature in Settings first.",
+    "Aktiviere zuerst die entsprechende experimentelle Funktion in den Einstellungen."
+  ],
+  "请先开启实验性功能总开关。": [
+    "Enable experimental features first.",
+    "Aktiviere zuerst die experimentellen Funktionen."
+  ],
+  "请先查看存档目录结构，再按实际结构准备上传文件。各游戏的存档结构不同，软件无法逐一提供模板。": [
+    "Check the save folder structure before preparing your files. Each game organizes saves differently, so the app cannot provide a template for every game.",
+    "Prüfe vor dem Vorbereiten der Dateien die Ordnerstruktur der Spielstände. Sie unterscheidet sich je nach Spiel, daher kann die App nicht für jedes Spiel eine Vorlage bereitstellen."
+  ],
+  "请先确认操作。": [
+    "Confirm the action first.",
+    "Bestätige zuerst den Vorgang."
+  ],
+  "请先验证 Xbox 账号。": [
+    "Verify your Xbox account first.",
+    "Bestätige zuerst dein Xbox-Konto."
+  ],
+  "请刷新后重新选择存档。": [
+    "Refresh and select the saves again.",
+    "Aktualisiere die Liste und wähle die Spielstände erneut aus."
+  ],
+  "请刷新并核对容器内容。": [
+    "Refresh and check the container contents.",
+    "Aktualisiere die Liste und prüfe den Inhalt der Container."
+  ],
+  "请在当前语言文件中补译风险声明、“我确定”、“我”和各项确认句，然后保存并重启应用。": [
+    "Translate the risk statement, “I confirm”, “I”, and all confirmation sentences in the current language file. Save it and restart the app.",
+    "Übersetze den Risikohinweis, „Ich bestätige“, „Ich“ und alle Bestätigungssätze in der aktuellen Sprachdatei. Speichere die Datei und starte die App neu."
+  ],
+  "请填写有效的容器名称。": [
+    "Enter a valid container name.",
+    "Gib einen gültigen Containernamen ein."
+  ],
+  "请手动输入以下文字": [
+    "Type the following text",
+    "Gib den folgenden Text von Hand ein"
+  ],
+  "请移除文件夹中的链接或联接点。": [
+    "Remove links and junctions from the folder.",
+    "Entferne Links und Verzeichnisverbindungen aus dem Ordner."
+  ],
+  "请至少选择一个存档容器。": [
+    "Select at least one save container.",
+    "Wähle mindestens einen Container aus."
+  ],
+  "请输入有效的 UUID 文件标识。": [
+    "Enter a valid UUID for the file.",
+    "Gib eine gültige UUID für die Datei ein."
+  ],
+  "请输入有效的文件名，最多 65 个字符。": [
+    "Enter a valid file name of up to 65 characters.",
+    "Gib einen gültigen Dateinamen mit höchstens 65 Zeichen ein."
+  ],
+  "请选择可用的实验性功能。": [
+    "Choose an available experimental feature.",
+    "Wähle eine verfügbare experimentelle Funktion."
+  ],
+  "请选择存档容器。": [
+    "Select a save container.",
+    "Wähle einen Spielstandcontainer aus."
+  ],
+  "请选择文件上传方式。": [
+    "Choose how to upload files.",
+    "Wähle eine Upload-Methode."
+  ],
+  "请选择文件夹。": [
+    "Choose a folder.",
+    "Wähle einen Ordner aus."
+  ],
+  "请选择本地文件。": [
+    "Choose a local file.",
+    "Wähle eine lokale Datei aus."
+  ],
+  "请选择要删除的云存档。": [
+    "Select the cloud saves to delete.",
+    "Wähle die zu löschenden Cloud-Spielstände aus."
+  ],
+  "请选择要删除的容器。": [
+    "Select the containers to delete.",
+    "Wähle die zu löschenden Container aus."
+  ],
+  "请重新打开实验性选项。": [
+    "Reopen Experimental options.",
+    "Öffne die experimentellen Optionen erneut."
+  ],
+  "请重新检查更新。": [
+    "Check for updates again.",
+    "Suche erneut nach Updates."
+  ],
+  "请重新选择本地文件。": [
+    "Select the local file again.",
+    "Wähle die lokale Datei erneut aus."
+  ],
+  "请重新预览上传位置。": [
+    "Review the upload destinations again.",
+    "Prüfe die Upload-Ziele erneut."
+  ],
+  "读取上传文件": [
+    "Read uploaded file",
+    "Hochgeladene Datei lesen"
+  ],
+  "读取实验性选项": [
+    "Load experimental options",
+    "Experimentelle Optionen laden"
+  ],
+  "跳过母目录散放的文件或系统文件，共 {0} 个。": [
+    "Skipped {0} loose files in the parent folder or system files.",
+    "Übersprungene Einzeldateien im übergeordneten Ordner oder Systemdateien insgesamt: {0}."
+  ],
+  "输入的文字与提示不一致。": [
+    "The text does not match the prompt.",
+    "Die Eingabe stimmt nicht mit dem angezeigten Text überein."
+  ],
+  "这些操作可能导致存档损坏或丢失。请先弄清每项操作的作用，使用后果由你自行承担。": [
+    "These actions can corrupt or delete your saves. Make sure you understand each action before using it. You assume all risks.",
+    "Bei diesen Vorgängen können Spielstände beschädigt werden oder verloren gehen. Vergewissere dich vorher, dass du jeden Schritt verstehst. Die Nutzung erfolgt auf eigenes Risiko."
+  ],
+  "选择本地文件": [
+    "Choose a local file",
+    "Lokale Datei wählen"
+  ],
+  "部分容器已上传。请查看完成清单并核对中断位置。": [
+    "Some containers were uploaded. Check the completed list and where the upload stopped.",
+    "Einige Container wurden hochgeladen. Prüfe die abgeschlossenen Uploads und die Stelle, an der der Vorgang abbrach."
+  ],
+  "随总开关自动开启。每次删除前在本地保存一份副本，清空整款游戏计为一次。可逐次撤销最近十次删除，第十一次会覆盖最早的副本。": [
+    "Always on with experimental features. A local copy is saved before each deletion. Clearing one game counts as one action. Undo up to ten deletions, one at a time. The eleventh replaces the oldest copy.",
+    "Bei aktivierten experimentellen Funktionen immer eingeschaltet. Vor jedem Löschen wird eine lokale Kopie gespeichert. Das Leeren eines Spiels zählt als ein Vorgang. Bis zu zehn Löschungen lassen sich einzeln rückgängig machen. Die elfte ersetzt die älteste Kopie."
+  ],
+  "预览上传": [
+    "Preview upload",
+    "Upload-Vorschau"
+  ],
+  "我确认查看存档目录结构": [
+    "I confirm that I want to view the save folder structure",
+    "Ich bestätige, dass ich die Ordnerstruktur der Spielstände ansehen möchte"
   ]
 }

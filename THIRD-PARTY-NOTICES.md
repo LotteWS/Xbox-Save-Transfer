@@ -1,6 +1,6 @@
-# Xbox Save Transfer · Mark 2
+# Xbox Save Transfer · Mark 3
 
-[Source code](https://github.com/LotteWS/Xbox-Save-Transfer/tree/Mark2) · [GNU GPL v3](LICENSE)
+[Source code](https://github.com/LotteWS/Xbox-Save-Transfer/tree/Mark3) · [GNU GPL v3](LICENSE)
 
 ## Components
 

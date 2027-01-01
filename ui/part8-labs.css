@@ -1,0 +1,334 @@
+.settingContent .labRisk {
+  margin: -14px 0 24px;
+  line-height: 21px;
+  font-size: 14px;
+  color: #c9cacc;
+}
+.settings .settingRow.experiment {
+  gap: 20px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  padding-block: 14px;
+}
+.experiment strong {
+  display: block;
+  line-height: 22px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.settings .experiment small {
+  margin-top: 4px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #bdbfc2;
+}
+.settings .experiment:disabled {
+  background: #212326;
+  color: #f4f4f4;
+  opacity: 1;
+  cursor: default;
+}
+.experiment:disabled .crossBox {
+  opacity: .52;
+}
+.crossBox {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  flex: none;
+  border-radius: 4px;
+  border: 1.5px solid #cbcccd;
+  transition: background .12s, border-color .12s;
+}
+.experiment:hover:enabled .crossBox {
+  border-color: white;
+  background: #ffffff1c;
+}
+.experiment[aria-checked=true] .crossBox {
+  background: #f2f3f4;
+  border-color: #f2f3f4;
+}
+.experiment[aria-checked=true]:hover:enabled .crossBox {
+  background: white;
+}
+.experiment[aria-checked=true] .crossBox::before,
+.experiment[aria-checked=true] .crossBox::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  height: 2px;
+  width: 14px;
+  border-radius: 1px;
+  background: #16191d;
+  transform: translate(-50%,-50%) rotate(45deg);
+}
+.experiment[aria-checked=true] .crossBox::after {
+  transform: translate(-50%,-50%) rotate(-45deg);
+}
+.labSplit {
+  --flask-width: 40px;
+  --divider-inset: 6px;
+  --divider-width: 1px;
+  --highlight-inset: 3px;
+  --divider-color: #ffffff16;
+  display: inline-flex;
+  column-gap: var(--divider-width);
+  position: relative;
+  align-items: stretch;
+  max-width: 100%;
+  border-radius: var(--radius);
+  background: #ffffff0e;
+}
+.gameHead .mainActions .labSplit {
+  --flask-width: 46px;
+  min-width: min(182px,100%);
+  --divider-inset: 8px;
+  --divider-color: #ffffff21;
+  background: #00783a;
+}
+.labSplit::after {
+  content: "";
+  position: absolute;
+  inset: var(--divider-inset) var(--flask-width) var(--divider-inset) auto;
+  width: var(--divider-width);
+  background: var(--divider-color);
+  pointer-events: none;
+}
+.gameHead .mainActions .labSplit>button,
+.pickSide .actions .labSplit>button {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  flex: 1 1 auto;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: inherit;
+  color: #fff;
+  transform: none;
+  filter: none;
+  outline: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.gameHead .mainActions .labSplit>.labFlask,
+.pickSide .actions .labSplit>.labFlask {
+  flex: 0 0 var(--flask-width);
+  padding: 0;
+}
+.labSplit>button::before {
+  content: "";
+  position: absolute;
+  inset: var(--highlight-inset);
+  border-radius: inherit;
+  z-index: -1;
+  pointer-events: none;
+  transition: background-color .12s;
+}
+.labSplit>button:enabled:hover::before {
+  background-color: #ffffff12;
+}
+.labSplit>button:focus-visible::before {
+  background-color: #ffffff28;
+}
+.labSplit>button:enabled:active::before {
+  background-color: #ffffff0b;
+  transition-duration: .06s;
+}
+.labSplit .labFlask .outline {
+  width: 20px;
+  height: 20px;
+}
+.pickSide .actions .labSplit {
+  flex: 1.3;
+  min-width: min(124px,100%);
+}
+.pickSide .actions:has(.labSplit) {
+  flex-wrap: wrap;
+}
+.labPrompt .labPhrase {
+  margin-block: 10px;
+  padding: 12px 16px;
+  text-align: left;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border-radius: 8px;
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 600;
+  background: #ffffff0d;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.labField {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+.labField span {
+  display: block;
+  margin-bottom: 7px;
+}
+.dialog .labInput {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 15px;
+  line-height: 21px;
+  border-radius: 7px;
+  background: #111315;
+  border: 1px solid #ffffff30;
+  border-bottom: 2px solid #ffffff63;
+  color: #fff;
+  resize: none;
+  user-select: text;
+}
+.dialog .labInput:focus {
+  background: #0d0f10;
+  border-bottom-color: #58d687;
+}
+.labPanel .labItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  min-height: 48px;
+  background: #25272a;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  text-align: left;
+  border-radius: 8px;
+  margin-bottom: 7px;
+  width: 100%;
+  white-space: normal;
+}
+.labPanel .labItem:enabled:hover,.labPanel .labLine:is(label,button):hover {
+  background: #34373b;
+}
+.labPanel .labItem:enabled:active {
+  background: #2b2d31;
+}
+.labPanel .labItem .ico:last-child {
+  width: 13px;
+}
+.labPanel small {
+  display: block;
+  color: #bebfc2;
+  font-size: 13px;
+  line-height: 19px;
+  font-weight: normal;
+}
+.labList {
+  max-height: min(240px,34vh);
+  overflow: auto;
+  padding: 4px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  background: #141619;
+}
+.labLine {
+  display: flex;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  align-items: center;
+  width: 100%;
+  gap: 12px;
+  padding: 10px 12px;
+  line-height: 20px;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  text-align: left;
+}
+.labList.suggestions {
+  max-height: min(120px,17vh);
+  margin-top: -8px;
+}
+.labPath,.labResult {
+  user-select: text;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 20px;
+  color: #cdced1;
+}
+.labPath {
+  margin: 8px 0 16px;
+}
+.labPanel .primary.labDanger {
+  background: #b32935;
+}
+.labPanel .primary.labDanger:enabled:hover {
+  background: #d0333f;
+}
+.labList .labLine input {
+  flex: none;
+}
+
+.labSources {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.labSources .neutral {
+  padding: 0 12px;
+  min-height: 40px;
+  font-size: 14px;
+}
+.labTree {
+  max-height: 48vh;
+  overflow: auto;
+  margin: 8px 0 16px;
+}
+.labTree section,.labTree details {
+  border-radius: 8px;
+  background: #141619;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+.labTree strong,.labTree summary {
+  cursor: default;
+  padding: 12px 14px;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: #27292c;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+.labTree summary {
+  cursor: pointer;
+}
+.labTree summary:hover {
+  background: #34373b;
+}
+.labTree summary::after {
+  content: '';
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  width: 7px;
+  height: 7px;
+  transform: rotate(45deg);
+  margin-inline: 8px 4px;
+}
+.labTree details[open] summary::after {
+  transform: rotate(225deg);
+}
+.labTree .labLine {
+  padding-left: 30px;
+  font-size: 14px;
+  user-select: text;
+}
+.labTree b {
+  font-size: 13px;
+  font-weight: 600;
+}
+.labTree small {
+  flex: none;
+}

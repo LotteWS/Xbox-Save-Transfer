@@ -7,7 +7,7 @@ from copy import deepcopy
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from . import local, transfer
+from . import experiments, local, transfer
 from . import workspace as ws
 from .cloud import XboxCloud
 from .gateway import Pipe, history
@@ -52,6 +52,7 @@ class Service:
                 pass
         self.report = report or (lambda text: None)
         self.plan = None
+        self.experiment = None
         self.backend = backend or XboxCloud
         self.set_mode(mode)
         for name, problem in self.languages.problems:
@@ -79,6 +80,7 @@ class Service:
         self.meta = {g.key: m for g, m in rows}
 
     def _account(self, user, alias, picture=""):
+        self.experiment = None
         self.cancel_preview()
         if self.user != user:
             self.sources = local.Sources()
@@ -145,6 +147,7 @@ class Service:
     def open_game(self, key):
         require(key in self.games, "game", "请选择当前账号的游戏。")
         self.sources = local.Sources()
+        self.experiment = None
         self.selected = key
         self.contexts.setdefault(key, Round())
         self.lib.tag(self.game, "last_open", now())
@@ -571,6 +574,7 @@ class Service:
             root=str(self.root),
             activeKey=self.selected,
             prefs=preferences,
+            experiments=experiments.flags(self),
             events=self.lib.events(self.env, self.user),
             notifications=self.lib.inbox(self.env, self.user),
             languages=self.languages.public(),

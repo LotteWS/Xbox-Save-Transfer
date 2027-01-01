@@ -36,6 +36,15 @@ Der automatische Spielstand von GTA VI enthält hier zwei Dateien, `Save Game Da
 
 ![Die beiden Dateien des automatischen Spielstands von GTA VI](images/mark2/de-files.jpg)
 
+### Experimentelle Funktionen
+
+- Einzelne oder alle Cloud-Spielstände eines Spiels löschen.
+- Leere Container erstellen und ausgewählte Container löschen.
+- Die Ordnerstruktur der Spielstände ansehen.
+- Eine Datei, einen Containerordner oder mehrere Container hochladen.
+- Eine lokale Datei per Datei-ID außerhalb eines Containers hochladen.
+- Die letzten zehn Löschungen einzeln rückgängig machen.
+
 ## Praxistest
 
 **GTA VI auf der Xbox Series X.** Der bearbeitete Spielstand wurde in die Cloud hochgeladen und auf der Konsole erfolgreich geladen.

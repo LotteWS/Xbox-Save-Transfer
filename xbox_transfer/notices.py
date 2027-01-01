@@ -8,6 +8,14 @@ from .gateway import architecture, scrub
 from .model import now
 
 OPERATIONS = {
+    "updateDownload": "下载更新",
+    "updateVisit": "前往发布页面",
+    "labList": "读取实验性选项",
+    "labToggle": "实验性功能设置",
+    "labPick": "选择本地文件",
+    "labDirectory": "查看存档目录结构",
+    "labPreview": "预览上传",
+    "labDo": "实验性操作",
     "clientError": "界面操作",
     "connect": "读取账号与游戏库",
     "profile": "验证 Xbox 账号",
@@ -57,6 +65,7 @@ PICKERS = {
     "chooseSource",
 }
 GAME_OPERATIONS = {
+    "labList", "labPick", "labDo", "labPreview", "labDirectory",
     "scan",
     "download",
     "view",
@@ -111,6 +120,19 @@ def notify(service, op, args, result, stage, started):
         title = name + ("待核对" if status == "warning" else "失败")
         text = error.get("message", "未完成。")
         detail = error.get("detail", "")
+    elif op == "updateDownload":
+        if not val:
+            return None
+        title = "更新包已下载"
+        text = val
+    elif op == "updateVisit":
+        return None
+    elif op == "labDo":
+        title = val["title"]
+        text = " · ".join(val["names"])
+        detail = val.get("path") or ""
+    elif op in ("labList", "labPick", "labToggle", "labPreview", "labDirectory"):
+        return None
     elif op in PICKERS and val is False:
         return None
     elif op == "countReport":

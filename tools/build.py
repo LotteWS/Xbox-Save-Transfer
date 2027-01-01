@@ -17,14 +17,14 @@ from tree_sitter import Language, Parser
 
 ROOT = Path(__file__).resolve().parents[1]
 APP = "Xbox-Save-Transfer"
-EDITION = "Mark 2"
+EDITION = "Mark 3"
 DIST = ROOT / "dist" / EDITION
 WORK = ROOT / "build"
 BIN = APP + ".exe"
 ARCHIVE = APP + "-" + EDITION.replace(" ", "")
 BUNDLE = ARCHIVE + "-Portable-x64.zip"
 SETUP = ARCHIVE + "-setup.exe"
-ROOT_FILES = ("LICENSE", "THIRD-PARTY-NOTICES.md")
+ROOT_FILES = ("LICENSE", "NOTICE", "THIRD-PARTY-NOTICES.md")
 RUNTIME = (
     "pywebview",
     "pywin32",
@@ -80,6 +80,10 @@ UI = (
     "part6-switch.js",
     "part7-frame.css",
     "part7-frame.js",
+    "part8-labs.js",
+    "part8-labs.css",
+    "part9-update.js",
+    "part9-update.css",
     "theme.css",
 )
 LICENSES = (

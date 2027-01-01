@@ -22,7 +22,7 @@ def test_profile_is_not_a_library_fetch_and_does_not_leak_an_avatar(tmp_path, mo
     monkeypatch.setattr("xbox_transfer.service.history", lambda p: calls.append(p.user) or [game])
     monkeypatch.setattr(app._covers, "avatar", lambda user, url: "avatar" if url else "")
     try:
-        assert app.run("state")["state"]["version"] == __version__ == "Mark 2"
+        assert app.run("state")["state"]["version"] == __version__ == "Mark 3"
         state = app.run("profile", {"startup": True})["state"]
         assert state["avatar"] == "avatar" and state["verified"]
         assert not calls and not state["acquired"] and not state["acquiredKeys"]

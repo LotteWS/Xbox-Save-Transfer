@@ -21,7 +21,7 @@ from .model import Fault, Game, encode, require
 
 BROKERS = {
     "launch_xbox_app_broker.ps1": "7cfe9cbd86ddb0ac149859fab3acc086cd45243498f643169dfba4d960282137",
-    "native_storage_broker.ps1": "8f23000f1689e7b2ee605b021fb80ce69b390263186964dc8a3b76f6971a3490",
+    "native_storage_broker.ps1": "47a56bd3e6207dc9335662ea34615f68c70c3014683af08e755d95bd494abf8c",
 }
 
 

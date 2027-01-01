@@ -36,6 +36,15 @@ This GTA VI autosave contains two files, `Save Game Data` and `Save Game Header`
 
 ![The two files in the downloaded GTA VI autosave](images/mark2/en-files.jpg)
 
+### Experimental features
+
+- Delete selected cloud saves or clear all saves for one game.
+- Create empty containers or delete selected containers.
+- Browse the save folder structure.
+- Upload a file, a container folder, or a batch of containers.
+- Upload a local file outside a container by file ID.
+- Undo the last ten deletions, one at a time.
+
 ## Verification
 
 **GTA VI (Xbox Series X): verified on a real retail console.** A modified GTA VI Xbox save was successfully uploaded back to the cloud and loaded in-game.

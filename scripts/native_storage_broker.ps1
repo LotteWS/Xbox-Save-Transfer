@@ -106,6 +106,7 @@ try {
     $reader = [IO.StreamReader]::new($pipe, [Text.UTF8Encoding]::new($false), $false, 65536, $true)
     $writer = [IO.StreamWriter]::new($pipe, [Text.UTF8Encoding]::new($false), 65536, $true)
     $writer.AutoFlush = $true
+    $activeLock = $null
     while ($pipe.IsConnected) {
         $line = $reader.ReadLine()
         if ($null -eq $line) { break }
@@ -117,9 +118,23 @@ try {
             $isDiscovery = $method -eq 'GET' -and $url.StartsWith($titlePrefix)
             if (-not ($isDiscovery -or $url -eq $storagePrefix -or $url.StartsWith($storagePrefix + '/') -or $url.StartsWith($storagePrefix + '?'))) { throw 'Broker target outside confirmed account/title' }
             if ($method -notin @('GET', 'POST', 'PUT', 'DELETE')) { throw 'Unsupported broker HTTP method' }
-            if ($method -eq 'DELETE' -and -not $url.StartsWith($storagePrefix + '/lock?')) { throw 'Only lock release DELETE is permitted' }
+            $relative = if ($isDiscovery) { '' } else { $url.Substring($storagePrefix.Length) }
+            $isLock = $relative.StartsWith('/lock?')
+            $lockId = [string]$command.headers.'x-xbl-lock-ext'
+            if ($method -eq 'DELETE' -and -not $isLock) {
+                $version = [string]$command.headers.'if-match'
+                if (-not $activeLock -or $activeLock -cne $lockId -or -not $version -or $version -eq '*') { throw 'Lock and version required' }
+                if ($relative -cnotmatch '^/savedgames/([a-zA-Z0-9.~_-]|%[0-9a-fA-F]{2})+$') { throw 'Invalid container target' }
+                $slotName = [Uri]::UnescapeDataString($relative.Substring(12))
+                if ($slotName -match '(^|/)\.{1,2}(/|$)|[\\?#\x00-\x1f]' -or $slotName.Length -gt 256) { throw 'Invalid container name' }
+                if ($command.headers.'x-xbl-pfn' -cne $target.pfn -or $command.body_base64) { throw 'Invalid saved game request' }
+            }
             $body = [Convert]::FromBase64String([string]$command.body_base64)
             $reply = Send-Native $method $url $command.headers $body
+            if ($isLock -and $reply.status -in @(200,201,204)) {
+                if ($method -eq 'PUT') { $activeLock = $lockId }
+                if ($method -eq 'DELETE') { $activeLock = $null }
+            }
         } catch {
             $deep = $_.Exception
             while ($null -ne $deep.InnerException) { $deep = $deep.InnerException }

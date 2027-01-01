@@ -2,7 +2,7 @@ let queueFold = false,
   backTab = 'recent',
   toolsTab = 'browse';
 const queueKinds = new Set(['scan', 'download', 'backup', 'export', 'send', 'place', 'edit', 'localSave', 'check',
-  'importFolder', 'import', 'connect'
+  'importFolder', 'import', 'connect', 'labDo', 'updateDownload'
 ]);
 
 function queuePage() {

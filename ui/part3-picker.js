@@ -165,7 +165,8 @@ function batchDialog() {
     '<div class="line"></div>' + (r.restore && !selectedFiles().length ? '' : btn('uploadList', tr("发送更改 (") +
       selectedFiles().length + ')', 'neutral')) +
     (r.restore ? btn('undo', ic('rollback') + tr("恢复上次发送前的备份"), 'secondary') : '') +
-    actions(btn('picker', tr("返回列表"), 'secondary') + btn('batchOptions', tr("更多选项"), 'secondary')) +
+    actions(btn('picker', tr("返回列表"), 'secondary') +
+      withFlask(btn('batchOptions', tr("更多选项"), 'secondary'), 'batch')) +
     '<div class="path">' + esc(b.path) + '</div>';
   twoColumn(currentLabel() + '　' + current().name, left, right, 'batch', 'picker');
   el('batchSearch').oninput = e => {
